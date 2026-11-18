@@ -19,6 +19,8 @@
 <link rel="stylesheet" href="assets/voices-homev1.1.css?v=1.1">
 <link rel="stylesheet" href="assets/home-polishv1.0.css?v=1.0">
 <link rel="stylesheet" href="assets/home-safetyv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-herov1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-blocksv1.0.css?v=1.0">
 <link rel="stylesheet" href="assets/musicv1.0.css?v=1.0">
 <style>.brand .aiai-mark{height:38px;width:auto;display:block}.w-brand .aiai-mark{height:34px;width:auto;display:block}.w-brand .aiai-sub{display:flex;flex-direction:column;line-height:1.2;font-size:.92rem}.w-brand .aiai-sub small,.brand small{display:block;font-size:.6rem;letter-spacing:.2em;font-weight:500;opacity:.7}</style>
 <style>html.w-open .mroom,html.w-open body>.fb-ball,html.w-open body>.fb-trail{display:none}</style>
@@ -85,6 +87,7 @@
 <main id="main">
 <section class="hero" id="top">
   <div class="hero-text">
+   <div class="ht-top">
     <p class="eyebrow">AI PLAYBOOK · 医生的 AI 战术手册</p>
     <h1>先会用，<br><em>再用对。</em></h1>
     <p class="lead">一名急诊创伤外科医生的 AI 实战课：每一招都配一个能点开的真实作品，每一个结论都要能被核查。</p>
@@ -92,26 +95,26 @@
       <a class="btn primary" href="#playbook">从 L0 开始 →</a>
       <a class="btn ghost" href="#gallery">直接看作品</a>
     </div>
+   </div>
     <ul class="stats" id="stats" aria-label="站点数据"></ul>
   </div>
   <figure class="hero-board" aria-label="AI 战术板：人类做决定，AI 跑路线">
-    <svg viewBox="0 0 520 400" role="img">
+    <svg viewBox="0 0 520 400" role="img" preserveAspectRatio="xMidYMid meet">
       <title>AI 战术板 · 人类做决定 · AI 跑路线</title>
       <defs>
         <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071224"/><stop offset="1" stop-color="#0c1f3d"/></linearGradient>
-        <radialGradient id="glowG" cx=".5" cy=".18" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+        <radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".2"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
         <linearGradient id="rtG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
         <linearGradient id="capG" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-        <filter id="neon" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="neon" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
         <pattern id="boardGrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1b3b66" stroke-width=".6"/></pattern>
-        <path id="p1" d="M140 300 C135 225 170 175 240 128"/>
-        <path id="p2" d="M260 312 C285 245 360 230 392 150"/>
-        <path id="p3" d="M380 300 C410 250 470 205 448 92"/>
+        <path id="p1" d="M140 290 C135 220 170 175 240 128"/>
+        <path id="p2" d="M260 290 C285 235 360 225 392 150"/>
+        <path id="p3" d="M380 290 C410 245 470 205 448 92"/>
       </defs>
-      <rect width="520" height="400" rx="22" fill="url(#bgG)"/>
-      <rect width="520" height="400" rx="22" fill="url(#boardGrid)" opacity=".55"/>
-      <rect width="520" height="400" rx="22" fill="url(#glowG)"/>
-      <g class="yardnums" font-size="10" fill="#2b5486"><text x="18" y="214">10</text><text x="18" y="134">20</text><text x="18" y="54">30</text></g>
+      <rect x="-520" y="-400" width="1560" height="1200" fill="url(#bgG)"/>
+      <rect x="-520" y="-400" width="1560" height="1200" fill="url(#boardGrid)" opacity=".5"/>
+      <ellipse cx="300" cy="80" rx="320" ry="250" fill="url(#glowG)"/>
       <!-- AI engine chip -->
       <g class="chip">
         <path class="bus" d="M330 94 V104 C330 116 240 112 240 128 M350 94 V112 C350 124 392 130 392 150 M386 76 C430 76 448 80 448 92" />
@@ -120,8 +123,8 @@
         <text x="343" y="81" text-anchor="middle" class="chip-t">AI ENGINE</text>
       </g>
       <!-- line of decision -->
-      <line x1="40" y1="262" x2="500" y2="262" stroke="#f59e0b" stroke-width="2" stroke-dasharray="8 7" class="los"/>
-      <text x="44" y="254" class="los-t">人类决策线</text>
+      <line x1="40" y1="250" x2="500" y2="250" stroke="#f59e0b" stroke-width="2" stroke-dasharray="8 7" class="los"/>
+      <text x="44" y="242" class="los-t">人类决策线</text>
       <!-- routes -->
       <g class="rt"><use href="#p1" class="halo"/><use href="#p1" class="flow"/>
         <circle r="4" class="dot"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle></g>
@@ -132,17 +135,16 @@
       <!-- end markers -->
       <g class="tgt"><circle cx="240" cy="128" r="5"/><circle cx="392" cy="150" r="5"/><circle cx="448" cy="92" r="5"/></g>
       <!-- players: the human -->
-      <g class="ply"><circle cx="140" cy="300" r="20" class="ring"/><circle cx="140" cy="300" r="13"/><text x="140" y="305">问</text></g>
-      <g class="ply"><circle cx="260" cy="312" r="20" class="ring r2"/><circle cx="260" cy="312" r="13"/><text x="260" y="317">核</text></g>
-      <g class="ply"><circle cx="380" cy="300" r="20" class="ring r3"/><circle cx="380" cy="300" r="13"/><text x="380" y="305">建</text></g>
-      <g class="tag"><rect x="104" y="332" width="72" height="22" rx="11"/><text x="140" y="347">01 提问</text>
-        <rect x="224" y="344" width="72" height="22" rx="11"/><text x="260" y="359">02 核对</text>
-        <rect x="344" y="332" width="72" height="22" rx="11"/><text x="380" y="347">03 构建</text></g>
+      <g class="ply"><circle cx="140" cy="290" r="20" class="ring"/><circle cx="140" cy="290" r="13"/><text x="140" y="295">问</text></g>
+      <g class="ply"><circle cx="260" cy="290" r="20" class="ring r2"/><circle cx="260" cy="290" r="13"/><text x="260" y="295">核</text></g>
+      <g class="ply"><circle cx="380" cy="290" r="20" class="ring r3"/><circle cx="380" cy="290" r="13"/><text x="380" y="295">建</text></g>
+      <g class="tag"><rect x="104" y="320" width="72" height="22" rx="11"/><text x="140" y="335">01 提问</text>
+        <rect x="224" y="320" width="72" height="22" rx="11"/><text x="260" y="335">02 核对</text>
+        <rect x="344" y="320" width="72" height="22" rx="11"/><text x="380" y="335">03 构建</text></g>
       <!-- HUD -->
-      <g class="hud" stroke="#22d3ee" stroke-width="2" fill="none"><path d="M14 34V14h20M486 14h20v20M506 366v20h-20M34 386H14v-20"/></g>
       <text x="30" y="40" class="board-label">PLAY 01 · 先问，再核对，最后构建</text>
       <g class="status"><circle cx="420" cy="36" r="4"/><text x="430" y="40">AI RUNNING</text></g>
-      <text x="260" y="388" text-anchor="middle" class="cap">人类做决定 · AI 跑路线</text>
+      <text x="260" y="374" text-anchor="middle" class="cap">人类做决定 · AI 跑路线</text>
     </svg>
   </figure>
 </section>
@@ -361,24 +363,24 @@
   <p class="eyebrow"><span class="jn">17</span><span class="ek">MY STUDY</span></p>
   <h2>我的学习 · 英语</h2>
   <p class="sub">教练自己也在练：正在备考雅思，随时点开接着学。</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin-top:18px">
-    <a href="https://www.edx.org/learn/test-prep/the-university-of-queensland-ielts-academic-test-preparation" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit;background:#fff;border:2px solid #17332c;border-radius:16px;padding:18px 20px;box-shadow:0 6px 0 #17332c">
-      <span style="display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.08em;background:#f2c14e;color:#17332c;border-radius:999px;padding:2px 10px">IELTS · 雅思学术类</span>
-      <h3 style="margin:10px 0 4px;font-size:1.15rem;line-height:1.35">IELTS Academic Test Preparation</h3>
-      <p style="margin:0 0 8px;font-size:.88rem;opacity:.75">The University of Queensland（UQx）· edX</p>
-      <p style="margin:0 0 12px;line-height:1.6">昆士兰大学出品的雅思学术类自学课程，听、说、读、写四项系统备考，按自己的节奏学。</p>
-      <span style="font-weight:800;color:#1f7a72">去 edX 上课 ↗</span>
+  <div class="ms-grid">
+    <a href="https://www.edx.org/learn/test-prep/the-university-of-queensland-ielts-academic-test-preparation" target="_blank" rel="noopener" class="ms-card ms-course">
+      <span class="ms-tag">IELTS · 雅思学术类</span>
+      <h3>IELTS Academic Test Preparation</h3>
+      <p class="ms-src">The University of Queensland（UQx）· edX</p>
+      <p class="ms-desc">昆士兰大学出品的雅思学术类自学课程，听、说、读、写四项系统备考，按自己的节奏学。</p>
+      <span class="ms-go">去 edX 上课 ↗</span>
     </a>
-    <div style="background:#fffdf8;border:1px solid rgba(23,51,44,.18);border-radius:16px;padding:18px 20px">
-      <span style="display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.08em;background:#17332c;color:#f3ead7;border-radius:999px;padding:2px 10px">小白 5 步 · 免费旁听</span>
-      <ol style="margin:10px 0 0;padding-left:1.2em;line-height:1.7">
-        <li>用邮箱注册 edX 账号（免费）。</li>
-        <li>打开课程页点 Enroll，选 <b>Audit（旁听）</b>，不点 Upgrade 就不花钱。</li>
-        <li>先看课程介绍，弄清雅思学术类听、说、读、写四部分的题型。</li>
-        <li>每周 5–10 小时，8 周走完；每周固定两三个时段，像排班一样。</li>
-        <li>写作和口语录下来，对照四项评分标准自评，也可以让 AI 按标准打分，再改一遍。</li>
+    <div class="ms-card ms-steps">
+      <span class="ms-tag dark">小白 5 步 · 免费旁听</span>
+      <ol>
+        <li><span>用邮箱注册 edX 账号（免费）。</span></li>
+        <li><span>打开课程页点 Enroll，选 <b>Audit（旁听）</b>，不点 Upgrade 就不花钱。</span></li>
+        <li><span>先看课程介绍，弄清雅思学术类听、说、读、写四部分的题型。</span></li>
+        <li><span>每周 5–10 小时，8 周走完；每周固定两三个时段，像排班一样。</span></li>
+        <li><span>写作和口语录下来，对照四项评分标准自评，也可以让 AI 按标准打分，再改一遍。</span></li>
       </ol>
-      <p style="margin:10px 0 0;font-size:.85rem;opacity:.75">旁听免费但有访问期限，不含证书和部分评分作业；当前一期 12 月 8 日结束，之后会归档，建议尽早加入。</p>
+      <p class="ms-note">旁听免费但有访问期限，不含证书和部分评分作业；当前一期 12 月 8 日结束，之后会归档，建议尽早加入。</p>
     </div>
   </div>
 </section>
@@ -480,7 +482,7 @@
   <details class="muted mr-credits"><summary>音乐室曲目署名：10 首，均为 Kevin MacLeod (incompetech.com) · CC BY 4.0（点开查看）</summary><ol><li>“Gymnopedie No 1” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 01” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Peaceful Desolation” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Dreamer” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Touching Moments Two - Higher” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Gymnopedie No 2” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%202.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 02” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Lasting Hope” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Carefree” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Unity” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unity.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li></ol></details>
   <p class="ft-top"><a href="#top">回到顶部 ↑</a></p>
 </footer>
-<script src="assets/appv1.1.js?v=1.1"></script>
+<script src="assets/appv1.2.js?v=1.2"></script>
 <script src="assets/welcomev1.1.js?v=1.1"></script>
 <script src="assets/campv1.1.js?v=1.0" defer></script>
 <script src="assets/cursorv1.0.js?v=2.0.1" defer></script>
