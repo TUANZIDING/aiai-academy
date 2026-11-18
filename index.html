@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="assets/micro-hallv1.1.css?v=1.2">
 <link rel="stylesheet" href="assets/voices-homev1.1.css?v=1.1">
 <link rel="stylesheet" href="assets/home-polishv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-safetyv1.0.css?v=1.0">
 <link rel="stylesheet" href="assets/musicv1.0.css?v=1.0">
 <style>.brand .aiai-mark{height:38px;width:auto;display:block}.w-brand .aiai-mark{height:34px;width:auto;display:block}.w-brand .aiai-sub{display:flex;flex-direction:column;line-height:1.2;font-size:.92rem}.w-brand .aiai-sub small,.brand small{display:block;font-size:.6rem;letter-spacing:.2em;font-weight:500;opacity:.7}</style>
 <style>html.w-open .mroom,html.w-open body>.fb-ball,html.w-open body>.fb-trail{display:none}</style>
@@ -335,19 +336,17 @@
   <div class="library" id="libList"></div>
 </section>
 
-<section id="safety" class="section safety">
-  <div class="sec-art">
-  <div>
+<section id="safety" class="section safety" aria-labelledby="safetyH">
   <p class="eyebrow"><span class="jn">15</span><span class="ek">SAFETY</span></p>
-  <h2>AI 可以跑路线，<em>判断留给人。</em></h2>
-  <div class="rules">
-    <article><span>01</span><h3>患者隐私停在门外</h3><p>任何真实病历、影像、身份信息都不进入公共 AI。公开仓库只放代码与模拟数据。</p></article>
-    <article><span>02</span><h3>证据分三层</h3><p>每个论断标明：事实、关联还是推测。没有来源的结论不进课件。</p></article>
-    <article><span>03</span><h3>人类复核在环</h3><p>AI 产出的诊疗、统计、专利、投稿内容，都要由专业人员最终确认。</p></article>
-    <article><span>04</span><h3>失败即停</h3><p>证据不足时，宁可让 AI 说“查不到”，也不要让它编一个看似合理的答案。</p></article>
-  </div>
-  </div>
-  <figure class="rv"><img src="assets/home/home-safetyv1.0.webp?v=3.1" alt="吉祥物团子用放大镜核对 AI 递来的报告" loading="lazy" width="1000" height="750"></figure>
+  <h2 id="safetyH">AI 可以跑路线，<em>判断留给人。</em></h2>
+  <div class="sf-wrap">
+    <figure class="sf-fig rv"><img src="assets/home/home-safetyv1.0.webp?v=3.1" alt="吉祥物团子用放大镜核对 AI 递来的报告" loading="lazy" width="1000" height="747"></figure>
+    <ol class="sf-list" aria-label="四条安全边界">
+      <li class="sf-rule" style="--sc:var(--navy)"><span class="sf-n" aria-hidden="true">01</span><div><h3>患者隐私停在门外</h3><p>任何真实病历、影像、身份信息都不进入公共 AI。公开仓库只放代码与模拟数据。</p></div></li>
+      <li class="sf-rule" style="--sc:var(--orange)"><span class="sf-n" aria-hidden="true">02</span><div><h3>证据分三层</h3><p>每个论断标明：事实、关联还是推测。没有来源的结论不进课件。</p></div></li>
+      <li class="sf-rule" style="--sc:var(--turf)"><span class="sf-n" aria-hidden="true">03</span><div><h3>人类复核在环</h3><p>AI 产出的诊疗、统计、专利、投稿内容，都要由专业人员最终确认。</p></div></li>
+      <li class="sf-rule" style="--sc:#b9800f"><span class="sf-n" aria-hidden="true">04</span><div><h3>失败即停</h3><p>证据不足时，宁可让 AI 说“查不到”，也不要让它编一个看似合理的答案。</p></div></li>
+    </ol>
   </div>
 </section>
 
