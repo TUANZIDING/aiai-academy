@@ -73,3 +73,5 @@ a.mh-card:hover .mh-go b{background:var(--orange);transform:translateX(3px)}
 #microGrid.shelf{align-items:stretch}
 #microGrid.shelf>.mh-card{flex:0 0 calc((100% - 54px) / 3.3);align-self:stretch}
 @media (max-width:620px){#microGrid.shelf>.mh-card{flex-basis:calc((100% - 18px) / 1.15)}.mh-txt{padding:14px 16px 16px}.mh-card h3{font-size:1.12rem}}
+
+.mh-date{display:block;font:500 .76rem/1.4 system-ui;color:var(--muted);font-variant-numeric:tabular-nums;margin-bottom:.35rem}
