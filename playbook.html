@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习路线 · 五档战术 | aiai 人工智能学院</title>
+<link rel="icon" href="assets/aiai-wordmarkv1.0.webp">
+<meta name="description" content="AI 使用策略 L0–L4 五档路线、训练营、战术词典、装备库、安全边界与开源工具箱。">
+<link rel="stylesheet" href="assets/stylev1.0.css?v=2.0.1">
+<link rel="stylesheet" href="assets/welcomev1.0.css?v=2.0.1">
+<link rel="stylesheet" href="assets/campv1.0.css?v=1.3">
+<link rel="stylesheet" href="assets/theme-v3v1.0.css?v=3.1">
+<link rel="stylesheet" href="assets/theme-footballv1.0.css?v=3.1.1">
+<link rel="stylesheet" href="assets/gamesv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/videosv1.0.css?v=1.2">
+<link rel="stylesheet" href="assets/shelfv1.1.css?v=1.1">
+<link rel="stylesheet" href="assets/lessons-catalogv1.0.css?v=1.3">
+<link rel="stylesheet" href="assets/micro-hallv1.1.css?v=1.2">
+<link rel="stylesheet" href="assets/voices-homev1.1.css?v=1.1">
+<link rel="stylesheet" href="assets/home-polishv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-safetyv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-herov1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-herobooksv1.1.css?v=1.1">
+<link rel="stylesheet" href="assets/home-blocksv1.1.css?v=1.1">
+<link rel="stylesheet" href="assets/musicv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-hubv1.0.css?v=1.0">
+<style>.brand .aiai-mark{height:38px;width:auto;display:block}.w-brand .aiai-mark{height:34px;width:auto;display:block}.w-brand .aiai-sub{display:flex;flex-direction:column;line-height:1.2;font-size:.92rem}.w-brand .aiai-sub small,.brand small{display:block;font-size:.6rem;letter-spacing:.2em;font-weight:500;opacity:.7}</style>
+<style>html.w-open .mroom,html.w-open body>.fb-ball,html.w-open body>.fb-trail{display:none}</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+
+<div class="mroom" id="mroom" data-list="data/musicv1.0.json?v=1.0">
+  <audio id="bgm" preload="none"></audio>
+  <button class="mr-fab" type="button" aria-expanded="false" aria-pressed="false" aria-controls="mrPanel" aria-label="打开音乐室" title="aiai 音乐室">♫<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <section class="mr-panel" id="mrPanel" aria-label="aiai 音乐室" hidden>
+    <div class="mr-head"><span class="mr-k">aiai · MUSIC ROOM</span><span class="mr-count">随机漫游 · 10 首</span><button class="mr-min" type="button" aria-label="收起音乐室" title="收起">−</button></div>
+    <div class="mr-now"><button class="mr-play" type="button" aria-label="播放">▶</button><div class="mr-info"><b class="mr-t">轻音乐</b><span class="mr-a">Kevin MacLeod · CC BY 4.0</span><span class="mr-st" role="status">点 ▶ 开始，不会自动播放</span></div></div>
+    <div class="mr-bar" aria-hidden="true"><i></i></div>
+    <div class="mr-ctl"><button class="mr-prev" type="button" aria-label="上一首">‹‹</button><button class="mr-next" type="button" aria-label="下一首">››</button><button class="mr-shuf" type="button" aria-pressed="true" title="随机漫游">⤮ 随机漫游</button><span class="mr-time">0:00</span></div>
+    <div class="mr-foot"><label class="mr-volw"><span aria-hidden="true">♪</span><input class="mr-vol" type="range" min="0" max="100" step="1" value="30" aria-label="音量"></label><button class="mr-listbtn" type="button" aria-expanded="false" aria-controls="mrList">☷ 歌单</button></div>
+    <div class="mr-list" id="mrList" hidden><p>选择此刻的旋律</p><ol></ol></div>
+  </section>
+</div>
+
+<header class="nav">
+  <a class="brand" href="./" aria-label="aiai 人工智能学院 首页">
+    <img class="aiai-mark" src="assets/aiai-wordmarkv1.0.webp" alt="aiai">
+    <span>人工智能学院<small>AI × ART ACADEMY</small></span>
+  </a>
+  <nav aria-label="主导航">
+    <a href="#playbook" aria-current="page">学习路线</a>
+    <a href="works">作品</a>
+    <a href="watch">放映厅</a>
+    <a href="courses">课件</a>
+    <a href="frontier-watch">前沿观察</a>
+    <a href="watch#voices" class="nav-voices">AI VOICES</a>
+    <details class="nav-more"><summary><span class="nm-d">更多</span><span class="nm-m">菜单</span></summary><div class="menu">
+      <p class="nm-h nm-only">主入口</p>
+      <a class="nm-only" href="#playbook">学习路线</a>
+      <a class="nm-only" href="works">作品馆</a>
+      <a class="nm-only" href="watch">放映厅</a>
+      <a class="nm-only" href="courses">课件馆</a>
+      <a class="nm-only" href="frontier-watch">前沿观察</a>
+      <a class="nm-only" href="watch#voices">AI VOICES</a>
+      <p class="nm-h">学院与场馆</p>
+      <a href="./#academy">学院总览</a>
+      <a href="./#recent">最近更新</a>
+      <a href="works#games">游戏馆</a>
+      <a href="courses#micro">医学教学馆</a>
+      <a href="#camp">训练营</a>
+      <p class="nm-h">工具与延伸</p>
+      <a href="#concepts">战术词典</a>
+      <a href="#gear">装备库</a>
+      <a href="#library">延伸学习</a>
+      <a href="#toolbox">开源工具箱</a>
+      <a href="#mystudy">我的学习</a>
+      <p class="nm-h">边界与关于</p>
+      <a href="#safety">安全边界</a>
+      <a href="./#about">关于</a>
+      <a href="#site-map">站点地图</a>
+    </div></details>
+  </nav>
+  <a class="btn ghost" href="./" title="回到学院首页">学院首页</a>
+  <button class="btn ghost" id="projector" aria-pressed="false" title="线下投屏时放大字号">投屏模式</button>
+</header>
+
+<main id="main">
+<div class="page-head" id="top">
+  <p class="ph-crumb"><a href="./">aiai 人工智能学院</a> / 学习路线</p>
+  <p class="ph-k">PLAYBOOK</p>
+  <h1>五档战术，<em>一档一档往前推。</em></h1>
+  <p class="ph-lede">从 L0 会问到 L4 会治理。每一档配训练营的课、战术词典里的概念、装备库里的工具，再守住四条安全边界。</p>
+  <ul class="ph-jump" aria-label="本页目录"><li><a href="#playbook"><i>01</i>五档路线</a></li><li><a href="#camp"><i>02</i>训练营</a></li><li><a href="#concepts"><i>03</i>战术词典</a></li><li><a href="#gear"><i>04</i>装备库</a></li><li><a href="#safety"><i>05</i>安全边界</a></li><li><a href="#toolbox"><i>06</i>开源工具箱</a></li><li><a href="#library"><i>07</i>延伸学习</a></li><li><a href="#mystudy"><i>08</i>我的学习</a></li></ul>
+</div>
+<section id="playbook" class="section">
+  <p class="eyebrow"><span class="jn">01</span><span class="ek">PLAYBOOK</span></p>
+  <h2>AI 使用策略 · 五档战术路线</h2>
+  <p class="sub">像橄榄球推进码数一样，一档一档往前推。点击任一档，作品馆只显示这一档的示范作品。</p>
+  <ol class="levels" id="levels"></ol>
+</section>
+
+<section id="camp" class="section camp">
+  <p class="eyebrow"><span class="jn">02</span><span class="ek">TRAINING CAMP</span></p>
+  <p class="lc-kick">TRAINING CAMP / 训练营</p>
+  <h2 class="lc-h">一堂一个招式，<em>练完就能上场。</em></h2>
+  <p class="lc-lede">丁医生原创的 <span data-n="camp">22</span> 堂 AI 战术课：每堂配一个球场比喻、一个急诊或科研里的真实场景、一道课堂练习。10 到 45 分钟一堂，按顺序练，也可以挑着练。</p>
+  <hr class="lc-rule">
+  <h3 class="lc-find">找到想练的课程</h3>
+  <div class="lc-chips" role="group" aria-label="训练营分组" id="campChips"></div>
+  <p class="lc-line" id="campLine" aria-live="polite"></p>
+  <div class="lc-list" id="campTracks"></div>
+  <button type="button" class="lc-more" id="campMore" hidden></button>
+</section>
+
+<div class="camp-reader" id="campReader" hidden role="dialog" aria-modal="true" aria-labelledby="crTitle">
+  <div class="cr-backdrop" data-cr-close></div>
+  <article class="cr-sheet">
+    <button class="cr-x" data-cr-close aria-label="关闭">×</button>
+    <div id="crBody"></div>
+  </article>
+</div>
+
+<section id="concepts" class="section">
+  <p class="eyebrow"><span class="jn">03</span><span class="ek">GLOSSARY</span></p>
+  <h2>战术词典 · <span data-n="concepts">23</span> 个必懂 AI 概念</h2>
+  <p class="sub">每个概念一句话讲清楚，再配一个橄榄球比喻。按 L0–L4 排列，跟着档位学；点“深入学”跳到好友的完整课件。</p>
+  <div class="filters" role="toolbar" aria-label="按档位看概念" id="conceptFilters"></div>
+  <div class="concepts" id="conceptGrid"></div>
+</section>
+
+<section id="gear" class="section">
+  <p class="eyebrow"><span class="jn">04</span><span class="ek">GEAR</span></p>
+  <h2>装备库 · 常用 AI 工具怎么选</h2>
+  <p class="sub">不求全，只列课上真正会用到的。每件装备写清楚：擅长什么、医生怎么用、要小心什么。</p>
+  <div class="gear" id="gearGrid"></div>
+</section>
+
+<section id="safety" class="section safety" aria-labelledby="safetyH">
+  <p class="eyebrow"><span class="jn">05</span><span class="ek">SAFETY</span></p>
+  <h2 id="safetyH">AI 可以跑路线，<em>判断留给人。</em></h2>
+  <div class="sf-wrap">
+    <figure class="sf-fig rv"><img src="assets/home/home-safetyv1.0.webp?v=3.1" alt="吉祥物团子用放大镜核对 AI 递来的报告" loading="lazy" width="1000" height="747"></figure>
+    <ol class="sf-list" aria-label="四条安全边界">
+      <li class="sf-rule" style="--sc:var(--navy)"><span class="sf-n" aria-hidden="true">01</span><div><h3>患者隐私停在门外</h3><p>任何真实病历、影像、身份信息都不进入公共 AI。公开仓库只放代码与模拟数据。</p></div></li>
+      <li class="sf-rule" style="--sc:var(--orange)"><span class="sf-n" aria-hidden="true">02</span><div><h3>证据分三层</h3><p>每个论断标明：事实、关联还是推测。没有来源的结论不进课件。</p></div></li>
+      <li class="sf-rule" style="--sc:var(--turf)"><span class="sf-n" aria-hidden="true">03</span><div><h3>人类复核在环</h3><p>AI 产出的诊疗、统计、专利、投稿内容，都要由专业人员最终确认。</p></div></li>
+      <li class="sf-rule" style="--sc:#b9800f"><span class="sf-n" aria-hidden="true">04</span><div><h3>失败即停</h3><p>证据不足时，宁可让 AI 说“查不到”，也不要让它编一个看似合理的答案。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="toolbox" class="section">
+  <p class="eyebrow"><span class="jn">06</span><span class="ek">TOOLBOX</span></p>
+  <h2>开源工具箱</h2>
+  <p class="sub">我收藏并在用的他人开源项目（fork），课上作为“装备库”介绍，和我自己的作品分开。</p>
+  <div class="tools" id="tools"></div>
+</section>
+
+<section id="library" class="section">
+  <p class="eyebrow"><span class="jn">07</span><span class="ek">FILM ROOM</span></p>
+  <h2>延伸学习 · 录像室</h2>
+  <p class="sub" id="libCredit"></p>
+  <div class="filters" role="toolbar" aria-label="按主题筛选课程" id="libFilters"></div>
+  <div class="library" id="libList"></div>
+</section>
+
+<section id="mystudy" class="section">
+  <p class="eyebrow"><span class="jn">08</span><span class="ek">MY STUDY</span></p>
+  <h2>我的学习 · 英语</h2>
+  <p class="sub">教练自己也在练：正在备考雅思，随时点开接着学。</p>
+  <div class="ms-grid">
+    <a href="https://www.edx.org/learn/test-prep/the-university-of-queensland-ielts-academic-test-preparation" target="_blank" rel="noopener" class="ms-card ms-course">
+      <span class="ms-tag">IELTS · 雅思学术类</span>
+      <h3>IELTS Academic Test Preparation</h3>
+      <p class="ms-src">The University of Queensland（UQx）· edX</p>
+      <p class="ms-desc">昆士兰大学出品的雅思学术类自学课程，听、说、读、写四项系统备考，按自己的节奏学。</p>
+      <ul class="ms-skills" aria-label="四项技能"><li><b>听</b><small>LISTENING</small></li><li><b>说</b><small>SPEAKING</small></li><li><b>读</b><small>READING</small></li><li><b>写</b><small>WRITING</small></li></ul>
+      <span class="ms-go">去 edX 上课 ↗</span>
+    </a>
+    <div class="ms-card ms-steps">
+      <span class="ms-tag dark">小白 5 步 · 免费旁听</span>
+      <ol>
+        <li><span>用邮箱注册 edX 账号（免费）。</span></li>
+        <li><span>打开课程页点 Enroll，选 <b>Audit（旁听）</b>，不点 Upgrade 就不花钱。</span></li>
+        <li><span>先看课程介绍，弄清雅思学术类听、说、读、写四部分的题型。</span></li>
+        <li><span>每周 5–10 小时，8 周走完；每周固定两三个时段，像排班一样。</span></li>
+        <li><span>写作和口语录下来，对照四项评分标准自评，也可以让 AI 按标准打分，再改一遍。</span></li>
+      </ol>
+      <p class="ms-note">旁听免费但有访问期限，不含证书和部分评分作业；当前一期 12 月 8 日结束，之后会归档，建议尽早加入。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="endzone" aria-hidden="true"><span>AIAI</span><span>AI × ART ACADEMY</span></div>
+  <div class="ft-grid">
+    <nav class="ft-map" id="site-map" aria-label="站点地图">
+      <div class="ft-col"><h4>学院</h4>
+        <a href="./">首页</a><a href="./#academy">学院总览</a><a href="./#recent">最近更新</a><a href="#playbook">学习路线</a><a href="#concepts">战术词典</a><a href="#gear">装备库</a><a href="#camp">训练营</a><a href="#library">延伸学习</a><a href="welcome/">欢迎页</a>
+      </div>
+      <div class="ft-col"><h4>场馆</h4>
+        <a href="works">作品馆</a><a href="works#games">游戏馆简介</a><a href="games/">游戏馆大厅</a><a href="english-hall/">英语听说馆</a><a href="watch">放映厅</a><a href="courses">课件馆</a><a href="courses#micro">医学教学馆</a>
+      </div>
+      <div class="ft-col"><h4>前沿观察</h4>
+        <a href="frontier-watch">前沿观察目录</a>
+        <a href="frontier/gemini4-brief/gemini4-briefv1.0.html">前沿速递 · 第 2 期</a>
+        <a href="frontier/llm-medsci-rankv1.0.html">医学科研大模型选型榜</a>
+        <a href="frontier/ai-med-briefv1.0.html">前沿速递 · 第 1 期</a>
+        <a href="frontier/rfd4-proteinav1.1.html">AI 设计酶 RFD4</a>
+        <a href="frontier/health-agentv1.1.html">个人健康智能体</a>
+        <a href="frontier/face-agev1.1.html">自拍里的健康时钟</a>
+        <a href="frontier/emg-forcev1.1.html">腕部肌电读手指力</a>
+        <a href="news/news-001v1.0.html">AIAI NEWS 001（预览）</a>
+      </div>
+      <div class="ft-col"><h4>AI VOICES</h4>
+        <a href="watch#voices">AI VOICES 目录</a>
+        <a href="voices/listening.html">短片精听选片室</a>
+        <a href="voices/voices-001v1.1.html">001 卡帕西</a>
+        <a href="voices/voices-002v1.1.html">002 黄仁勋 · 台大</a>
+        <a href="voices/voices-003v1.1.html">003 马斯克</a>
+        <a href="voices/voices-004v1.1.html">004 李飞飞</a>
+        <a href="voices/voices-005v1.1.html">005 黄仁勋 · 斯坦福</a>
+        <a href="voices/voices-006v1.1.html">006 黄仁勋 · 加州理工</a>
+        <a href="voices/voices-007v1.0.html">007 Gabrielle Lyon 访谈</a>
+      </div>
+      <div class="ft-col"><h4>课件</h4>
+        <a href="courses">课件馆目录</a>
+        <a href="lessons/codex-research/codex-researchv0.2.html">用 Codex 做科研</a>
+        <a href="lessons/loop-graph-playbookv2.2.html">Loop 与 Graph</a>
+        <a href="lessons/kosmos-lite-coursev1.0.html">Kosmos-lite</a>
+        <a href="lessons/phd-journeyv2.0.html">我的博士申请路线图</a>
+        <details class="ft-more"><summary>更多课件</summary>
+        <a href="lessons/medsci-2dayv1.0.html">两天工作坊课纲</a>
+        <a href="lessons/medsci-onepagev1.0.html">一页纸课纲</a>
+        <a href="lessons/ai-historyv1.0.html">AI 七十年</a>
+        <a href="lessons/ai-judgmentv1.0.html">守住判断</a>
+        <a href="lessons/onco-guidev1.0.html">OnCo 入门</a>
+        <a href="lessons/rcm-paperv1.0.html">RCM 论文精读</a>
+        <a href="lessons/cell-explorerv1.0.html">动物细胞漫游</a>
+        <a href="lessons/neuron-explorerv1.0.html">神经元漫游</a>
+        <a href="lessons/exosome-explorerv1.0.html">外泌体漫游</a>
+        <a href="lessons/ev-isolation-guidev1.0.html">EV 提取指南</a>
+        <a href="lessons/fracture-healing/fracture-healingv0.4.html">胫骨骨折愈合 3D</a>
+        <a href="lessons/cads-ct-teaching/cads-ct-teachingv1.1.html">CADS 全身 CT 阅片</a>
+        </details>
+      </div>
+      <div class="ft-col"><h4>边界与关于</h4>
+        <a href="#safety">安全边界</a><a href="#toolbox">开源工具箱</a><a href="#mystudy">我的学习</a><a href="./#about">关于</a><a href="https://tuanziding.github.io/" target="_blank" rel="noopener">个人主页 ↗</a><a href="https://github.com/TUANZIDING" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </nav>
+    <figure class="ft-qr" id="share-qr">
+      <img src="assets/home/share-qrv1.0.png?v=1.0" alt="aiai-academy.com 网站二维码" width="232" height="232" loading="lazy">
+      <figcaption><b>扫码分享</b><span>把学院分享给同事和朋友</span><a href="assets/home/share-qrv1.0.png?v=1.0" download="aiai-academy-qrv1.0.png">下载二维码 ↓</a></figcaption>
+    </figure>
+  </div>
+  <p>aiai 人工智能学院 · Learn AI. Verify Everything. Build for Care.</p>
+  <p class="muted" id="updated"></p>
+  <details class="muted mr-credits"><summary>音乐室曲目署名：10 首，均为 Kevin MacLeod (incompetech.com) · CC BY 4.0（点开查看）</summary><ol><li>“Gymnopedie No 1” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 01” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Peaceful Desolation” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Dreamer” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Touching Moments Two - Higher” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Gymnopedie No 2” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%202.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 02” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Lasting Hope” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Carefree” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Unity” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unity.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li></ol></details>
+  <p class="ft-top"><a href="#top">回到顶部 ↑</a></p>
+</footer>
+<script src="assets/appv1.3.js?v=1.3"></script>
+<script src="assets/campv1.1.js?v=1.0" defer></script>
+<script src="assets/cursorv1.0.js?v=2.0.1" defer></script>
+<script src="assets/home-v3v1.0.js?v=3.0.1" defer></script>
+<script src="assets/shelfv1.2.js?v=1.2" defer></script>
+<script src="assets/hashalignv1.0.js?v=1.0" defer></script>
+<script src="assets/musicv1.0.js?v=1.0" defer></script>
+<script>document.addEventListener("click",e=>{const d=document.querySelector(".nav-more[open]");if(d&&(!d.contains(e.target)||e.target.closest(".menu a")))d.removeAttribute("open")});</script>
+</body>
+</html>

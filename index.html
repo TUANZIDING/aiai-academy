@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/* 旧锚点兼容：/#playbook、/#micro、/#camp-xxx、/#v-xxx 等改跳到对应子页面（保留 ?参数 与 #锚点） */
+(function(){var M={playbook:'playbook',camp:'playbook',concepts:'playbook',gear:'playbook',safety:'playbook',toolbox:'playbook',library:'playbook',mystudy:'playbook',gallery:'works',games:'works',lessons:'courses',micro:'courses',medhall:'courses',videos:'watch',voices:'watch',news:'watch',frontier:'frontier-watch'};
+function go(){var k=location.hash.slice(1);if(!k)return;try{k=decodeURIComponent(k)}catch(e){}var p=M[k]||(/^camp-/.test(k)?'playbook':/^(v|reel)-/.test(k)?'watch':'');if(!p)return;var s=location.search;
+if((k==='micro'||k==='medhall')&&!/[?&]track=/.test(s)&&/^https:\/\/aiai-cervical-spine-3d\.pages\.dev\//.test(document.referrer))s+=(s?'&':'?')+'track=clinical';
+location.replace(p+s+'#'+k)}go();addEventListener('hashchange',go)})();</script>
 <title>aiai 人工智能学院 · AI 战术手册 | AIAI Academy</title>
 <link rel="icon" href="assets/aiai-wordmarkv1.0.webp">
 <meta name="description" content="丁海祥（急诊创伤外科医生）的 AI 使用策略教学站：L0–L4 战术路线、可点开的开源作品、线上线下课件。">
@@ -23,11 +28,13 @@
 <link rel="stylesheet" href="assets/home-herobooksv1.1.css?v=1.1">
 <link rel="stylesheet" href="assets/home-blocksv1.1.css?v=1.1">
 <link rel="stylesheet" href="assets/musicv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-hubv1.0.css?v=1.0">
 <style>.brand .aiai-mark{height:38px;width:auto;display:block}.w-brand .aiai-mark{height:34px;width:auto;display:block}.w-brand .aiai-sub{display:flex;flex-direction:column;line-height:1.2;font-size:.92rem}.w-brand .aiai-sub small,.brand small{display:block;font-size:.6rem;letter-spacing:.2em;font-weight:500;opacity:.7}</style>
 <style>html.w-open .mroom,html.w-open body>.fb-ball,html.w-open body>.fb-trail{display:none}</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
+
 <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-label="aiai 人工智能学院欢迎页"><iframe id="wEnter" src="welcome/" title="aiai 人工智能学院 · 从一个问题出发" style="display:block;width:100%;height:100%;border:0"></iframe></div>
 
 <div class="mroom" id="mroom" data-list="data/musicv1.0.json?v=1.0">
@@ -49,34 +56,34 @@
     <span>人工智能学院<small>AI × ART ACADEMY</small></span>
   </a>
   <nav aria-label="主导航">
-    <a href="#playbook">学习路线</a>
-    <a href="#gallery">作品</a>
-    <a href="#videos">放映厅</a>
-    <a href="#lessons">课件</a>
-    <a href="#frontier">前沿观察</a>
-    <a href="#voices" class="nav-voices">AI VOICES</a>
+    <a href="playbook">学习路线</a>
+    <a href="works">作品</a>
+    <a href="watch">放映厅</a>
+    <a href="courses">课件</a>
+    <a href="frontier-watch">前沿观察</a>
+    <a href="watch#voices" class="nav-voices">AI VOICES</a>
     <details class="nav-more"><summary><span class="nm-d">更多</span><span class="nm-m">菜单</span></summary><div class="menu">
       <p class="nm-h nm-only">主入口</p>
-      <a class="nm-only" href="#playbook">学习路线</a>
-      <a class="nm-only" href="#gallery">作品馆</a>
-      <a class="nm-only" href="#videos">放映厅</a>
-      <a class="nm-only" href="#lessons">课件馆</a>
-      <a class="nm-only" href="#frontier">前沿观察</a>
-      <a class="nm-only" href="#voices">AI VOICES</a>
+      <a class="nm-only" href="playbook">学习路线</a>
+      <a class="nm-only" href="works">作品馆</a>
+      <a class="nm-only" href="watch">放映厅</a>
+      <a class="nm-only" href="courses">课件馆</a>
+      <a class="nm-only" href="frontier-watch">前沿观察</a>
+      <a class="nm-only" href="watch#voices">AI VOICES</a>
       <p class="nm-h">学院与场馆</p>
-      <a href="#academy">学院</a>
+      <a href="#academy">学院总览</a>
       <a href="#recent">最近更新</a>
-      <a href="#games">游戏馆</a>
-      <a href="#micro">医学教学馆</a>
-      <a href="#camp">训练营</a>
+      <a href="works#games">游戏馆</a>
+      <a href="courses#micro">医学教学馆</a>
+      <a href="playbook#camp">训练营</a>
       <p class="nm-h">工具与延伸</p>
-      <a href="#concepts">战术词典</a>
-      <a href="#gear">装备库</a>
-      <a href="#library">延伸学习</a>
-      <a href="#toolbox">开源工具箱</a>
-      <a href="#mystudy">我的学习</a>
+      <a href="playbook#concepts">战术词典</a>
+      <a href="playbook#gear">装备库</a>
+      <a href="playbook#library">延伸学习</a>
+      <a href="playbook#toolbox">开源工具箱</a>
+      <a href="playbook#mystudy">我的学习</a>
       <p class="nm-h">边界与关于</p>
-      <a href="#safety">安全边界</a>
+      <a href="playbook#safety">安全边界</a>
       <a href="#about">关于</a>
       <a href="#site-map">站点地图</a>
     </div></details>
@@ -93,8 +100,8 @@
     <h1>先会用，<br><em>再用对。</em></h1>
     <p class="lead">一名急诊创伤外科医生的 AI 实战课：每一招都配一个能点开的真实作品，每一个结论都要能被核查。</p>
     <div class="cta">
-      <a class="btn primary" href="#playbook">从 L0 开始 →</a>
-      <a class="btn ghost" href="#gallery">直接看作品</a>
+      <a class="btn primary" href="playbook">从 L0 开始 →</a>
+      <a class="btn ghost" href="works">直接看作品</a>
     </div>
    </div>
     <ul class="stats" id="stats" aria-label="站点数据"></ul>
@@ -103,250 +110,47 @@
   <figure class="hero-books" aria-label="AI PLAYBOOK 全 5 册：L1–L4 叠成一摞，第 1 册 L0 立在最上面">
     <div class="hbk-stage"><div class="hbk-scene"><div class="hbk-pile">
       <span class="hbk-floor" aria-hidden="true"></span>
-      <a class="lb v4" href="#playbook" style="--k:0" aria-label="第 5 册 L4 会治理：可审计智能体、可复现科研：让 AI 出错时能被发现。"><span class="ls"><span class="sh-l">L4</span><span class="sh-n">会治理</span><span class="sh-en">GOVERN</span><span class="sh-gap"></span><span class="sh-m">第 五 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
-      <a class="lb v3" href="#playbook" style="--k:1" aria-label="第 4 册 L3 会做作品：互动课件、3D 图谱、亲子读物，做成能点开的东西。"><span class="ls"><span class="sh-l">L3</span><span class="sh-n">会做作品</span><span class="sh-en">BUILD</span><span class="sh-gap"></span><span class="sh-m">第 四 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
-      <a class="lb v2" href="#playbook" style="--k:2" aria-label="第 3 册 L2 会搭流程：把一次好结果变成可复用的技能和工作流。"><span class="ls"><span class="sh-l">L2</span><span class="sh-n">会搭流程</span><span class="sh-en">WORKFLOW</span><span class="sh-gap"></span><span class="sh-m">第 三 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
-      <a class="lb v1" href="#playbook" style="--k:3" aria-label="第 2 册 L1 会核对：每个论断找到出处，分清事实、关联与推测。"><span class="ls"><span class="sh-l">L1</span><span class="sh-n">会核对</span><span class="sh-en">VERIFY</span><span class="sh-gap"></span><span class="sh-m">第 二 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
-      <a class="vol top v0" href="#playbook" style="--i:0" aria-label="第 1 册 L0 会问：把临床问题说清楚：角色、背景、目标、格式。（AI PLAYBOOK 医生的 AI 战术手册，丁海祥 著）"><span class="bk"><span class="bf main"><span class="pb-top"><span>AIAI ACADEMY</span><span>全 5 册 · 第 1 册</span></span><span class="pb-title"><b>AI</b><b>PLAYBOOK</b></span><span class="pb-zh">医生的 AI 战术手册</span><span class="pb-yards" aria-hidden="true"><i data-l="L4">会治理</i><i data-l="L3">会做作品</i><i data-l="L2">会搭流程</i><i data-l="L1">会核对</i><i data-l="L0">会问</i></span><span class="pb-by">丁海祥 著<span class="pb-role"> · 急诊创伤外科医生</span></span><span class="pb-seal" aria-hidden="true"><b data-stat="0">28</b><small>个真实作品<br>全部可点开</small></span></span><span class="bs" aria-hidden="true"><span class="sp-no">一</span><span class="sp-n">会问</span><span class="sp-l">L0</span><span class="sp-m">AI PLAYBOOK</span><span class="sp-by">丁海祥</span></span><span class="be" aria-hidden="true"></span><span class="bt" aria-hidden="true"></span></span><span class="bsh" aria-hidden="true"></span></a>
+      <a class="lb v4" href="playbook" style="--k:0" aria-label="第 5 册 L4 会治理：可审计智能体、可复现科研：让 AI 出错时能被发现。"><span class="ls"><span class="sh-l">L4</span><span class="sh-n">会治理</span><span class="sh-en">GOVERN</span><span class="sh-gap"></span><span class="sh-m">第 五 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
+      <a class="lb v3" href="playbook" style="--k:1" aria-label="第 4 册 L3 会做作品：互动课件、3D 图谱、亲子读物，做成能点开的东西。"><span class="ls"><span class="sh-l">L3</span><span class="sh-n">会做作品</span><span class="sh-en">BUILD</span><span class="sh-gap"></span><span class="sh-m">第 四 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
+      <a class="lb v2" href="playbook" style="--k:2" aria-label="第 3 册 L2 会搭流程：把一次好结果变成可复用的技能和工作流。"><span class="ls"><span class="sh-l">L2</span><span class="sh-n">会搭流程</span><span class="sh-en">WORKFLOW</span><span class="sh-gap"></span><span class="sh-m">第 三 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
+      <a class="lb v1" href="playbook" style="--k:3" aria-label="第 2 册 L1 会核对：每个论断找到出处，分清事实、关联与推测。"><span class="ls"><span class="sh-l">L1</span><span class="sh-n">会核对</span><span class="sh-en">VERIFY</span><span class="sh-gap"></span><span class="sh-m">第 二 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
+      <a class="vol top v0" href="playbook" style="--i:0" aria-label="第 1 册 L0 会问：把临床问题说清楚：角色、背景、目标、格式。（AI PLAYBOOK 医生的 AI 战术手册，丁海祥 著）"><span class="bk"><span class="bf main"><span class="pb-top"><span>AIAI ACADEMY</span><span>全 5 册 · 第 1 册</span></span><span class="pb-title"><b>AI</b><b>PLAYBOOK</b></span><span class="pb-zh">医生的 AI 战术手册</span><span class="pb-yards" aria-hidden="true"><i data-l="L4">会治理</i><i data-l="L3">会做作品</i><i data-l="L2">会搭流程</i><i data-l="L1">会核对</i><i data-l="L0">会问</i></span><span class="pb-by">丁海祥 著<span class="pb-role"> · 急诊创伤外科医生</span></span><span class="pb-seal" aria-hidden="true"><b data-stat="0">28</b><small>个真实作品<br>全部可点开</small></span></span><span class="bs" aria-hidden="true"><span class="sp-no">一</span><span class="sp-n">会问</span><span class="sp-l">L0</span><span class="sp-m">AI PLAYBOOK</span><span class="sp-by">丁海祥</span></span><span class="be" aria-hidden="true"></span><span class="bt" aria-hidden="true"></span></span><span class="bsh" aria-hidden="true"></span></a>
     </div></div></div>
   </figure>
   <script src="assets/herobooksv1.0.js?v=1.0"></script>
 </section>
 
-<section id="academy" class="section academy">
-  <div class="box-head rv">
-    <div><p class="eyebrow"><span class="jn">01</span><span class="ek">THE ACADEMY</span></p><h2>一盒，装下整座<em>训练场</em>。</h2></div>
-    <p>五个入口，从第一次打开 AI，到做出自己的作品。每一招都有能点开的真实案例。</p>
-  </div>
-  <div class="bento">
-    <a class="bx w3 rv" href="#camp"><div class="pic"><img src="assets/home/home-campv1.0.webp?v=3.1" alt="吉祥物团子教练在桌面球场上讲战术" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">TRAINING CAMP</span><h3>训练营</h3><p>每堂课一个球场比喻、一个急诊或科研场景、一道课堂练习。</p><div class="n"><b data-n="camp">22<small>堂课</small></b><span>开始训练 →</span></div></div></a>
-    <a class="bx w3 rv" href="#lessons"><div class="pic"><img src="assets/home/home-lessonsv1.0.webp?v=3.1" alt="吉祥物团子医生在投影前讲课" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">LESSONS</span><h3>课件馆</h3><p>投屏课件、实战案例和示范路线，按主题筛选。</p><div class="n"><b data-n="lessons">12<small>门课件</small></b><span>看课件 →</span></div></div></a>
-    <a class="bx w2 rv" href="#gallery"><div class="pic"><img src="assets/home/home-galleryv1.0.webp?v=3.1" alt="吉祥物团子把作品摆上书架" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">GALLERY</span><h3>作品馆</h3><p>我在 GitHub 公开的项目，很多可以课上直接打开。</p><div class="n"><b data-n="projects">28<small>个作品</small></b><span>逛一逛 →</span></div></div></a>
-    <a class="bx w2 rv" href="#concepts"><div class="pic"><img src="assets/home/home-gearv1.0.webp?v=3.1" alt="吉祥物团子打开装满 AI 工具的储物柜" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">GLOSSARY · GEAR</span><h3>战术词典 · 装备库</h3><p>必懂概念配球场比喻，常用工具写清怎么用、小心什么。</p><div class="n"><b data-n="concepts">23<small>个概念</small></b><span>查词典 →</span></div></div></a>
-    <a class="bx w2 rv" href="#library"><div class="pic"><img src="assets/home/home-libraryv1.0.webp?v=3.1" alt="吉祥物团子在录像室看比赛回放" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">FILM ROOM</span><h3>录像室</h3><p>好友课程与优质资源，按主题整理，想深入就点进去。</p><div class="n"><b data-n="library">24<small>节延伸课</small></b><span>去看看 →</span></div></div></a>
-    <a class="bx w6 wide rv" href="#games"><div class="pic"><img src="games/assets/hall-herov2.0.webp" alt="团子和小机器人在摆满棋盘、谜题和英语绘本的游戏室里（AI 生成）" loading="lazy" width="1376" height="768"></div>
-      <div class="txt"><span class="k">PLAYGROUND</span><h3>团子游戏馆</h3><p>用 AI 做给孩子的 11 款小游戏：棋类、益智、英语、闯关。课上就是一个“从想法到产品”的完整案例。</p><div class="n"><b>11<small>款游戏</small></b><span>进去玩 →</span></div></div></a>
-  </div>
-  <div class="news rv">
-    <div class="news-head"><h3><span class="gd">GAME DAY</span>赛程 · 最近更新</h3><span>为 10 月 31 日梅斯线下工作坊准备</span></div>
-    <div class="news-row">
-      <a class="nw" href="lessons/medsci-2dayv1.0.html"><i>课纲</i><span><b>AI 进医院、进实验室、进家门 · 两天工作坊</b><small>10 个模块，讲练交替 · 2026-10-27</small></span></a>
-      <a class="nw" href="lessons/medsci-onepagev1.0.html"><i>投屏</i><span><b>一页纸课纲：开场直接投屏</b><small>D1 教学 · D2 科研与孩子 · 2026-10-27</small></span></a>
-      <a class="nw" href="lessons/ai-historyv1.0.html"><i>故事课</i><span><b>七十年一场比赛：AI 是怎么走到今天的</b><small>新结尾：让 AI 讲一遍，你来当裁判 · 2026-10-27</small></span></a>
-    </div>
-  </div>
-</section>
-
 <section id="recent" class="section recent" aria-labelledby="recentH">
   <div class="box-head">
-    <div><p class="eyebrow"><span class="jn">02</span><span class="ek">LATEST UPDATES</span></p><h2 id="recentH">最近<em>更新</em></h2></div>
+    <div><p class="eyebrow"><span class="jn">01</span><span class="ek">LATEST UPDATES</span></p><h2 id="recentH">最近<em>更新</em></h2></div>
     <p>前沿观察、课件馆、AI VOICES 和放映厅里最新的 6 项，按日期从新到旧排；只收有明确日期的内容。</p>
   </div>
   <div class="rc-rail" id="recentRail" aria-live="polite"><p class="rc-empty">正在整理最近更新……</p></div>
-  <noscript><p><a href="#frontier">前沿观察</a> · <a href="#lessons">课件馆</a> · <a href="#voices">AI VOICES</a> · <a href="#videos">放映厅</a></p></noscript>
+  <noscript><p><a href="frontier-watch">前沿观察</a> · <a href="courses">课件馆</a> · <a href="watch#voices">AI VOICES</a> · <a href="watch">放映厅</a></p></noscript>
 </section>
 
-<section id="playbook" class="section">
-  <p class="eyebrow"><span class="jn">03</span><span class="ek">PLAYBOOK</span></p>
-  <h2>AI 使用策略 · 五档战术路线</h2>
-  <p class="sub">像橄榄球推进码数一样，一档一档往前推。点击任一档，作品馆只显示这一档的示范作品。</p>
-  <ol class="levels" id="levels"></ol>
-</section>
-
-<section id="concepts" class="section">
-  <p class="eyebrow"><span class="jn">04</span><span class="ek">GLOSSARY</span></p>
-  <h2>战术词典 · <span data-n="concepts">23</span> 个必懂 AI 概念</h2>
-  <p class="sub">每个概念一句话讲清楚，再配一个橄榄球比喻。按 L0–L4 排列，跟着档位学；点“深入学”跳到好友的完整课件。</p>
-  <div class="filters" role="toolbar" aria-label="按档位看概念" id="conceptFilters"></div>
-  <div class="concepts" id="conceptGrid"></div>
-</section>
-
-<section id="gear" class="section">
-  <p class="eyebrow"><span class="jn">05</span><span class="ek">GEAR</span></p>
-  <h2>装备库 · 常用 AI 工具怎么选</h2>
-  <p class="sub">不求全，只列课上真正会用到的。每件装备写清楚：擅长什么、医生怎么用、要小心什么。</p>
-  <div class="gear" id="gearGrid"></div>
-</section>
-
-<section id="gallery" class="section">
-  <p class="eyebrow"><span class="jn">06</span><span class="ek">GALLERY</span></p>
-  <p class="lc-kick">GALLERY / 作品馆</p>
-  <h2 class="lc-h">作品全部公开，<em>课上就能点开。</em></h2>
-  <p class="lc-lede">全部来自我的 GitHub 公开项目：创伤教学、科研工具、智能体治理和亲子创作。带<b>在线演示</b>的课上直接打开，其余是源码和文档。</p>
-  <hr class="lc-rule">
-  <h3 class="lc-find">找到想看的作品板块</h3>
-  <div class="lc-chips" role="group" aria-label="按板块筛选" id="filters"></div>
-  <p class="lc-line" id="filterState" aria-live="polite"></p>
-  <div class="lc-list" id="grid"></div>
-  <button type="button" class="lc-more" id="gridMore" hidden></button>
-</section>
-
-<section id="games" class="section games">
-  <p class="eyebrow"><span class="jn">07</span><span class="ek">PLAYGROUND</span></p>
-  <h2>团子游戏馆 · <em>11 款小游戏</em></h2>
-  <p class="sub">我给 7 岁的儿子和课堂准备的游戏馆：需求、规则和画风由我来定，代码由 AI 编写并跑过自动测试。浏览器直接打开，手机、平板、电脑都能玩，无需注册。</p>
-  <div class="gm-hero rv">
-    <a class="gm-pic" href="games/"><img src="games/assets/hall-herov2.0.webp" alt="团子游戏馆大厅插画（AI 生成）" loading="lazy" width="1376" height="768"></a>
-    <div class="gm-txt">
-      <ul class="gm-facts">
-        <li><b>4</b><span>个分区</span></li>
-        <li><b>11</b><span>款游戏</span></li>
-        <li><b>4</b><span>档难度</span></li>
-      </ul>
-      <p>每盘开局有规则动画；卡住时团子教练先<b>提一个问题</b>，再按一下才给答案，练的是思考而不是背答案。</p>
-      <div class="gm-btns"><a class="btn primary" href="games/">进入游戏馆 →</a><a class="gm-alt" href="english-hall/">团子英语听说馆 · 功能示范 →</a><a class="gm-alt" href="https://games.aiai-academy.com" target="_blank" rel="noopener">独立网址 games.aiai-academy.com ↗</a></div>
-    </div>
+<section id="academy" class="section academy hub" aria-labelledby="hubH">
+  <div class="box-head rv">
+    <div><p class="eyebrow"><span class="jn">02</span><span class="ek">THE ACADEMY</span></p><h2 id="hubH">一盒，装下整座<em>训练场</em>。</h2></div>
+    <p>首页只放入口。每个场馆都有自己的页面，点进去，内容都在里面。</p>
   </div>
-  <div class="gm-zones">
-    <a class="gm-zone rv" href="games/#zone-board" style="--zc:#e5484d"><img src="games/assets/art/zone-boardv1.0.webp" alt="棋类对弈分区插画（AI 生成）" loading="lazy"><div><span class="zn">01 · BOARD GAMES</span><h3>棋类对弈</h3><p>和电脑下一盘，四档难度。</p><div class="chips"><i>中国象棋</i><i>国际象棋</i><i>五子棋</i><i>9 路围棋</i><i>军棋</i></div></div></a>
-    <a class="gm-zone rv" href="games/#zone-puzzles" style="--zc:#d48806"><img src="games/assets/art/zone-puzzlesv1.0.webp" alt="益智解谜分区插画（AI 生成）" loading="lazy"><div><span class="zn">02 · PUZZLES</span><h3>益智解谜</h3><p>一个人安静地想，想通那一下最开心。</p><div class="chips"><i>数独</i><i>华容道</i><i>24 点</i><i>数织</i></div></div></a>
-    <a class="gm-zone rv" href="games/#zone-english" style="--zc:#16a34a"><img src="games/assets/art/zone-englishv1.0.webp" alt="英语大冒险分区插画（AI 生成）" loading="lazy"><div><span class="zn">03 · ENGLISH</span><h3>英语大冒险</h3><p>抓单词、拼句子、羽毛球对话对打，英式原声朗读。</p><div class="chips"><i>18 课地图闯关</i></div></div></a>
-    <a class="gm-zone rv" href="games/#zone-blaster" style="--zc:#3b82f6"><img src="games/assets/art/zone-blasterv1.0.webp" alt="闯关冒险分区插画（AI 生成）" loading="lazy"><div><span class="zn">04 · ADVENTURE</span><h3>闯关冒险</h3><p>团子突击队：横版跑跳射击，打败关底大炮。</p><div class="chips"><i>团子突击队</i></div></div></a>
-  </div>
-</section>
-
-<section id="videos" class="section videos">
-  <p class="eyebrow"><span class="jn">08</span><span class="ek">SCREENING ROOM</span></p>
-  <h2>放映厅 · <em><span data-n="videos">10</span> 部原创视频</em></h2>
-  <p class="sub">我和 AI 一起做的视频：脚本、核对和取舍由我来定，画面、配音与字幕由 AI 生成。按主题分三排，左右滑动挑一部，点开就能在这里看。</p>
-  <div id="reels"></div>
-  <dialog id="vplayer" aria-label="视频播放"><div class="vp-box"><video controls playsinline preload="metadata"></video><div class="vp-meta"><div><div class="vp-title"></div><div class="vp-sub"></div></div><button class="vp-x" type="button" aria-label="关闭">✕</button></div></div></dialog>
-</section>
-
-<section id="lessons" class="section">
-  <p class="eyebrow"><span class="jn">09</span><span class="ek">LESSONS</span></p>
-  <div id="lessonCatalog">
-    <p class="lc-kick">LESSONS / 课件馆</p>
-    <h2 class="lc-h">把 AI 用对，<em>把过程讲清。</em></h2>
-    <p class="lc-lede">围绕医院、实验室和家里的具体问题，用投屏课件、实战案例和可复制提示词，把每一步讲清楚、练得会。面向医生、护士、科研人员、年轻父母和社会工作者。</p>
-    <a class="mh-jump" href="#micro"><i>●</i>细胞分子漫游与 3D 解剖课件已单独成馆：医学教学馆 Medical Teaching Hall →</a>
-    <hr class="lc-rule">
-    <h3 class="lc-find">找到想学的课件主题</h3>
-    <div class="lc-chips" role="group" aria-label="课件主题"></div>
-    <p class="lc-line" aria-live="polite"></p>
-    <div class="lc-list"></div>
-    <button type="button" class="lc-more" hidden></button>
-  </div>
-</section>
-
-<section id="micro" class="section micro" aria-labelledby="medhallH">
-  <span id="medhall" aria-hidden="true"></span>
-  <div class="mh-top">
-    <div>
-      <p class="eyebrow"><span class="jn">10</span><span class="ek">MEDICAL TEACHING HALL</span></p>
-      <h2 id="medhallH">医学教学馆 · <em>Medical Teaching Hall</em></h2>
-      <p class="sub">两个分区：微观 · 细胞与分子，把显微镜下的世界做成自动漫游的大画面；解剖与临床，用可旋转的 3D 模型和真实 CT 阅片讲解剖层次和临床决策。中英对照，适合投屏上课，也适合自己点着学。<span class="en" lang="en">Two tracks: cells &amp; molecules as full-screen guided tours, and anatomy &amp; clinical as interactive 3D and CT courseware, in Chinese and English.</span></p>
-    </div>
-    <ul class="stats" id="microStats" aria-label="医学教学馆数据"></ul>
-  </div>
-  <div class="lc-chips mh-chips" role="group" aria-label="医学教学馆分区" id="medChips"></div>
-  <div class="mh-grid" id="microGrid" aria-live="polite"></div>
-  <noscript><p><a href="https://aiai-cervical-spine-3d.pages.dev/">颈椎病 3D 交互图解</a> · <a href="lessons/cell-explorerv1.0.html">动物细胞漫游</a> · <a href="lessons/neuron-explorerv1.0.html">神经元漫游</a> · <a href="lessons/exosome-explorerv1.0.html">外泌体与细胞外囊泡漫游</a> · <a href="lessons/ev-isolation-guidev1.0.html">EV 提取方法指南</a> · <a href="lessons/fracture-healing/fracture-healingv0.4.html">胫骨干骨折愈合 · 3D 解剖与 AO 时间轴</a> · <a href="lessons/cads-ct-teaching/cads-ct-teachingv1.1.html">CADS 全身 CT 交互解剖阅片</a> (<a href="https://github.com/TUANZIDING/cads-ct-teaching">GitHub</a>)</p></noscript>
-</section>
-
-<section id="camp" class="section camp">
-  <p class="eyebrow"><span class="jn">11</span><span class="ek">TRAINING CAMP</span></p>
-  <p class="lc-kick">TRAINING CAMP / 训练营</p>
-  <h2 class="lc-h">一堂一个招式，<em>练完就能上场。</em></h2>
-  <p class="lc-lede">丁医生原创的 <span data-n="camp">22</span> 堂 AI 战术课：每堂配一个球场比喻、一个急诊或科研里的真实场景、一道课堂练习。10 到 45 分钟一堂，按顺序练，也可以挑着练。</p>
-  <hr class="lc-rule">
-  <h3 class="lc-find">找到想练的课程</h3>
-  <div class="lc-chips" role="group" aria-label="训练营分组" id="campChips"></div>
-  <p class="lc-line" id="campLine" aria-live="polite"></p>
-  <div class="lc-list" id="campTracks"></div>
-  <button type="button" class="lc-more" id="campMore" hidden></button>
-</section>
-
-<div class="camp-reader" id="campReader" hidden role="dialog" aria-modal="true" aria-labelledby="crTitle">
-  <div class="cr-backdrop" data-cr-close></div>
-  <article class="cr-sheet">
-    <button class="cr-x" data-cr-close aria-label="关闭">×</button>
-    <div id="crBody"></div>
-  </article>
-</div>
-
-<section id="frontier" class="section">
-  <p class="eyebrow"><span class="jn">12</span><span class="ek">FRONTIER WATCH</span></p>
-  <p class="lc-kick">FRONTIER WATCH / 前沿观察</p>
-  <h2 class="lc-h">看见新东西，<em>先分清证据再兴奋。</em></h2>
-  <p class="lc-lede">医学和 AI 交叉处的新研究、新产品、新演示。每篇都讲清它做了什么、对医生意味着什么、还缺哪些证据，并标出证据等级。</p>
-  <hr class="lc-rule">
-  <h3 class="lc-find">找到想看的方向</h3>
-  <div class="lc-chips" role="group" aria-label="前沿观察主题" id="frChips"></div>
-  <p class="lc-line" id="frLine" aria-live="polite"></p>
-  <div class="lc-list" id="frList"></div>
-  <button type="button" class="lc-more" id="frMore" hidden></button>
-</section>
-
-<section id="voices" class="section voices-home" aria-labelledby="voicesH">
-  <span id="news" class="vh-alias" aria-hidden="true"></span>
-  <p class="eyebrow"><span class="jn">13</span><span class="ek">AI VOICES</span></p>
-  <p class="vh-kick">AI VOICES · AI 大师访谈与思想课</p>
-  <h2 id="voicesH">听 AI 大师亲口说，<em>再自己想清楚。</em></h2>
-  <p class="vh-slogan" lang="en">Watch in English. Think in depth. Learn with AI.</p>
-  <p class="sub">每期选一段 AI 领域重要人物的英文原声，围绕一个问题：看原视频、学几句地道表达，再核对网上的说法，最后留给自己一道思考题。</p>
-  <p><a href="voices/listening">短片精听选片室 · 10 段 AI 思考 →</a></p>
-  <div class="vh-list" id="voicesList" aria-live="polite"><p class="vh-empty">正在加载 AI VOICES……</p></div>
-</section>
-
-<section id="library" class="section">
-  <p class="eyebrow"><span class="jn">14</span><span class="ek">FILM ROOM</span></p>
-  <h2>延伸学习 · 录像室</h2>
-  <p class="sub" id="libCredit"></p>
-  <div class="filters" role="toolbar" aria-label="按主题筛选课程" id="libFilters"></div>
-  <div class="library" id="libList"></div>
-</section>
-
-<section id="safety" class="section safety" aria-labelledby="safetyH">
-  <p class="eyebrow"><span class="jn">15</span><span class="ek">SAFETY</span></p>
-  <h2 id="safetyH">AI 可以跑路线，<em>判断留给人。</em></h2>
-  <div class="sf-wrap">
-    <figure class="sf-fig rv"><img src="assets/home/home-safetyv1.0.webp?v=3.1" alt="吉祥物团子用放大镜核对 AI 递来的报告" loading="lazy" width="1000" height="747"></figure>
-    <ol class="sf-list" aria-label="四条安全边界">
-      <li class="sf-rule" style="--sc:var(--navy)"><span class="sf-n" aria-hidden="true">01</span><div><h3>患者隐私停在门外</h3><p>任何真实病历、影像、身份信息都不进入公共 AI。公开仓库只放代码与模拟数据。</p></div></li>
-      <li class="sf-rule" style="--sc:var(--orange)"><span class="sf-n" aria-hidden="true">02</span><div><h3>证据分三层</h3><p>每个论断标明：事实、关联还是推测。没有来源的结论不进课件。</p></div></li>
-      <li class="sf-rule" style="--sc:var(--turf)"><span class="sf-n" aria-hidden="true">03</span><div><h3>人类复核在环</h3><p>AI 产出的诊疗、统计、专利、投稿内容，都要由专业人员最终确认。</p></div></li>
-      <li class="sf-rule" style="--sc:#b9800f"><span class="sf-n" aria-hidden="true">04</span><div><h3>失败即停</h3><p>证据不足时，宁可让 AI 说“查不到”，也不要让它编一个看似合理的答案。</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section id="toolbox" class="section">
-  <p class="eyebrow"><span class="jn">16</span><span class="ek">TOOLBOX</span></p>
-  <h2>开源工具箱</h2>
-  <p class="sub">我收藏并在用的他人开源项目（fork），课上作为“装备库”介绍，和我自己的作品分开。</p>
-  <div class="tools" id="tools"></div>
-</section>
-
-<section id="mystudy" class="section">
-  <p class="eyebrow"><span class="jn">17</span><span class="ek">MY STUDY</span></p>
-  <h2>我的学习 · 英语</h2>
-  <p class="sub">教练自己也在练：正在备考雅思，随时点开接着学。</p>
-  <div class="ms-grid">
-    <a href="https://www.edx.org/learn/test-prep/the-university-of-queensland-ielts-academic-test-preparation" target="_blank" rel="noopener" class="ms-card ms-course">
-      <span class="ms-tag">IELTS · 雅思学术类</span>
-      <h3>IELTS Academic Test Preparation</h3>
-      <p class="ms-src">The University of Queensland（UQx）· edX</p>
-      <p class="ms-desc">昆士兰大学出品的雅思学术类自学课程，听、说、读、写四项系统备考，按自己的节奏学。</p>
-      <ul class="ms-skills" aria-label="四项技能"><li><b>听</b><small>LISTENING</small></li><li><b>说</b><small>SPEAKING</small></li><li><b>读</b><small>READING</small></li><li><b>写</b><small>WRITING</small></li></ul>
-      <span class="ms-go">去 edX 上课 ↗</span>
-    </a>
-    <div class="ms-card ms-steps">
-      <span class="ms-tag dark">小白 5 步 · 免费旁听</span>
-      <ol>
-        <li><span>用邮箱注册 edX 账号（免费）。</span></li>
-        <li><span>打开课程页点 Enroll，选 <b>Audit（旁听）</b>，不点 Upgrade 就不花钱。</span></li>
-        <li><span>先看课程介绍，弄清雅思学术类听、说、读、写四部分的题型。</span></li>
-        <li><span>每周 5–10 小时，8 周走完；每周固定两三个时段，像排班一样。</span></li>
-        <li><span>写作和口语录下来，对照四项评分标准自评，也可以让 AI 按标准打分，再改一遍。</span></li>
-      </ol>
-      <p class="ms-note">旁听免费但有访问期限，不含证书和部分评分作业；当前一期 12 月 8 日结束，之后会归档，建议尽早加入。</p>
-    </div>
+  <div class="bento">
+    <a class="bx w3 rv hb-play" href="playbook"><div class="pic hb-yard" aria-hidden="true"><ol><li data-y="10"><b>L0</b><span>会问</span><i>ASK</i></li><li data-y="20"><b>L1</b><span>会核对</span><i>VERIFY</i></li><li data-y="40"><b>L2</b><span>会搭流程</span><i>WORKFLOW</i></li><li data-y="70"><b>L3</b><span>会做作品</span><i>BUILD</i></li><li data-y="END"><b>L4</b><span>会治理</span><i>GOVERN</i></li></ol><span class="hb-ball"></span></div>
+      <div class="txt"><span class="k">PLAYBOOK · 学习路线</span><h3>五档战术路线</h3><p>从会问到会治理，一档一档推进；配战术词典、装备库、安全边界和开源工具箱。</p><div class="n"><b>5<small>档路线</small></b><span>从 L0 开始 →</span></div></div></a>
+    <a class="bx w3 rv" href="playbook#camp"><div class="pic" style="--op:50% 60%"><img src="assets/home/home-campv1.0.webp?v=3.1" alt="吉祥物团子教练在桌面球场上讲战术" loading="lazy" width="1000" height="750"></div>
+      <div class="txt"><span class="k">TRAINING CAMP · 训练营</span><h3>训练营</h3><p>一堂一个招式：球场比喻、急诊或科研场景、一道课堂练习。</p><div class="n"><b data-n="camp">22<small>堂课</small></b><span>开始训练 →</span></div></div></a>
+    <a class="bx w2 rv" href="works"><div class="pic" style="--op:50% 55%"><img src="assets/home/home-galleryv1.0.webp?v=3.1" alt="吉祥物团子把作品摆上书架" loading="lazy" width="1000" height="750"></div>
+      <div class="txt"><span class="k">GALLERY · 作品馆</span><h3>作品馆</h3><p>GitHub 公开项目，其中 <b data-n="live">11</b> 个能在线演示，课上直接打开。</p><div class="n"><b data-n="projects">28<small>个作品</small></b><span>逛一逛 →</span></div></div></a>
+    <a class="bx w2 rv" href="courses"><div class="pic" style="--op:50% 50%"><img src="assets/home/home-lessonsv1.0.webp?v=3.1" alt="吉祥物团子医生在投影前讲课" loading="lazy" width="1000" height="750"></div>
+      <div class="txt"><span class="k">LESSONS · 课件馆</span><h3>课件馆</h3><p>投屏课件、实战案例和示范路线，按主题筛选。</p><div class="n"><b data-n="lessons">19<small>门课件</small></b><span>看课件 →</span></div></div></a>
+    <a class="bx w2 rv" href="courses#micro"><div class="pic" style="--op:50% 45%"><img src="assets/fracture/fracture-herov1.0.webp" alt="胫骨干骨折愈合 3D 课件截图：小腿肌肉、血管与骨折处血肿" loading="lazy" width="1000" height="625"></div>
+      <div class="txt"><span class="k">MEDICAL HALL · 医学教学馆</span><h3>医学教学馆</h3><p>细胞分子漫游、3D 解剖与真实 CT 阅片，中英对照；另有 <b data-n="medsoon">2</b> 件筹备中。</p><div class="n"><b data-n="med">7<small>件上线</small></b><span>进馆 →</span></div></div></a>
+    <a class="bx w3 rv" href="watch"><div class="pic" style="--op:50% 50%"><img src="assets/home/home-libraryv1.0.webp?v=3.1" alt="吉祥物团子在录像室看比赛回放" loading="lazy" width="1000" height="747"></div>
+      <div class="txt"><span class="k">SCREENING ROOM · AI VOICES</span><h3>放映厅 · AI VOICES</h3><p>和 AI 一起做的原创视频，加上 <b data-n="voices">7</b> 期 AI 大师英文原声精读。</p><div class="n"><b data-n="videos">11<small>部视频</small></b><span>去看 →</span></div></div></a>
+    <a class="bx w3 rv" href="frontier-watch"><div class="pic" style="--op:50% 40%"><img src="assets/frontier/gemini4-brief-thumbv1.0.webp" alt="星空下的水滴、光球与钻石，象征 Gemini 4 三款模型（AI 生成）" loading="lazy" width="868" height="667"></div>
+      <div class="txt"><span class="k">FRONTIER WATCH · 前沿观察</span><h3>前沿观察</h3><p>医学与 AI 交叉处的新研究、新产品：先分清证据，再决定要不要兴奋。</p><div class="n"><b data-n="frontier">7<small>篇</small></b><span>读前沿 →</span></div></div></a>
+    <a class="bx w6 wide rv" href="games/"><div class="pic"><img src="games/assets/hall-herov2.0.webp" alt="团子和小机器人在摆满棋盘、谜题和英语绘本的游戏室里（AI 生成）" loading="lazy" width="1376" height="768"></div>
+      <div class="txt"><span class="k">PLAYGROUND · 团子游戏馆</span><h3>团子游戏馆</h3><p>用 AI 做给孩子的 11 款小游戏：棋类、益智、英语、闯关。课上就是一个“从想法到产品”的完整案例。</p><div class="n"><b>11<small>款游戏</small></b><span>进去玩 →</span></div></div></a>
   </div>
 </section>
 
@@ -354,7 +158,7 @@
   <div class="sec-art">
   <figure class="rv"><img src="assets/home/home-coachv1.0.webp?v=3.1" alt="吉祥物团子教练站在球场边挥手" loading="lazy" width="1000" height="750"></figure>
   <div>
-    <p class="eyebrow"><span class="jn">18</span><span class="ek">THE PERSON BEHIND IT</span></p>
+    <p class="eyebrow"><span class="jn">03</span><span class="ek">THE PERSON BEHIND IT</span></p>
     <h2 id="aboutH">做这件事的人<em>。</em></h2>
     <div class="ab-row">
       <article class="ab-card rv">
@@ -384,13 +188,13 @@
   <div class="ft-grid">
     <nav class="ft-map" id="site-map" aria-label="站点地图">
       <div class="ft-col"><h4>学院</h4>
-        <a href="#top">首页</a><a href="#academy">学院</a><a href="#recent">最近更新</a><a href="#playbook">学习路线</a><a href="#concepts">战术词典</a><a href="#gear">装备库</a><a href="#camp">训练营</a><a href="#library">延伸学习</a><a href="welcome/">欢迎页</a>
+        <a href="./">首页</a><a href="#academy">学院总览</a><a href="#recent">最近更新</a><a href="playbook">学习路线</a><a href="playbook#concepts">战术词典</a><a href="playbook#gear">装备库</a><a href="playbook#camp">训练营</a><a href="playbook#library">延伸学习</a><a href="welcome/">欢迎页</a>
       </div>
       <div class="ft-col"><h4>场馆</h4>
-        <a href="#gallery">作品馆</a><a href="#games">游戏馆</a><a href="games/">游戏馆大厅</a><a href="english-hall/">英语听说馆</a><a href="#videos">放映厅</a><a href="#lessons">课件馆</a><a href="#micro">医学教学馆</a>
+        <a href="works">作品馆</a><a href="works#games">游戏馆简介</a><a href="games/">游戏馆大厅</a><a href="english-hall/">英语听说馆</a><a href="watch">放映厅</a><a href="courses">课件馆</a><a href="courses#micro">医学教学馆</a>
       </div>
       <div class="ft-col"><h4>前沿观察</h4>
-        <a href="#frontier">前沿观察目录</a>
+        <a href="frontier-watch">前沿观察目录</a>
         <a href="frontier/gpt6-protein/gpt6-proteinv1.0.html">前沿速递 · 第 3 期</a>
         <a href="frontier/gemini4-brief/gemini4-briefv1.0.html">前沿速递 · 第 2 期</a>
         <a href="frontier/llm-medsci-rankv1.0.html">医学科研大模型选型榜</a>
@@ -402,7 +206,7 @@
         <a href="news/news-001v1.0.html">AIAI NEWS 001（预览）</a>
       </div>
       <div class="ft-col"><h4>AI VOICES</h4>
-        <a href="#voices">AI VOICES 目录</a>
+        <a href="watch#voices">AI VOICES 目录</a>
         <a href="voices/listening.html">短片精听选片室</a>
         <a href="voices/voices-001v1.1.html">001 卡帕西</a>
         <a href="voices/voices-002v1.1.html">002 黄仁勋 · 台大</a>
@@ -413,7 +217,7 @@
         <a href="voices/voices-007v1.0.html">007 Gabrielle Lyon 访谈</a>
       </div>
       <div class="ft-col"><h4>课件</h4>
-        <a href="#lessons">课件馆目录</a>
+        <a href="courses">课件馆目录</a>
         <a href="lessons/codex-research/codex-researchv0.2.html">用 Codex 做科研</a>
         <a href="lessons/loop-graph-playbookv2.2.html">Loop 与 Graph</a>
         <a href="lessons/kosmos-lite-coursev1.0.html">Kosmos-lite</a>
@@ -434,7 +238,7 @@
         </details>
       </div>
       <div class="ft-col"><h4>边界与关于</h4>
-        <a href="#safety">安全边界</a><a href="#toolbox">开源工具箱</a><a href="#mystudy">我的学习</a><a href="#about">关于</a><a href="https://tuanziding.github.io/" target="_blank" rel="noopener">个人主页 ↗</a><a href="https://github.com/TUANZIDING" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="playbook#safety">安全边界</a><a href="playbook#toolbox">开源工具箱</a><a href="playbook#mystudy">我的学习</a><a href="#about">关于</a><a href="https://tuanziding.github.io/" target="_blank" rel="noopener">个人主页 ↗</a><a href="https://github.com/TUANZIDING" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </nav>
     <figure class="ft-qr" id="share-qr">
@@ -447,19 +251,16 @@
   <details class="muted mr-credits"><summary>音乐室曲目署名：10 首，均为 Kevin MacLeod (incompetech.com) · CC BY 4.0（点开查看）</summary><ol><li>“Gymnopedie No 1” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 01” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Peaceful Desolation” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Dreamer” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Touching Moments Two - Higher” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Gymnopedie No 2” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%202.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 02” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Lasting Hope” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Carefree” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Unity” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unity.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li></ol></details>
   <p class="ft-top"><a href="#top">回到顶部 ↑</a></p>
 </footer>
-<script src="assets/appv1.2.js?v=1.2"></script>
+<script src="assets/appv1.3.js?v=1.3"></script>
 <script src="assets/welcomev1.1.js?v=1.1"></script>
-<script src="assets/campv1.1.js?v=1.0" defer></script>
 <script src="assets/cursorv1.0.js?v=2.0.1" defer></script>
 <script src="assets/home-v3v1.0.js?v=3.0.1" defer></script>
-<script src="assets/hlsv1.5.17.min.js" defer></script>
-<script src="assets/videosv1.0.js?v=1.3" defer></script>
 <script src="assets/lessons-catalogv1.2.js?v=1.4" defer></script>
-<script src="assets/med-hallv1.1.js?v=1.2" defer></script>
-<script src="assets/frontierv1.1.js?v=1.2" defer></script>
-<script src="assets/voices-homev1.1.js?v=1.1" defer></script>
-<script src="assets/recentv1.0.js?v=1.2" defer></script>
+<script src="assets/med-hallv1.2.js?v=1.2" defer></script>
+<script src="assets/recentv1.1.js?v=1.3" defer></script>
+<script src="assets/homehubv1.0.js?v=1.0" defer></script>
 <script src="assets/shelfv1.2.js?v=1.2" defer></script>
+<script src="assets/hashalignv1.0.js?v=1.0" defer></script>
 <script src="assets/musicv1.0.js?v=1.0" defer></script>
 <script>document.addEventListener("click",e=>{const d=document.querySelector(".nav-more[open]");if(d&&(!d.contains(e.target)||e.target.closest(".menu a")))d.removeAttribute("open")});</script>
 </body>

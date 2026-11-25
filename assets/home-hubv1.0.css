@@ -1,0 +1,95 @@
+/* home-hub v1.0：首页改为“入口盒”（参考 oioi 首页：最近更新 → THE ACADEMY 入口卡 → 做这件事的人），各场馆内容移到独立页面。
+   本文件：① 首页入口卡（复用 .bento/.bx 样式，只调尺寸）② 子页面页头 ③ 医学教学馆 / AI VOICES 卡片缩小 ④ 导航当前页 */
+
+/* ---------- ① THE ACADEMY 入口卡 ---------- */
+.hub .bento{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.hub .bx .pic{aspect-ratio:16/9}
+.hub .bx.w3 .pic{aspect-ratio:2.5/1}
+.hub .bx .pic img{object-position:var(--op,50% 45%)}
+.hub .bx .txt{padding:16px 22px 20px;gap:5px}
+.hub .bx h3{font-size:1.24rem}
+.hub .bx p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.6;min-height:3.2em}
+.hub .bx p b{color:var(--ink);font-weight:800}
+.hub .bx .n{padding-top:12px}
+.hub .bx .n b{font-size:2rem}
+.hub .bx.wide .pic{aspect-ratio:2.4/1}
+.hub .bx.wide p{min-height:0}
+.hub .box-head{margin-bottom:26px}
+/* 01 学习路线：用码线图代替插画（纯 CSS，五档名称取自真实路线） */
+.hub .bx .pic.hb-yard{position:relative;display:flex;align-items:stretch;background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 10%,transparent 10% 20%),linear-gradient(180deg,var(--turf),var(--turf2))}
+.hb-yard ol{list-style:none;margin:0;padding:44px 4% 18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;box-sizing:border-box;counter-reset:none}
+.hb-yard li{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;color:#fff;border-left:2px solid rgba(255,255,255,.55);text-align:center;padding:0 4px}
+.hb-yard li:last-child{border-right:2px solid rgba(255,255,255,.55);background:rgba(242,177,52,.16)}
+.hb-yard li::before{content:attr(data-y);position:absolute;top:2px;left:50%;transform:translateX(-50%);font:900 clamp(1.1rem,2vw,2rem)/1 var(--varsity);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.7);white-space:nowrap}
+.hb-yard li b{font:900 clamp(1.3rem,2.2vw,2.1rem)/1 var(--varsity);color:var(--gold)}
+.hb-yard li span{font-size:clamp(.78rem,.95vw,.98rem);font-weight:800;white-space:nowrap}
+.hb-yard li i{font-style:normal;font:800 .6rem/1 var(--varsity);letter-spacing:.14em;opacity:.7}
+.hb-yard .hb-ball{position:absolute;left:6%;bottom:46%;width:30px;height:18px;border-radius:50%;background:#8a4b22;box-shadow:inset 0 0 0 2px #6d3a18;transition:left 1.2s var(--ease)}
+.hb-yard .hb-ball::after{content:"";position:absolute;left:30%;right:30%;top:50%;height:2px;margin-top:-1px;background:#fff;opacity:.85}
+.bx:hover .hb-yard .hb-ball{left:84%}
+@media (prefers-reduced-motion:reduce){.hb-yard .hb-ball{transition:none}.bx:hover .hb-yard .hb-ball{left:6%}}
+
+@media (min-width:1600px){
+  .hub .bx .pic{aspect-ratio:2/1}
+  .hub .bx.w3 .pic{aspect-ratio:2.7/1}
+  .hub .bx.wide .pic{aspect-ratio:2.8/1}
+}
+/* 平板：两列；学习路线与游戏馆占满一行，其余六张两两成排，不留空洞 */
+@media (max-width:1080px){
+  .hub .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hub .bx.w3,.hub .bx.w2{grid-column:span 1}
+  .hub .bx.w3 .pic,.hub .bx.w2 .pic{aspect-ratio:16/10}
+  .hub .bx.hb-play{grid-column:1/-1}
+  .hub .bx.hb-play .pic{aspect-ratio:3/1}
+}
+@media (max-width:620px){
+  .hub .bento{grid-template-columns:1fr;gap:16px}
+  .hub .bx.hb-play .pic{aspect-ratio:16/10}
+  .hb-yard ol{padding:40px 2% 14px}
+  .hb-yard li span{font-size:.74rem}
+  .hub .bx .n b{font-size:1.8rem}
+}
+
+/* ---------- ② 子页面页头 ---------- */
+.page-head{position:relative;padding:44px 5vw 34px;background:var(--bg);border-bottom:3px dashed #e7d9c2}
+.page-head .ph-crumb{margin:0 0 14px;font-size:.84rem;color:var(--muted)}
+.page-head .ph-crumb a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--orange)}
+.page-head .ph-crumb a:hover{color:var(--orange)}
+.page-head .ph-k{margin:0 0 8px;font:800 .74rem/1.2 var(--varsity);letter-spacing:.2em;color:var(--orange)}
+.page-head h1{margin:0;font-size:clamp(1.9rem,3.4vw,3rem);line-height:1.15;letter-spacing:-.01em;color:var(--ink)}
+.page-head h1 em{font-style:normal;color:var(--orange)}
+.page-head .ph-lede{margin:12px 0 0;max-width:46em;color:var(--muted);font-size:1.02rem;line-height:1.7}
+.ph-jump{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.ph-jump a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;font-size:.9rem;text-decoration:none;box-shadow:var(--shadow);white-space:nowrap}
+.ph-jump a i{font-style:normal;font:900 .7rem/1 var(--varsity);color:var(--orange)}
+.ph-jump a:hover{border-color:var(--orange);color:var(--orange)}
+@media (max-width:620px){
+  .page-head{padding:30px 5vw 24px}
+  .ph-jump{flex-wrap:nowrap;overflow-x:auto;margin-right:-5vw;padding:2px 5vw 8px 0;scrollbar-width:none}
+  .ph-jump::-webkit-scrollbar{display:none}
+  .ph-jump a{padding:7px 12px;font-size:.86rem}
+}
+
+/* ---------- ③ 医学教学馆卡片缩小：1366 约 3.8 张一排、宽 ≤320px；封面 16:10；中文/英文简介各 2 行 ---------- */
+#microGrid.shelf>.mh-card{flex:0 0 clamp(250px,calc((100% - 54px) / 3.8),320px)}
+#microGrid .mh-txt{padding:14px 16px 16px}
+#microGrid .mh-date{font-size:.72rem;margin-bottom:.2rem}
+#microGrid .mh-kind{font-size:.68rem;margin-bottom:6px}
+#microGrid .mh-card h3{font-size:1.06rem;line-height:1.3;height:2.6em}
+#microGrid .mh-card .mh-sub{margin:3px 0 8px;font-size:.74rem}
+#microGrid .mh-card p.mh-zh{font-size:.84rem;line-height:1.55;height:3.1em;-webkit-line-clamp:2}
+#microGrid .mh-card p.mh-en{margin-top:4px;font-size:.74rem;line-height:1.4;height:2.8em;-webkit-line-clamp:2}
+#microGrid .mh-tags{margin-top:10px;height:24px}
+#microGrid .mh-tags i{font-size:.7rem;padding:2px 8px}
+#microGrid .mh-go{padding-top:10px;min-height:42px;font-size:.84rem}
+#microGrid .mh-go b{width:30px;height:30px}
+#microGrid .mh-badge{font-size:.6rem;padding:5px 8px;left:10px;top:10px}
+@media (max-width:620px){#microGrid.shelf>.mh-card{flex-basis:min(300px,calc((100% - 18px) / 1.15))}}
+/* AI VOICES 同样随屏宽变大，统一封顶 */
+#voicesList.shelf>.vh-card{flex:0 0 clamp(260px,calc((100% - 54px) / 3.6),340px)}
+@media (max-width:620px){#voicesList.shelf>.vh-card{flex-basis:min(320px,calc((100% - 18px) / 1.15))}}
+
+/* ---------- ④ 导航：当前页 ---------- */
+.nav nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--orange);font-weight:700}
+.nav a.btn.ghost{text-decoration:none}
