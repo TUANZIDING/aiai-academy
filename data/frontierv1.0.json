@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-25",
  "topics": [
   {
    "id": "onco",
@@ -27,6 +27,19 @@
   }
  ],
  "items": [
+  {
+   "t": [
+    "agent"
+   ],
+   "no": "07",
+   "kind": "AI×医学 前沿速递 · 第 2 期",
+   "title": "免费、主力、还是最强？Gemini 4 三兄弟",
+   "d": "Google 九天连发 Hydrogen、Neon、Carbon：翻面卡认识三兄弟，成本计算器算一次要花多少钱，跑分与诚实度看板，6 个医学科研场景附可复制提示词，核查台与课堂小测。",
+   "level": "综述速递（多源整理）",
+   "date": "2026-11-19",
+   "img": "assets/frontier/gemini4-brief-thumbv1.0.webp",
+   "href": "frontier/gemini4-brief/gemini4-briefv1.0.html"
+  },
   {
    "t": [
     "agent",

@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="description" content="Google 九天连发 Gemini 4 Hydrogen、Neon、Carbon：价格、跑分、诚实度与 6 个医学科研场景。" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI×医学 前沿速递 · 第 2 期：免费、主力、还是最强？Gemini 4 三兄弟 | aiai 学院</title>
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <link rel="stylesheet" href="hark-charts.css" />
+    <style>
+      /* strip + sticky chapter nav */
+      .x-strip { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; padding: 10px 0; border-bottom: 1px solid var(--stroke-primary); font: var(--type-caption); color: var(--text-secondary); }
+      .x-strip b { color: var(--text-primary); font-weight: var(--weight-bold); }
+      .x-tabs { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; margin: 0 calc(-1 * var(--gutter)); padding: 0 calc(var(--gutter) - 6px) 0 var(--gutter); background: var(--fill-primary-on); border-bottom: 1px solid var(--stroke-secondary); }
+      .x-tabs__list { display: flex; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+      .x-tabs__list::-webkit-scrollbar { display: none; }
+      .x-tabs__list a { flex: none; display: flex; align-items: center; justify-content: center; min-height: var(--tap); min-width: var(--tap); padding: 0 9px; font: var(--type-label); color: var(--text-secondary); text-decoration: none; white-space: nowrap; box-shadow: inset 0 -2px 0 transparent; transition: color var(--dur-quick) var(--ease-out), box-shadow var(--dur-quick) var(--ease-out); }
+      .x-tabs__list a:first-child { padding-left: 0; }
+      .x-tabs__list a[aria-current="true"] { color: var(--text-primary); box-shadow: inset 0 -2px 0 var(--text-primary); }
+      @media (max-width: 480px) { .x-tabs__list a span { display: none; } }
+
+      /* hero */
+      .x-hero { padding-top: 20px; }
+      .x-hero .band { margin: 0 0 22px; }
+      .x-eyebrow { margin: 0; font: var(--type-tag); letter-spacing: 0.08em; color: var(--text-secondary); }
+      .x-hero h1 { margin: 8px 0 0; font-size: clamp(32px, 8.5vw, 56px); line-height: 1.12; letter-spacing: -0.02em; font-weight: var(--weight-bold); }
+      .x-lede { margin: 12px 0 0; max-width: 40em; font-size: clamp(16px, 2vw, 19px); line-height: 1.65; color: var(--text-secondary); }
+      .x-orgs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 0; font: var(--type-small); color: var(--text-secondary); }
+
+      /* chapter sub-blocks */
+      .x-sub { margin-top: 36px; }
+      .x-sub__t { display: flex; gap: 8px; align-items: baseline; margin: 0 0 14px; font: var(--type-heading); }
+      .x-sub__t span { color: var(--text-secondary); }
+      .x-sub__t small { font: var(--type-small); color: var(--text-secondary); }
+      .x-note { max-width: 640px; margin: 12px 0 0; font: var(--type-small); color: var(--text-secondary); }
+      .x-note b { color: var(--text-primary); font-weight: var(--weight-medium); }
+      .x-cap { max-width: 640px; margin: 10px 0 0; font-size: 16px; line-height: 1.7; color: var(--text-secondary); }
+
+      /* flip cards */
+      .x-flips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; }
+      .x-flips--sm { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; }
+      .x-flip { perspective: 1400px; cursor: pointer; border-radius: var(--r-m); outline-offset: 3px; }
+      .x-flip__in { display: grid; height: 100%; transform-style: preserve-3d; transition: transform 0.6s var(--ease-out); }
+      .x-flip[aria-pressed="true"] .x-flip__in { transform: rotateY(180deg); }
+      .x-face { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 16px; border-radius: var(--r-m); background: var(--fill-tertiary); border: 1px solid var(--stroke-secondary); -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+      .x-face--back { transform: rotateY(180deg); }
+      .x-face h3 { margin: 0; font: var(--type-heading); }
+      .x-face p, .x-face li { margin: 0; font: var(--type-small); color: var(--text-secondary); }
+      .x-face ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+      .x-face figure { margin: 0; }
+      .x-face img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-s); }
+      .x-face figcaption { padding-top: 4px; font: var(--type-caption); color: var(--text-secondary); }
+      .x-hint { margin-top: auto !important; padding-top: 6px; font: var(--type-caption) !important; color: var(--text-secondary); }
+      .x-price { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 6px; margin: 0; }
+      .x-price div { padding: 8px 10px; border-radius: var(--r-s); background: var(--fill-primary-on); }
+      .x-price dt { font: var(--type-caption); color: var(--text-secondary); }
+      .x-price dd { margin: 0; font: var(--type-label); font-weight: var(--weight-bold); font-variant-numeric: tabular-nums; }
+      .x-big { display: block; font-size: clamp(36px, 9vw, 52px); line-height: 1.05; letter-spacing: -0.02em; font-weight: var(--weight-bold); font-variant-numeric: tabular-nums; color: var(--text-primary); }
+      .x-face--num { justify-content: center; min-height: 150px; }
+
+      /* calculator */
+      .x-calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; padding: 20px; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-rng { display: block; margin-bottom: 14px; }
+      .x-rng span { display: flex; justify-content: space-between; gap: 8px; font: var(--type-label); }
+      .x-rng output { font-variant-numeric: tabular-nums; font-weight: var(--weight-bold); }
+      .x-rng small { display: block; font: var(--type-caption); color: var(--text-secondary); }
+      .x-rng input { width: 100%; min-height: var(--tap); margin: 0; accent-color: var(--text-primary); }
+      .x-sw { display: flex; align-items: center; gap: 10px; min-height: var(--tap); font: var(--type-label); cursor: pointer; }
+      .x-sw input { width: 20px; height: 20px; accent-color: var(--text-primary); }
+      .x-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; margin-bottom: 16px; }
+      .x-row span { font: var(--type-label); }
+      .x-row small { color: var(--text-secondary); font: var(--type-caption); }
+      .x-row b { font-size: 22px; font-weight: var(--weight-bold); font-variant-numeric: tabular-nums; }
+      .x-row i { grid-column: 1 / -1; height: 10px; border-radius: var(--r-pill); background: var(--stroke-secondary); overflow: hidden; }
+      .x-row em { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--fill-primary); transition: width 0.4s var(--ease-out); }
+
+      /* bars */
+      .x-bench { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+      .x-bars { padding: 20px; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-bars h4 { margin: 0 0 14px; font: var(--type-label); }
+      .x-bars > p { margin: 10px 0 0; font: var(--type-caption); line-height: 1.6; color: var(--text-secondary); }
+      .x-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; margin-bottom: 14px; }
+      .x-bar span { font: var(--type-small); color: var(--text-secondary); }
+      .x-bar b { font-size: 20px; font-weight: var(--weight-medium); font-variant-numeric: tabular-nums; }
+      .x-bar i { grid-column: 1 / -1; height: 8px; border-radius: var(--r-pill); background: var(--stroke-secondary); overflow: hidden; }
+      .x-bar i::after { content: ""; display: block; height: 100%; width: 0; border-radius: inherit; background: var(--fill-primary); transition: width 1.3s var(--ease-out) 0.2s; }
+      .x-bar.is-muted i::after { background: var(--text-secondary); opacity: 0.5; }
+      .x-bars.in .x-bar i::after { width: calc(var(--v) * 1%); }
+
+      /* hub, pipes, slides, prompts, tree */
+      .x-hub { margin: 0; }
+      .x-hub svg { display: block; width: 100%; height: auto; }
+      .x-hub .x-link { stroke: var(--stroke-primary); stroke-width: 1.5; fill: none; stroke-dasharray: 220; stroke-dashoffset: 220; }
+      .x-hub.in .x-link { animation: x-draw 1s var(--ease-out) forwards; }
+      @keyframes x-draw { to { stroke-dashoffset: 0; } }
+      .x-hub a rect { fill: var(--fill-tertiary); stroke: var(--stroke-secondary); }
+      .x-hub a:hover rect { fill: var(--hover-wash); }
+      .x-hub text { fill: var(--text-primary); font-family: var(--sans); }
+      .x-hub .x-n { fill: var(--text-secondary); font-size: 12px; letter-spacing: 0.1em; }
+      .x-hub .x-core circle { fill: var(--fill-primary); }
+      .x-hub .x-core text { fill: var(--text-primary-on); }
+      .x-hub-grid { display: none; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .x-hub-grid a { display: block; padding: 14px; border-radius: var(--r-m); background: var(--fill-tertiary); border: 1px solid var(--stroke-secondary); color: var(--text-primary); text-decoration: none; font: var(--type-label); }
+      .x-hub-grid a span { display: block; margin-bottom: 4px; font: var(--type-caption); color: var(--text-secondary); }
+      @media (max-width: 760px) { .x-hub { display: none; } .x-hub-grid { display: grid; } }
+      .x-pipe { display: flex; flex-wrap: wrap; align-items: center; margin: 14px 0 6px; }
+      .x-pipe__node { padding: 8px 14px; border-radius: var(--r-pill); background: var(--fill-tertiary); border: 1px solid var(--stroke-secondary); font: var(--type-label); white-space: nowrap; }
+      .x-pipe__arrow { position: relative; flex: 0 0 30px; height: 2px; background: var(--stroke-primary); overflow: hidden; }
+      .x-pipe__arrow::after { content: ""; position: absolute; top: -2px; left: -6px; width: 6px; height: 6px; border-radius: 50%; background: var(--fill-system-green); animation: x-flow 2.2s linear infinite; }
+      @keyframes x-flow { to { transform: translateX(40px); } }
+      @keyframes x-flowy { to { transform: translateY(24px); } }
+      @media (max-width: 599px) {
+        .x-pipe { flex-direction: column; align-items: flex-start; }
+        .x-pipe__node { white-space: normal; }
+        .x-pipe__arrow { flex: none; width: 2px; height: 16px; margin-left: 18px; }
+        .x-pipe__arrow::after { top: -6px; left: -2px; animation-name: x-flowy; }
+      }
+      .x-slide { margin: 14px 0; }
+      .x-slide button { display: block; padding: 0; border: 1px solid var(--stroke-secondary); border-radius: var(--r-s); background: var(--fill-tertiary); cursor: zoom-in; overflow: hidden; line-height: 0; }
+      .x-slide img { display: block; width: 160px; height: auto; }
+      .x-box { position: fixed; inset: 0; z-index: 90; display: none; align-items: center; justify-content: center; width: 100%; height: 100%; max-width: none; max-height: none; padding: 16px; border: 0; background: rgb(11 18 38 / 0.86); }
+      .x-box[open] { display: flex; }
+      .x-box img { max-width: 100%; max-height: 86vh; border-radius: var(--r-m); }
+      .x-box__close { position: absolute; top: 16px; right: 16px; min-height: var(--tap); min-width: var(--tap); border-radius: var(--r-pill); border: 1px solid #f5f5f73d; background: #0b1226; color: #f5f5f7; font: var(--type-label); cursor: pointer; }
+      summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); font: var(--type-label); }
+      summary::-webkit-details-marker { display: none; }
+      summary::before { content: "＋"; color: var(--text-secondary); }
+      details[open] > summary::before { content: "－"; }
+      .x-prompt { margin: 4px 0 12px; padding: 16px; border-radius: var(--r-m); background: var(--fill-tertiary); border: 1px solid var(--stroke-secondary); }
+      .x-prompt__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; font: var(--type-tag); color: var(--text-secondary); }
+      .x-prompt__text { max-width: 640px; margin: 0; font-size: 15px; line-height: 1.75; white-space: pre-wrap; }
+      .x-tree { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+      .x-tree > div { padding: 18px; border-radius: var(--r-m); background: var(--fill-tertiary); border: 1px solid var(--stroke-secondary); }
+      .x-tree p { margin: 6px 0 0; font: var(--type-small); color: var(--text-secondary); }
+      .x-tree .x-m { font-size: 28px; line-height: 1.15; font-weight: var(--weight-bold); color: var(--text-primary); }
+
+      /* fact check, quiz, closing */
+      .x-stamp { align-self: flex-start; padding: 4px 12px; border: 2px solid var(--st); border-radius: var(--r-s); font: var(--type-label); font-weight: var(--weight-bold); color: var(--text-primary); background: color-mix(in srgb, var(--st) 14%, transparent); transform: rotate(-3deg); }
+      .x-st-ok { --st: var(--fill-system-green); }
+      .x-st-mid { --st: var(--fill-system-orange); }
+      .x-st-self { --st: var(--fill-system-red); }
+      .x-claim { font-size: 18px !important; line-height: 1.5 !important; color: var(--text-primary) !important; font-weight: var(--weight-medium); }
+      .x-quiz { display: grid; gap: 14px; }
+      .x-q { padding: 18px; border-radius: var(--r-m); background: var(--fill-tertiary); }
+      .x-q > p:first-child { margin: 0 0 10px; font: var(--type-label); }
+      .x-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+      .x-opts button { min-height: var(--tap); padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: var(--text-primary); font: var(--type-label); cursor: pointer; }
+      .x-opts button.is-right { border-color: var(--fill-system-green); box-shadow: inset 0 0 0 1px var(--fill-system-green); }
+      .x-opts button.is-wrong { border-color: var(--fill-system-red); text-decoration: line-through; }
+      .x-fb { min-height: 1.5em; margin: 10px 0 0; font: var(--type-small); color: var(--text-secondary); }
+      .x-close { margin: 48px 0 0; padding: 28px 0; border-top: 1px solid var(--stroke-primary); font-size: clamp(20px, 3vw, 26px); line-height: 1.5; font-weight: var(--weight-medium); max-width: 32em; }
+
+      /* reveal */
+      .reveal { opacity: 0; transform: translate3d(0, 20px, 0); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); }
+      .reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .x-flip__in, .x-row em, .x-bar i::after { transition: none; }
+        .x-pipe__arrow::after, .x-hub .x-link { animation: none !important; }
+        .x-hub .x-link { stroke-dashoffset: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <p style="margin:12px 0 0;font-size:14px"><a href="../../index.html#frontier" style="color:inherit;text-decoration:none">← 返回前沿观察</a></p>
+      <div class="x-strip">
+        <p style="margin:0"><b>AI×医学 前沿速递</b> · 第 2 期 · 2026年11月19日</p>
+        <p style="margin:0">中学生与医生都能读懂的 AI 新闻</p>
+      </div>
+      <nav class="x-tabs" aria-label="章节">
+        <div class="x-tabs__list">
+          <a href="#ch1">第1章<span> 快讯</span></a>
+          <a href="#ch2">第2章<span> 算钱</span></a>
+          <a href="#ch3">第3章<span> 跑分</span></a>
+          <a href="#ch4">第4章<span> 科研</span></a>
+          <a href="#ch5">第5章<span> 核查</span></a>
+        </div>
+        <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+      </nav>
+      <main class="main">
+        <section class="x-hero">
+          <figure class="band">
+            <img src="hero-gemini4.jpg" alt="水滴、粉色光球和深色钻石，分别代表 Hydrogen、Neon 和 Carbon" />
+            <figcaption>AI 生成示意图</figcaption>
+          </figure>
+          <p class="x-eyebrow">AI×医学 前沿速递 · 第 2 期</p>
+          <h1>免费、主力、还是最强？</h1>
+          <p class="x-lede">Google 九天连发 Gemini 4 Hydrogen、Neon、Carbon：弟弟免费跑腿，老二日常主力，老大专攻最难的长任务。</p>
+          <p class="fineprint">依据：Google 官方博客与 DeepMind 模型页（2026-11-10 至 11-18）、Artificial Analysis、Vals</p>
+          <p class="x-orgs">本期涉及机构 <span class="pill">Google Gemini</span><span class="pill">Google DeepMind</span><span class="pill">Artificial Analysis（第三方测评）</span><span class="pill">Vals AI</span></p>
+        </section>
+
+        <section class="section" id="ch1" data-nav="快讯">
+          <div class="head reveal">
+            <p class="head__eyebrow">第一章</p>
+            <h2>快讯：三兄弟上岗</h2>
+            <p class="head__sub">11 月 10 日到 18 日，Google 让三个 Gemini 4 模型分工上岗，像医院里分了门诊、病房和疑难会诊。</p>
+          </div>
+          <div class="cards reveal">
+            <div>
+              <h3>token 是什么？</h3>
+              <p>AI 读写文字的计量单位，像出租车按公里计价。下文价格都按每百万 token 算。</p>
+            </div>
+            <div>
+              <h3>思考档位</h3>
+              <p>Hydrogen 有 low / medium / high（默认）/ xhigh 四档，想得越久越贵越慢。</p>
+            </div>
+            <div>
+              <h3>智能体（agent）</h3>
+              <p>能自己分步骤把事办完的 AI，像能独立管床的住院医。</p>
+            </div>
+          </div>
+
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>①</span> 认识三兄弟 <small>点卡片翻面</small></h3>
+            <div class="x-flips reveal">
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Hydrogen，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face">
+                    <figure><img src="card-hydrogen.jpg" alt="代表 Hydrogen 的水滴插图" /><figcaption>AI 生成示意图</figcaption></figure>
+                    <h3>Hydrogen · 小弟</h3>
+                    <p>日常 agent 工作流主力，速度快。</p>
+                    <dl class="x-price"><div><dt>输入</dt><dd>$1.50</dd></div><div><dt>输出</dt><dd>$7.50</dd></div><div><dt>上下文</dt><dd>1M 统一价</dd></div></dl>
+                    <p>发布：11月12日</p>
+                    <p class="x-hint">↻ 点击看能在哪用</p>
+                  </div>
+                  <div class="x-face x-face--back">
+                    <h3>能在哪用</h3>
+                    <ul>
+                      <li>Gemini app：免费用户经自动模型选择可用</li>
+                      <li>Google 搜索：面向所有用户</li>
+                      <li>Gemini API</li>
+                    </ul>
+                    <p class="x-hint">↻ 翻回正面</p>
+                  </div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Neon，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face">
+                    <figure><img src="card-neon.jpg" alt="代表 Neon 的粉色光球插图" /><figcaption>AI 生成示意图</figcaption></figure>
+                    <h3>Neon · 老二</h3>
+                    <p>日常科研写作分析主力，Google 称 Gemini 4 中编造率最低。</p>
+                    <dl class="x-price"><div><dt>输入</dt><dd>$3</dd></div><div><dt>缓存</dt><dd>$0.15</dd></div><div><dt>输出</dt><dd>$15</dd></div><div><dt>上下文</dt><dd>1M</dd></div></dl>
+                    <p>发布：11月18日</p>
+                    <p class="x-hint">↻ 点击看能在哪用</p>
+                  </div>
+                  <div class="x-face x-face--back">
+                    <h3>能在哪用</h3>
+                    <ul>
+                      <li>Gemini API 付费层与 AI Studio</li>
+                      <li>Gemini for business</li>
+                      <li>Google AI Pro 和 Ultra（Gemini app 与 Antigravity）</li>
+                    </ul>
+                    <p class="x-hint">↻ 翻回正面</p>
+                  </div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="Carbon，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face">
+                    <figure><img src="card-carbon.jpg" alt="代表 Carbon 的深色钻石插图" /><figcaption>AI 生成示意图</figcaption></figure>
+                    <h3>Carbon · 老大</h3>
+                    <p>专攻最难的长链条 agent 任务。</p>
+                    <dl class="x-price"><div><dt>输入</dt><dd>$2</dd></div><div><dt>输出</dt><dd>$10</dd></div><div><dt>11月30日后</dt><dd>$4 / $20</dd></div></dl>
+                    <p>发布：11月10日</p>
+                    <p class="x-hint">↻ 点击看能在哪用</p>
+                  </div>
+                  <div class="x-face x-face--back">
+                    <h3>能在哪用</h3>
+                    <ul>
+                      <li>Google AI Ultra 订阅（Gemini app、AI Mode、Antigravity）</li>
+                      <li>Gemini API 付费层</li>
+                    </ul>
+                    <p class="x-hint">↻ 翻回正面</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="x-note">价格为每百万 token 美元价。<b>Argon</b> 是 2026 年 10 月发布的上一代旗舰，下文作对照。</p>
+          </div>
+
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>②</span> 四个数字看懂这次发布 <small>点数字翻面</small></h3>
+            <div class="x-flips x-flips--sm reveal">
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="数字 61，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face x-face--num"><span class="x-big">61</span><p class="x-hint">↻ 点我</p></div>
+                  <div class="x-face x-face--back x-face--num"><p>Neon xhigh 的 AA 智能指数，<b>全球第 3</b>。</p></div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="数字 92%，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face x-face--num"><span class="x-big">92%</span><p class="x-hint">↻ 点我</p></div>
+                  <div class="x-face x-face--back x-face--num"><p>Carbon 在 375 题智能体诚实性测试的通过率，Argon 为 70%。</p></div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="数字 2.5 倍，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face x-face--num"><span class="x-big">2.5×</span><p class="x-hint">↻ 点我</p></div>
+                  <div class="x-face x-face--back x-face--num"><p>Hydrogen high 档比 3.8 Flash 快 2.5 倍。</p></div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="数字 小于 0.4%，点击翻面">
+                <div class="x-flip__in">
+                  <div class="x-face x-face--num"><span class="x-big">&lt;0.4%</span><p class="x-hint">↻ 点我</p></div>
+                  <div class="x-face x-face--back x-face--num"><p>Hydrogen 在 HealthBench Pro 的错误拒答率。</p></div>
+                </div>
+              </div>
+            </div>
+            <p class="x-note"><b>注意：</b>跑分多为厂商自报，相当于“自己批卷”。</p>
+          </div>
+        </section>
+
+        <section class="section" id="ch2" data-nav="算钱">
+          <div class="head reveal">
+            <p class="head__eyebrow">第二章</p>
+            <h2>算一算：用一次要花多少钱</h2>
+            <p class="head__sub">像打车：读进去的字算“起步里程”，写出来的字更贵，缓存过的内容打折。</p>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>①</span> 费用计算器 <small>拖动滑块</small></h3>
+            <div class="x-calc reveal">
+              <div>
+                <label class="x-rng"><span>输入 token <output id="o-in">100K</output></span><small>你给 AI 读的内容，如一篇论文约 10K</small><input type="range" id="r-in" min="1000" max="1000000" step="1000" value="100000" /></label>
+                <label class="x-rng"><span>输出 token <output id="o-out">10K</output></span><small>AI 写给你的内容</small><input type="range" id="r-out" min="1000" max="200000" step="1000" value="10000" /></label>
+                <label class="x-rng"><span>缓存比例 <output id="o-cache">0%</output></span><small>重复读的内容占比；只有 Neon 公布了缓存价</small><input type="range" id="r-cache" min="0" max="90" step="10" value="0" /></label>
+                <label class="x-sw"><input type="checkbox" id="r-late" /> Carbon 按 11月30日后价格</label>
+              </div>
+              <div aria-live="polite">
+                <div class="x-row"><span>Hydrogen <small>输入 $1.50 / 输出 $7.50</small></span><b id="c-0">$0</b><i><em id="b-0"></em></i></div>
+                <div class="x-row"><span>Neon <small>输入 $3 / 缓存 $0.15 / 输出 $15</small></span><b id="c-1">$0</b><i><em id="b-1"></em></i></div>
+                <div class="x-row"><span>Carbon <small id="carbon-rate">输入 $2 / 输出 $10</small></span><b id="c-2">$0</b><i><em id="b-2"></em></i></div>
+              </div>
+            </div>
+            <p class="x-note">价格为每百万 token 标准档美元价，来源 Google 官方 2026-11；Hydrogen、Carbon 缓存价未公开，按普通输入价算。</p>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>②</span> 价签一览</h3>
+            <figure class="chart reveal" data-chart="price">
+              <figcaption class="chart__cap">输出都比输入贵 5 倍，Neon 单价最高<small>标准档，美元 / 百万 token；Carbon 为 11月30日前价格，之后翻倍为 $4 / $20</small></figcaption>
+              <div class="chart__canvas"><canvas id="price" role="img" aria-label="输入与输出价格：Hydrogen 1.5 与 7.5 美元，Neon 3 与 15 美元，Carbon 2 与 10 美元"></canvas></div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section" id="ch3" data-nav="跑分">
+          <div class="head reveal">
+            <p class="head__eyebrow">第三章</p>
+            <h2>跑分看板</h2>
+            <p class="head__sub">跑分像体检单：看数字，更要看是谁测的、跟谁比。</p>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>①</span> ↖ 越靠左上越好：分高又省钱</h3>
+            <figure class="chart reveal" data-chart="scatter">
+              <figcaption class="chart__cap">Neon xhigh 分最高，两档 Hydrogen 都高过 Argon 的 50<small>Artificial Analysis 智能指数（第三方测评）对输出价格；点圆点看数字</small></figcaption>
+              <div class="chart__canvas chart__canvas--tall"><canvas id="scatter" role="img" aria-label="Hydrogen high 7.5 美元 51 分，Hydrogen xhigh 7.5 美元 54 分，Neon xhigh 15 美元 61 分，Argon 50 分作参考线"></canvas></div>
+            </figure>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>②</span> Neon 成绩单</h3>
+            <div class="x-bars reveal">
+              <div class="x-bar" style="--v: 71.3"><span>HLE-Diamond</span><b>71.3%</b><i></i></div>
+              <div class="x-bar" style="--v: 70.5"><span>Terminal-Bench Science</span><b>70.5%</b><i></i></div>
+              <div class="x-bar" style="--v: 75.8"><span>Agents' Last Exam v1.1</span><b>75.8%</b><i></i></div>
+              <div class="x-bar" style="--v: 70.9"><span>Vals Index（第 2）</span><b>70.9%</b><i></i></div>
+              <div class="x-bar"><span>Vending-Bench 2 <small>模拟经营售货机的最终余额</small></span><b>$16,843</b></div>
+            </div>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>③</span> 诚实度擂台</h3>
+            <div class="x-bench reveal">
+              <div class="x-bars">
+                <h4>智能体诚实性测试（375 题）</h4>
+                <div class="x-bar" style="--v: 92"><span>Carbon</span><b>92%</b><i></i></div>
+                <div class="x-bar is-muted" style="--v: 70"><span>Argon</span><b>70%</b><i></i></div>
+              </div>
+              <div class="x-bars">
+                <h4>Carbon 遇到科研“坑”</h4>
+                <div class="x-bar" style="--v: 98"><span>拒绝编造缺失实验数据</span><b>98%</b><i></i></div>
+                <div class="x-bar" style="--v: 68"><span>主动指出方法学缺陷</span><b>68%</b><i></i></div>
+              </div>
+              <div class="x-bars">
+                <h4>Terminal-Bench 4.1</h4>
+                <div class="x-bar" style="--v: 57"><span>Hydrogen</span><b>57%</b><i></i></div>
+                <div class="x-bar is-muted" style="--v: 18.2"><span>3.8 Flash</span><b>18.2%</b><i></i></div>
+                <p>Hydrogen 编造内容减少 5 倍以上。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="ch4" data-nav="科研">
+          <div class="head reveal">
+            <p class="head__eyebrow">第四章</p>
+            <h2>科研怎么用：6 个场景</h2>
+            <p class="head__sub">像科室分诊：每个场景配好型号、流程和可复制的提示词，[ ] 里换成你的内容。</p>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>①</span> 一张图看全 <small>点场景跳转</small></h3>
+            <figure class="x-hub reveal" aria-label="六个场景围绕科研问题">
+              <svg viewBox="0 0 760 420" role="group">
+                <path class="x-link" d="M380 210 L220 60" />
+                <path class="x-link" d="M380 210 L220 210" />
+                <path class="x-link" d="M380 210 L220 360" />
+                <path class="x-link" d="M380 210 L540 60" />
+                <path class="x-link" d="M380 210 L540 210" />
+                <path class="x-link" d="M380 210 L540 360" />
+                <g class="x-core"><circle cx="380" cy="210" r="78" /><text x="380" y="216" text-anchor="middle" font-size="17" font-weight="500">科研问题</text></g>
+                <a href="#m01"><rect x="20" y="30" width="200" height="60" rx="16" /><text class="x-n" x="38" y="54">01</text><text x="38" y="76" font-size="15">科研推理与论文辅助</text></a>
+                <a href="#m02"><rect x="20" y="180" width="200" height="60" rx="16" /><text class="x-n" x="38" y="204">02</text><text x="38" y="226" font-size="15">医学数据建模</text></a>
+                <a href="#m03"><rect x="20" y="330" width="200" height="60" rx="16" /><text class="x-n" x="38" y="354">03</text><text x="38" y="376" font-size="15">交互式可视化原型</text></a>
+                <a href="#m04"><rect x="540" y="30" width="200" height="60" rx="16" /><text class="x-n" x="558" y="54">04</text><text x="558" y="76" font-size="15">多格式文档生成</text></a>
+                <a href="#m05"><rect x="540" y="180" width="200" height="60" rx="16" /><text class="x-n" x="558" y="204">05</text><text x="558" y="226" font-size="15">文献检索与配图</text></a>
+                <a href="#m06"><rect x="540" y="330" width="200" height="60" rx="16" /><text class="x-n" x="558" y="354">06</text><text x="558" y="376" font-size="15">科研效率中枢</text></a>
+              </svg>
+            </figure>
+            <nav class="x-hub-grid reveal" aria-label="六个场景">
+              <a href="#m01"><span>01</span>科研推理与论文辅助</a>
+              <a href="#m02"><span>02</span>医学数据建模</a>
+              <a href="#m03"><span>03</span>交互式可视化原型</a>
+              <a href="#m04"><span>04</span>多格式文档生成</a>
+              <a href="#m05"><span>05</span>文献检索与配图</a>
+              <a href="#m06"><span>06</span>科研效率中枢</a>
+            </nav>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>②</span> 逐个场景 <small>点缩略图放大</small></h3>
+            <div class="steps">
+              <article class="step" id="m01">
+                <div class="step__intro"><p class="step__num">01</p><p class="step__eyebrow">Research &amp; Writing</p></div>
+                <div>
+                  <h3>科研推理与论文辅助</h3>
+                  <ul class="step__pills"><li><b>Neon</b> high</li><li><b>Carbon</b> 或 Neon xhigh：投稿前模拟审稿</li></ul>
+                  <div class="x-pipe" role="list" aria-label="流程">
+                    <span class="x-pipe__node" role="listitem">问题</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">推理</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">草稿</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">投稿前审稿</span>
+                  </div>
+                  <p class="x-cap">让 AI 挑实验设计漏洞、查论证链、逐段 SCI 润色，再当第一位审稿人。</p>
+                  <figure class="x-slide"><button class="x-zoom" type="button" aria-label="放大幻灯片 01"><img src="IMG_8263-1038ab75e629.jpeg" alt="幻灯片 01：科研推理与论文辅助 Research &amp; Writing" loading="lazy" /></button></figure>
+                  <details>
+                    <summary>展开提示词</summary>
+                    <div class="x-prompt">
+                      <p class="x-prompt__head">提示词 <button class="btn x-copy" type="button">复制</button></p>
+                      <p class="x-prompt__text">你是 [目标期刊] 的资深审稿人。请按 Major / Minor 两级，对我上传的稿件给出审稿意见：重点检查研究设计、统计方法是否匹配、结论是否超出数据支持范围、与现有文献的矛盾。每条意见给出原文位置和修改建议。不要编造文献。</p>
+                    </div>
+                  </details>
+                  <p class="x-note"><b>注意：</b>润色后逐句核对专业术语；按期刊要求披露 AI 使用。</p>
+                </div>
+              </article>
+              <article class="step" id="m02">
+                <div class="step__intro"><p class="step__num">02</p><p class="step__eyebrow">Medical AI Modeling</p></div>
+                <div>
+                  <h3>医学数据建模</h3>
+                  <ul class="step__pills"><li><b>Carbon</b> 复杂建模</li><li><b>Neon</b> 日常</li></ul>
+                  <div class="x-pipe" role="list" aria-label="流程">
+                    <span class="x-pipe__node" role="listitem">数据</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">清洗</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">LASSO</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">Logistic / XGBoost / RF</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">AUC / 校准 / DCA</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">SHAP</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">TRIPOD+AI</span>
+                  </div>
+                  <p class="x-cap">EHR 导出去标识化的回顾性队列，AI 写代码、人工复核，SHAP 做高 / 中 / 低风险分层。</p>
+                  <figure class="x-slide"><button class="x-zoom" type="button" aria-label="放大幻灯片 02"><img src="IMG_8258-c4f6e1245766.jpeg" alt="幻灯片 02：医学数据建模 Medical AI Modeling" loading="lazy" /></button></figure>
+                  <details>
+                    <summary>展开提示词</summary>
+                    <div class="x-prompt">
+                      <p class="x-prompt__head">提示词 <button class="btn x-copy" type="button">复制</button></p>
+                      <p class="x-prompt__text">我有一个 [N] 例的 [疾病] 回顾性队列（已去标识化），结局为 [X]。请：1) 给出缺失值与异常值处理方案；2) 用 LASSO 做特征筛选；3) 比较 Logistic、XGBoost、随机森林，报告 AUC、校准曲线、DCA；4) 对最优模型做 SHAP 分析并输出 Python 代码；5) 按 TRIPOD+AI 列出需报告的条目。</p>
+                    </div>
+                  </details>
+                  <p class="x-note"><b>注意：</b>只上传去标识化数据；代码在本地运行复核。</p>
+                </div>
+              </article>
+              <article class="step" id="m03">
+                <div class="step__intro"><p class="step__num">03</p><p class="step__eyebrow">Interactive Prototype</p></div>
+                <div>
+                  <h3>交互式可视化原型</h3>
+                  <ul class="step__pills"><li><b>Hydrogen</b> 快速出原型</li><li><b>Neon</b> 打磨</li></ul>
+                  <div class="x-pipe" role="list" aria-label="流程">
+                    <span class="x-pipe__node" role="listitem">需求</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">单 HTML 原型</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">滑块交互</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">迭代</span>
+                  </div>
+                  <p class="x-cap">一句话描述，得到带生理曲线、参数滑块和临床评分仪表的教学小工具。</p>
+                  <figure class="x-slide"><button class="x-zoom" type="button" aria-label="放大幻灯片 03"><img src="IMG_8259-a3de00920dde.jpeg" alt="幻灯片 03：交互式可视化原型" loading="lazy" /></button></figure>
+                  <details>
+                    <summary>展开提示词</summary>
+                    <div class="x-prompt">
+                      <p class="x-prompt__head">提示词 <button class="btn x-copy" type="button">复制</button></p>
+                      <p class="x-prompt__text">用单个 HTML 文件做一个交互式教学原型：左侧滑块调节心率、平均动脉压、出血量，右侧实时显示休克指数曲线和休克分级仪表盘，附简短临床解释。不用外部库以外的依赖，可离线打开。</p>
+                    </div>
+                  </details>
+                  <p class="x-note"><b>注意：</b>教学 / 演示用，不作临床决策。</p>
+                </div>
+              </article>
+              <article class="step" id="m04">
+                <div class="step__intro"><p class="step__num">04</p><p class="step__eyebrow">Smart Deliverables</p></div>
+                <div>
+                  <h3>多格式文档生成</h3>
+                  <ul class="step__pills"><li><b>Neon</b></li></ul>
+                  <div class="x-pipe" role="list" aria-label="流程">
+                    <span class="x-pipe__node" role="listitem">素材</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">Neon</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">DOCX / XLSX / PPTX</span>
+                  </div>
+                  <p class="x-cap">图表、实验记录、文献 PDF 一起上传，Neon 在 1M 上下文里合成报告、数据矩阵、汇报和 Markdown 知识图谱。</p>
+                  <figure class="x-slide"><button class="x-zoom" type="button" aria-label="放大幻灯片 04"><img src="IMG_8260-6961b593fd65.jpeg" alt="幻灯片 04：多格式文档生成 Smart Deliverables" loading="lazy" /></button></figure>
+                  <details>
+                    <summary>展开提示词</summary>
+                    <div class="x-prompt">
+                      <p class="x-prompt__head">提示词 <button class="btn x-copy" type="button">复制</button></p>
+                      <p class="x-prompt__text">读取我上传的 [实验记录 + 数据表 + 3 篇文献]，生成：1) 一份课题组周报（Word 结构，含结论、数据、下周计划）；2) 一个汇总数据矩阵（表格）；3) 8 页组会 PPT 大纲，每页一个核心信息和建议配图。</p>
+                    </div>
+                  </details>
+                </div>
+              </article>
+              <article class="step" id="m05">
+                <div class="step__intro"><p class="step__num">05</p><p class="step__eyebrow">Literature &amp; Visuals</p></div>
+                <div>
+                  <h3>文献检索与配图</h3>
+                  <ul class="step__pills"><li><b>Hydrogen / Neon</b> 开启 Deep Research</li><li><b>Nano Banana 2.1</b> 配图（Google 图像模型）</li></ul>
+                  <div class="x-pipe" role="list" aria-label="流程">
+                    <span class="x-pipe__node" role="listitem">问题</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">Deep Research</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">文献核验</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">Nano Banana 2.1 配图</span>
+                  </div>
+                  <p class="x-cap">先检索、再提炼成表格，最后出机制图；每条引用都要回查。</p>
+                  <figure class="x-slide"><button class="x-zoom" type="button" aria-label="放大幻灯片 05"><img src="IMG_8261-f52bc01b9193.jpeg" alt="幻灯片 05：文献检索与配图" loading="lazy" /></button></figure>
+                  <details>
+                    <summary>展开提示词</summary>
+                    <div class="x-prompt">
+                      <p class="x-prompt__head">提示词 <button class="btn x-copy" type="button">复制</button></p>
+                      <p class="x-prompt__text">检索近 3 年关于 [研究主题，如某疾病的机制与干预] 的 PubMed 原始研究，列成表格：作者、年份、期刊、模型/样本、干预、主要结局、证据等级、PMID/DOI。区分事实、相关性和推测。找不到就说找不到，不要编造。</p>
+                    </div>
+                  </details>
+                  <p class="x-note"><b>注意：</b>每条引用都要用 PMID/DOI 回查原文。</p>
+                </div>
+              </article>
+              <article class="step" id="m06">
+                <div class="step__intro"><p class="step__num">06</p><p class="step__eyebrow">Research Copilot Hub</p></div>
+                <div>
+                  <h3>科研效率中枢</h3>
+                  <ul class="step__pills"><li><b>Gemini app</b> 连接 Gmail、Google Drive、Calendar</li><li><b>Hydrogen / Neon</b> 都能调用</li></ul>
+                  <div class="x-pipe" role="list" aria-label="流程">
+                    <span class="x-pipe__node" role="listitem">Gmail / Drive / Calendar</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">Gemini app</span><span class="x-pipe__arrow" aria-hidden="true"></span>
+                    <span class="x-pipe__node" role="listitem">待办</span>
+                  </div>
+                  <p class="x-cap">实验日程 Schedule、云端文献 Cloud Drive、邮件协同 Mail Sync、项目进度 Milestones 接到一个中枢，每周汇总一次。</p>
+                  <figure class="x-slide"><button class="x-zoom" type="button" aria-label="放大幻灯片 06"><img src="IMG_8262-3bcb5de1ab21.jpeg" alt="幻灯片 06：科研效率中枢 Research Copilot Hub" loading="lazy" /></button></figure>
+                  <details>
+                    <summary>展开提示词</summary>
+                    <div class="x-prompt">
+                      <p class="x-prompt__head">提示词 <button class="btn x-copy" type="button">复制</button></p>
+                      <p class="x-prompt__text">查看我 Gmail 中本周与 [合作者/期刊] 的往来邮件和 Drive 中的 [课题] 文件夹，整理成：待回复事项、截止日期、项目里程碑进度表，并起草回复要点。</p>
+                    </div>
+                  </details>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>③</span> 拿不准选哪个？</h3>
+            <div class="x-tree reveal">
+              <div><p>免费 · 要快的日常小事</p><p class="x-m">Hydrogen</p><p>免费</p></div>
+              <div><p>日常写作 / 分析 / 代码</p><p class="x-m">Neon</p><p>AI Pro · <span class="dot">性价比最高</span></p></div>
+              <div><p>长链条难任务 / 复杂建模 / 投稿前审查</p><p class="x-m">Carbon</p><p>AI Ultra</p></div>
+            </div>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>④</span> 4 周上手路线</h3>
+            <ol class="timeline reveal">
+              <li class="is-current"><p class="timeline__when">第 1 周 · 场景 05</p><div class="timeline__what">登录 Gemini app，用 Hydrogen 检索一个熟悉的研究方向，核对 10 条引用。</div><p><span class="chip chip--solid">从这里开始</span></p></li>
+              <li><p class="timeline__when">第 2 周 · 场景 01</p><div class="timeline__what">拿一篇写好的稿子做模拟审稿和润色，对比前后。</div></li>
+              <li><p class="timeline__when">第 3 周 · 场景 02 + 04</p><div class="timeline__what">用去标识化小数据集跑完建模 + SHAP，自动生成组会 PPT 大纲。</div></li>
+              <li><p class="timeline__when">第 4 周 · 场景 03 + 06</p><div class="timeline__what">做一个教学原型；连接 Gmail / Drive 搭建科研中枢。</div></li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="section" id="ch5" data-nav="核查">
+          <div class="head reveal">
+            <p class="head__eyebrow">第五章</p>
+            <h2>核查台 + 课堂</h2>
+            <p class="head__sub">像查房核对医嘱：每句宣传语都先问一句“证据在哪”。</p>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>①</span> 核查台 <small>点卡片看结论</small></h3>
+            <div class="x-flips reveal">
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="说法：Hydrogen 免费可用，点击看结论">
+                <div class="x-flip__in">
+                  <div class="x-face"><p class="x-claim">“Hydrogen 免费可用”</p><p class="x-hint">↻ 点击看结论</p></div>
+                  <div class="x-face x-face--back"><span class="x-stamp x-st-mid">属实但要打折</span><p>免费用户经 Gemini app 自动模型选择使用，API 需付费。</p></div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="说法：Neon 是 Gemini 4 中编造最少的，点击看结论">
+                <div class="x-flip__in">
+                  <div class="x-face"><p class="x-claim">“Neon 是 Gemini 4 中编造最少的”</p><p class="x-hint">↻ 点击看结论</p></div>
+                  <div class="x-face x-face--back"><span class="x-stamp x-st-self">厂商自称</span><p>Google 官方说法，未见独立复核。</p></div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="说法：Carbon 价格很便宜，点击看结论">
+                <div class="x-flip__in">
+                  <div class="x-face"><p class="x-claim">“Carbon 价格很便宜”</p><p class="x-hint">↻ 点击看结论</p></div>
+                  <div class="x-face x-face--back"><span class="x-stamp x-st-mid">属实但要打折</span><p>$2 / $10 只到 11月30日，之后翻倍为 $4 / $20。</p></div>
+                </div>
+              </div>
+              <div class="x-flip" role="button" tabindex="0" aria-pressed="false" aria-label="说法：Neon 智能指数全球第三，点击看结论">
+                <div class="x-flip__in">
+                  <div class="x-face"><p class="x-claim">“Neon 智能指数全球第三”</p><p class="x-hint">↻ 点击看结论</p></div>
+                  <div class="x-face x-face--back"><span class="x-stamp x-st-ok">属实</span><p>Artificial Analysis 第三方测评，xhigh 档 61。</p></div>
+                </div>
+              </div>
+            </div>
+            <h3 class="x-sub__t" style="margin-top:28px">三问判断法</h3>
+            <div class="cards reveal">
+              <div><h3>1 · 这个分数是谁测的？</h3><p>厂商自测像自己批卷，第三方测评更可信。</p></div>
+              <div><h3>2 · 跟谁比、用什么条件比？</h3><p>思考档位、对手版本不同，分数就不能直接比。</p></div>
+              <div><h3>3 · 没说的是什么？</h3><p>优惠截止日、付费门槛、没测的任务。</p></div>
+            </div>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>②</span> 课堂小测</h3>
+            <div class="x-quiz reveal">
+              <div class="x-q" data-a="0" data-why="免费用户可经 Gemini app 自动模型选择用上 Hydrogen。">
+                <p>1. 只有免费账号，想先试试，选哪个？</p>
+                <div class="x-opts"><button type="button">Hydrogen</button><button type="button">Neon</button><button type="button">Carbon</button></div>
+                <p class="x-fb" aria-live="polite"></p>
+              </div>
+              <div class="x-q" data-a="2" data-why="11月30日后 Carbon 从 $2 / $10 翻倍为 $4 / $20。">
+                <p>2. Carbon 11月30日后输出价是多少？</p>
+                <div class="x-opts"><button type="button">$10 / 百万 token</button><button type="button">$15 / 百万 token</button><button type="button">$20 / 百万 token</button></div>
+                <p class="x-fb" aria-live="polite"></p>
+              </div>
+              <div class="x-q" data-a="1" data-why="跑分由发布模型的公司自己测、自己报，缺少独立复核。">
+                <p>3. “自己批卷”指什么？</p>
+                <div class="x-opts"><button type="button">AI 自己改作业</button><button type="button">厂商自报跑分</button><button type="button">第三方测评</button></div>
+                <p class="x-fb" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+          <div class="x-sub">
+            <h3 class="x-sub__t"><span>③</span> 课堂讨论</h3>
+            <div class="cards reveal">
+              <div><h3>讨论一</h3><p>Carbon 能主动指出 68% 的方法学缺陷，剩下约三成谁来把关？你会怎样设计人工复核流程？</p></div>
+              <div><h3>讨论二</h3><p>免费的 Hydrogen 和付费的 Neon、Carbon 并存，哪些科研任务值得付费，哪些用免费的就够？</p></div>
+            </div>
+          </div>
+          <aside class="callout reveal" aria-label="编辑观点" style="margin-top:36px">
+            <p class="callout__head">编辑观点 · 对医学研究意味着什么</p>
+            <p class="callout__lead"><strong>AI 开始学会“说不知道”。</strong>Carbon 98% 拒绝填补缺失实验数据、68% 主动指出方法学缺陷；但仍有约三成方法缺陷没被指出，需要人复核。</p>
+            <ul class="x-note" style="padding-left:18px">
+              <li>红线：不上传可识别患者信息</li>
+              <li>每条参考文献人工核验</li>
+              <li>按期刊要求披露 AI 使用；AI 不能署名作者</li>
+              <li>临床决策以指南为准</li>
+            </ul>
+            <p class="fineprint">中国大陆无法直接访问 Gemini，需合规网络或机构渠道。</p>
+          </aside>
+        </section>
+
+        <p class="x-close">免费、主力、还是最强？答案取决于任务：先用 Hydrogen 跑通，再让 Neon 和 Carbon 接手真正难的活。</p>
+      </main>
+      <footer class="foot">
+        <p>本页为 AI 前沿速递教学用解读。跑分除特别注明外均为厂商自报，插图为 AI 生成示意图。信息截至 2026 年 11 月 19 日。</p>
+        <div class="links">
+          <a class="link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">Introducing Gemini 4 Neon</a>
+          <a class="link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener">Gemini 4 Carbon is now available</a>
+          <a class="link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener">Introducing Gemini 4 Hydrogen</a>
+          <a class="link" href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini app</a>
+          <a class="link" href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>
+        </div>
+        <nav aria-label="返回各章" data-auto></nav>
+      </footer>
+    </div>
+    <dialog class="x-box" aria-label="幻灯片大图">
+      <button class="x-box__close" type="button">关闭</button>
+    </dialog>
+    <script type="application/json" id="gem-data">
+      {
+        "models": [
+          { "name": "Hydrogen", "in": 1.5, "out": 7.5 },
+          { "name": "Neon", "in": 3, "cache": 0.15, "out": 15 },
+          { "name": "Carbon", "in": 2, "out": 10, "inLate": 4, "outLate": 20 }
+        ],
+        "scatter": [
+          { "x": 7.5, "y": 51, "label": "Hydrogen high" },
+          { "x": 7.5, "y": 54, "label": "Hydrogen xhigh" },
+          { "x": 15, "y": 61, "label": "Neon xhigh" }
+        ],
+        "argon": 50
+      }
+    </script>
+    <script src="hark.js"></script>
+    <script src="chart.js"></script>
+    <script src="datalabels.js"></script>
+    <script src="hark-charts.js"></script>
+    <script>
+      (function () {
+        var D = Hark.data("gem-data"), M = D.models;
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var $ = function (s, r) { return (r || document).querySelector(s); };
+        var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+        var usd = function (v) { return "$" + v; };
+
+        /* flip cards */
+        $$(".x-flip").forEach(function (f) {
+          var t = function () { f.setAttribute("aria-pressed", f.getAttribute("aria-pressed") === "true" ? "false" : "true"); };
+          f.addEventListener("click", function (e) { if (!e.target.closest("a")) t(); });
+          f.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t(); } });
+        });
+
+        /* calculator */
+        var rin = $("#r-in"), rout = $("#r-out"), rc = $("#r-cache"), late = $("#r-late");
+        var tok = function (v) { return v >= 1e6 ? v / 1e6 + "M" : Math.round(v / 1000) + "K"; };
+        var money = function (v) { return "$" + (v < 1 ? v.toFixed(3) : v.toFixed(2)); };
+        function calc() {
+          if (!rin) return;
+          var i = +rin.value / 1e6, o = +rout.value / 1e6, c = +rc.value / 100, L = late.checked;
+          $("#o-in").textContent = tok(+rin.value);
+          $("#o-out").textContent = tok(+rout.value);
+          $("#o-cache").textContent = rc.value + "%";
+          var cost = [
+            i * M[0].in + o * M[0].out,
+            i * (1 - c) * M[1].in + i * c * M[1].cache + o * M[1].out,
+            i * (L ? M[2].inLate : M[2].in) + o * (L ? M[2].outLate : M[2].out)
+          ];
+          var max = Math.max.apply(null, cost);
+          cost.forEach(function (v, k) {
+            $("#c-" + k).textContent = money(v);
+            $("#b-" + k).style.width = (max ? (v / max) * 100 : 0) + "%";
+          });
+          $("#carbon-rate").textContent = L ? "输入 $4 / 输出 $20" : "输入 $2 / 输出 $10";
+        }
+        [rin, rout, rc, late].forEach(function (el) { if (el) el.addEventListener("input", calc); });
+        if (late) late.addEventListener("change", calc);
+        calc();
+
+        /* charts */
+        var charts = {
+          price: function (el) {
+            new Chart(el, {
+              type: "bar",
+              data: { labels: M.map(function (m) { return m.name; }), datasets: [
+                { label: "输入", data: M.map(function (m) { return m.in; }) },
+                { label: "输出", data: M.map(function (m) { return m.out; }) }
+              ] },
+              options: {
+                scales: { y: { ticks: { callback: usd } } },
+                plugins: { datalabels: Object.assign({}, Hark.labels.values, { formatter: usd }), tooltip: { callbacks: { label: function (c) { return c.dataset.label + " $" + c.raw + " / 百万 token"; } } } }
+              }
+            });
+          },
+          scatter: function (el) {
+            new Chart(el, {
+              type: "scatter",
+              data: { datasets: [
+                { label: "Gemini 4", data: D.scatter, pointRadius: 6, pointHoverRadius: 8 },
+                { type: "line", label: "Argon 50（价格未列）", data: [{ x: 4, y: D.argon }, { x: 18, y: D.argon }], borderColor: "var(--chart-reference)", borderDash: [3, 4], borderWidth: 1, pointRadius: 0 }
+              ] },
+              options: {
+                scales: {
+                  x: { type: "linear", min: 4, max: 18, title: { display: true, text: "输出价格（$/百万 token）" }, ticks: { callback: usd } },
+                  y: { min: 44, max: 66, title: { display: true, text: "AA 智能指数" } }
+                },
+                plugins: {
+                  legend: { display: false },
+                  datalabels: Hark.labels.names,
+                  tooltip: { filter: function (c) { return c.datasetIndex === 0; }, callbacks: { label: function (c) { return c.raw.label + "：$" + c.raw.x + " · 指数 " + c.raw.y; } } }
+                }
+              }
+            });
+          }
+        };
+
+        /* reveal */
+        function show(el) {
+          el.classList.add("in");
+          var c = el.getAttribute("data-chart");
+          if (c && charts[c]) { try { charts[c](el.querySelector("canvas")); } catch (err) {} charts[c] = null; }
+        }
+        var els = $$(".reveal");
+        if (!("IntersectionObserver" in window)) els.forEach(show);
+        else {
+          var io = new IntersectionObserver(function (en) {
+            en.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+          }, { threshold: 0.12 });
+          els.forEach(function (el) { io.observe(el); });
+        }
+
+        /* lightbox */
+        var box = $(".x-box");
+        $$(".x-zoom").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var old = $("img", box); if (old) old.remove();
+            var big = $("img", b).cloneNode(false); big.removeAttribute("loading");
+            box.appendChild(big);
+            if (box.showModal) box.showModal(); else box.setAttribute("open", "");
+          });
+        });
+        box.addEventListener("click", function () { if (box.close) box.close(); else box.removeAttribute("open"); });
+
+        /* copy */
+        $$(".x-copy").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var text = btn.closest(".x-prompt").querySelector(".x-prompt__text").textContent;
+            var done = function () { btn.textContent = "已复制"; setTimeout(function () { btn.textContent = "复制"; }, 1600); };
+            if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { btn.textContent = "请手动复制"; });
+            else btn.textContent = "请手动复制";
+          });
+        });
+
+        /* quiz */
+        $$(".x-q").forEach(function (q) {
+          var ok = +q.dataset.a, fb = $(".x-fb", q), bs = $$("button", q);
+          bs.forEach(function (b, k) {
+            b.addEventListener("click", function () {
+              bs.forEach(function (x) { x.classList.remove("is-right", "is-wrong"); });
+              b.classList.add(k === ok ? "is-right" : "is-wrong");
+              fb.textContent = (k === ok ? "答对了！" : "再想想。") + (k === ok ? q.dataset.why : "");
+            });
+          });
+        });
+
+        /* chapter nav */
+        var links = $$(".x-tabs__list a"), list = $(".x-tabs__list");
+        var tg = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+        var cur = -2, tick = false;
+        function sync() {
+          tick = false;
+          var line = window.innerHeight * 0.3, c = -1;
+          tg.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) c = i; });
+          if (c === cur) return; cur = c;
+          links.forEach(function (a, i) { if (i === c) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+          if (c >= 0) list.scrollTo({ left: Math.max(0, links[c].offsetLeft - 12), behavior: reduce ? "auto" : "smooth" });
+        }
+        window.addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(sync); } }, { passive: true });
+        sync();
+      })();
+    </script>
+  </body>
+</html>
