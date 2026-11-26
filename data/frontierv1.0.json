@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-26",
  "topics": [
   {
    "id": "onco",
@@ -27,6 +27,20 @@
   }
  ],
  "items": [
+  {
+   "t": [
+    "agent",
+    "drug"
+   ],
+   "no": "08",
+   "kind": "AI×医学 前沿速递 · 第 3 期",
+   "title": "不靠专用模型，GPT-6 自己设计会结合靶点的蛋白",
+   "d": "OpenAI 称 GPT-6 家族只靠推理和写代码，就能设计蛋白质的形状与序列；与 Onava 的湿实验里五个靶点都测到结合。四个关键数字、从靶点到试管的流水线、实验室成绩单、核查台与课堂小测，附五张 OpenAI 原图。",
+   "level": "预印本（未经同行评审）",
+   "date": "2026-11-24",
+   "img": "assets/frontier/gpt6-protein-thumbv1.0.webp",
+   "href": "frontier/gpt6-protein/gpt6-proteinv1.0.html"
+  },
   {
    "t": [
     "agent"

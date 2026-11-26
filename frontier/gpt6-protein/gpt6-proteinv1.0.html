@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="OpenAI 称 GPT-6 家族只靠推理和写代码就能设计蛋白质形状与序列，并在湿实验中测到结合五个靶点。数字、流程、核查与课堂小测。" />
+    <title>AI×医学 前沿速递 · 第 3 期：不靠专用模型，GPT-6 自己设计会结合靶点的蛋白 | aiai 学院</title>
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <link rel="stylesheet" href="hark-charts.css" />
+    <meta name="color-scheme" content="light" />
+    <style>
+      /* Light-only palette: white page, near-black text, accents tuned to the OpenAI figures. */
+      :root, :root[data-theme], :root[data-theme="dark"] {
+        color-scheme: light !important;
+        --x-purple: #6c5ce7; --x-purple-tint: #f3f1fe;
+        --x-teal: #14b8a6; --x-teal-ink: #0f766e; --x-teal-tint: #f0f8f8;
+        --x-coral: #f0795a; --x-coral-ink: #c2512f; --x-coral-tint: #fff4f0;
+        --x-grey: #9aa3ad; --x-band: #f6f7f9;
+        --text-primary: #111111; --text-secondary: #4b5563;
+        --fill-primary-on: #ffffff; --fill-tertiary: #f6f7f9;
+        --stroke-primary: #11111824; --stroke-secondary: #11111812;
+        --hero-surface: #f0f8f8; --hero-text: #111111; --hero-text-muted: #374151;
+        --hero-scrim-strong: rgb(255 255 255 / 0.94); --hero-scrim-soft: rgb(255 255 255 / 0.62); --hero-scrim-side: rgb(255 255 255 / 0.55);
+        --hero-glass: rgb(255 255 255 / 0.78); --hero-glass-faint: rgb(255 255 255 / 0.78); --hero-glass-stroke: rgb(108 92 231 / 0.35);
+        --hark-shadow: 0 6px 28px #1111181a;
+        --chart-ink: #6c5ce7; --chart-1: #6c5ce7; --chart-2: #14b8a6; --chart-3: #f0795a; --chart-muted: #9aa3ad;
+      }
+      html, body { background: #ffffff; color: #111111; }
+      .theme-btn { display: none !important; }
+      .nav.glass { background: rgb(255 255 255 / 0.92); border-color: var(--stroke-primary); }
+      .nav .seg { background: var(--x-band); }
+      .nav .seg a { color: var(--text-secondary); }
+      .nav .seg a:hover { color: var(--text-primary); }
+      .nav .seg a[aria-current="true"] { background: #ffffff; color: var(--x-purple); box-shadow: inset 0 -2px 0 var(--x-purple); }
+      .hero__eyebrow { color: var(--x-purple); }
+
+      .x-oai { margin: 0; border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--stroke-primary); background: #ffffff; }
+      .x-oai .x-zoom { display: block; width: 100%; padding: 0; border: 0; background: #ffffff; cursor: zoom-in; }
+      .x-oai img { display: block; width: 100%; max-width: 100%; height: auto; margin-inline: auto; }
+      .x-oai--tall img { max-width: 560px; }
+      .x-oai figcaption { padding: 10px 14px; font: var(--type-caption); line-height: 1.6; color: var(--text-secondary); background: var(--x-band); border-top: 1px solid var(--stroke-secondary); }
+      .x-oai figcaption b { color: var(--x-purple); font-weight: var(--weight-medium); }
+      .x-oai__hint { color: var(--x-purple); white-space: nowrap; }
+      .x-oai.is-open { position: fixed; inset: 0; z-index: 100; border: 0; border-radius: 0; display: flex; flex-direction: column; background: rgb(255 255 255 / 0.97); }
+      .x-oai.is-open .x-zoom { flex: 1; min-height: 0; overflow: auto; cursor: zoom-out; background: transparent; padding: 12px; }
+      .x-oai.is-open img { width: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+      .x-oai.is-open.x-oai--tall img { max-height: none; }
+      .x-oai.is-open figcaption { flex: none; }
+      body.x-locked { overflow: hidden; }
+
+      .x-reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+      .x-reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) { .x-reveal { opacity: 1; transform: none; transition: none; } }
+
+      .x-back { display: inline-flex; align-items: center; min-height: var(--tap); font-size: var(--size-small); color: var(--text-secondary); text-decoration: none; }
+      .x-mast { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke-primary); }
+      .x-mast b { font: var(--type-label); letter-spacing: .02em; }
+      .x-mast span { font-size: var(--size-small); color: var(--text-secondary); }
+
+      .x-read { max-width: 640px; font-size: 17px; line-height: 1.75; }
+      .x-read p + p { margin-top: 1em; }
+      .x-cap { max-width: 640px; font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+      .x-eyebrow { font: var(--type-tag); letter-spacing: .16em; text-transform: uppercase; color: var(--text-secondary); }
+      .x-title { font-size: clamp(28px, 4.6vw, 40px); font-weight: var(--weight-medium); line-height: 1.25; letter-spacing: -.01em; }
+      .x-sub { font-size: 17px; line-height: 1.7; color: var(--text-secondary); max-width: 640px; }
+      .x-stack { display: grid; gap: 16px; }
+
+      .x-flips { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: stretch; }
+      .x-flip { perspective: 1200px; background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; height: 250px; }
+      .x-flip__in { position: relative; display: block; height: 250px; transform-style: preserve-3d; transition: transform .6s var(--ease-out); }
+      .x-flip.is-flipped .x-flip__in { transform: rotateY(180deg); }
+      @media (prefers-reduced-motion: reduce) { .x-flip__in { transition: none; } }
+      .x-flip { --acc: var(--x-purple); --acc-ink: var(--x-purple); --acc-tint: var(--x-purple-tint); }
+      .x-flip:nth-child(3n+2) { --acc: var(--x-teal); --acc-ink: var(--x-teal-ink); --acc-tint: var(--x-teal-tint); }
+      .x-flip:nth-child(3n) { --acc: var(--x-coral); --acc-ink: var(--x-coral-ink); --acc-tint: var(--x-coral-tint); }
+      .x-flip__f, .x-flip__b { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: #ffffff; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; overflow: auto; box-shadow: var(--hark-shadow); }
+      .x-flip__f { border-top: 4px solid var(--acc); }
+      .x-flip__f h3 { color: var(--text-primary); }
+      .x-flip__b { transform: rotateY(180deg); background: var(--acc-tint); color: #111111; border-color: var(--acc); }
+      .x-flip h3 { font: var(--type-heading); }
+      .x-flip p { font-size: 15px; line-height: 1.7; }
+      .x-hint { font: var(--type-caption); color: var(--text-secondary); }
+      .x-flip__b .x-hint { color: var(--acc-ink); }
+      .x-flip:nth-child(3n+1) .x-flip__b .x-hint { color: #5b4bd6; }
+      .x-flip:nth-child(3n) .x-flip__b .x-hint { color: #a8452a; }
+      .x-fig { font: var(--weight-medium) clamp(42px, 8vw, 68px)/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.02em; color: var(--acc-ink); }
+      .stat__fig { color: var(--x-purple); }
+      .stat:nth-child(2) .stat__fig { color: var(--x-teal-ink); }
+
+      .x-art { border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--stroke-primary); }
+      .x-art img { width: 100%; height: 100%; object-fit: cover; }
+      .x-art figcaption { padding: 10px 14px; font: var(--type-caption); color: var(--text-secondary); background: var(--fill-tertiary); }
+      .x-side { display: grid; gap: 16px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+      @media (max-width: 760px) { .x-side { grid-template-columns: minmax(0, 1fr); } }
+
+      .x-scroll { overflow-x: auto; scrollbar-width: thin; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: var(--x-teal-tint); padding: 16px 0; }
+      .x-scroll svg { min-width: 760px; width: 100%; height: auto; display: block; }
+      .x-pipe-line { stroke: var(--x-teal); stroke-width: 2; stroke-dasharray: 700; stroke-dashoffset: 700; }
+      .in .x-pipe-line { transition: stroke-dashoffset 1.4s var(--ease-out); stroke-dashoffset: 0; }
+      .x-pipe-node { fill: #ffffff; stroke: var(--x-purple); stroke-width: 2; }
+      .x-pipe-t { font: var(--weight-medium) 13px var(--sans); fill: var(--text-primary); }
+      .x-pipe-s { font: 12px var(--sans); fill: var(--text-secondary); }
+      .x-pipe-n { font: var(--weight-medium) 13px var(--sans); fill: var(--x-purple); }
+      .x-dot { fill: var(--x-coral); }
+      @media (prefers-reduced-motion: reduce) { .x-pipe-line { stroke-dashoffset: 0; } .x-dot { display: none; } }
+
+      .x-stamp { display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--stamp-ink, currentColor); border-radius: 8px; padding: 3px 10px; font: var(--type-tag); color: var(--stamp-ink); background: #ffffff; transform: rotate(-4deg); }
+      .x-stamp::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--stamp-ink); }
+      .x-stamp--ok { --stamp-ink: var(--x-teal-ink); }
+      .x-stamp--half { --stamp-ink: var(--x-coral-ink); }
+      .x-stamp--care { --stamp-ink: #c0262d; }
+
+      .x-q { border: 1px solid var(--stroke-primary); border-radius: var(--r-m); padding: 16px; display: grid; gap: 10px; }
+      .x-q h3 { font: var(--type-heading); }
+      .x-q button { display: block; width: 100%; text-align: left; min-height: var(--tap); padding: 10px 14px; border-radius: var(--r-s); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: inherit; font-size: 15px; line-height: 1.6; cursor: pointer; }
+      .x-q button:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-q button.is-right { border: 2px solid var(--fill-system-green); }
+      .x-q button.is-wrong { border: 2px solid var(--fill-system-red); }
+      .x-q button.is-right::before { content: "✓ "; }
+      .x-q button.is-wrong::before { content: "✗ "; }
+      .x-fb { font-size: var(--size-small); line-height: 1.6; color: var(--text-secondary); }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <a class="x-back" href="../../index.html#frontier">← 返回前沿观察</a>
+      <div class="x-mast">
+        <b>AI×医学 前沿速递 · 第 3 期 · 2026年11月24日</b>
+        <span>中学生与医生都能读懂的 AI 新闻</span>
+      </div>
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="hero-protein.jpg" alt="折叠中的蛋白质带状结构与写满方程和代码的笔记本，一个结合蛋白正对接灰色靶点" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">科学 · 预印本（未经同行评审）</p>
+            <h1>不靠专用生物模型，GPT-6 自己设计出了会结合靶点的蛋白</h1>
+            <p class="hero__sub">OpenAI 说：只用推理和写代码，GPT-6 家族就能设计蛋白质的形状和序列；在与 Onava 的实验里，五个靶点都测到了结合。</p>
+            <p class="hero__meta">依据：OpenAI 官方发布页与预印本（2026-11-24）；实验由研究伙伴 Onava 完成</p>
+          </div>
+          <p class="hero__credit">AI 生成示意图</p>
+        </section>
+
+        <aside class="callout x-reveal" aria-label="要点速览">
+          <p class="callout__head">要点速览 / TL;DR</p>
+          <p class="callout__lead">① 不调用 RFdiffusion、ProteinMPNN 这类专用模型，GPT-6 靠推理+代码直接出设计。</p>
+          <p class="callout__lead">② 湿实验：322 个小蛋白里 35 个（10.9%）结合五个靶点之一。</p>
+          <p class="callout__lead">③ 强项是设计骨架和序列、分子对接；弱项仍是“从序列预测完整结构”，明显落后专用模型。</p>
+        </aside>
+
+        <section class="section" id="ch1" data-nav="第1章 快讯">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 1 · The news</p>
+            <h2 class="x-title">一个会读会写会算的“通才”</h2>
+            <p class="head__sub x-sub">先搞清三个词，再看这次新在哪里。</p>
+          </div>
+          <div class="cards x-reveal">
+            <div>
+              <h3>蛋白质是什么</h3>
+              <p>细胞里干活的大分子，由氨基酸按顺序连成链；顺序决定折叠成什么 3D 形状，形状决定功能。</p>
+            </div>
+            <div>
+              <h3>专用模型 vs 通才</h3>
+              <p>以前要用 RFdiffusion 设骨架、ProteinMPNN 设序列、AlphaFold/ESMFold 预测结构，各管一段，换需求要改软件；GPT 这种通才靠改提示词就能换任务。</p>
+            </div>
+            <div>
+              <h3>minibinder 小结合蛋白</h3>
+              <p>专门设计来“抓住”某个靶点蛋白的小蛋白，像一把钥匙配一把锁。</p>
+            </div>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="oai-workflows.jpg" alt="OpenAI 示意图：上路是 LLM 协调多个专用模型，下路是单个模型凭自身能力完成设计" /></button>
+            <figcaption>LLM 通才（下路）对比『协调一堆专用模型』（上路）。<b>图：OpenAI（2026-11-24）</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">① 这次到底新在哪</h3>
+            <p class="head__sub x-sub">点卡片翻面看一句话说明。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>会设计形状</h3><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>给定靶点和希望附着的位置，GPT-6.2 写代码生成 minibinder 的 3D 骨架，不用专用生成模型。</p><p class="x-hint">再点一下翻回</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>会设计序列</h3><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>给定一个 3D 骨架，GPT-6.2 能提出全新的氨基酸序列，且常和原序列差一半以上，不是照抄记忆。</p><p class="x-hint">再点一下翻回</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>能用语言引导</h3><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>可以用自然语言指定螺旋/折叠的类别、几段螺旋几段链、在哪接触靶点，内部模型几乎完全照做。</p><p class="x-hint">再点一下翻回</p></span>
+              </span>
+            </div>
+          </div>
+
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">② 四个数字</h3>
+            <p class="head__sub x-sub">点数字翻面看它从哪来。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">10.9%</span><p class="x-hint">湿实验命中率 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>322 个小蛋白设计里，35 个在实验室测到结合。</p><p class="x-hint">厂商自报/自测</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">5/5</span><p class="x-hint">靶点覆盖 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>五个选定靶点每个都至少有一个设计结合：PD-L1、IL-7Rα、TrkA、VEGF-A、IL-17A。</p><p class="x-hint">厂商自报/自测</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">92%</span><p class="x-hint">分子对接 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>Scarpino 对接测试中 GPT-6.2 预测正确的比例；内部模型 97%，专用模型 DiffDock 60%。</p><p class="x-hint">厂商自报/自测</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">43.7%</span><p class="x-hint">骨架搭建 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>内部模型在 MotifBench 骨架搭建的成功率，RFdiffusion 为 27.8%。</p><p class="x-hint">厂商自报/自测</p></span>
+              </span>
+            </div>
+          </div>
+          <p class="fineprint">多为 OpenAI 自测，部分用未发布的内部模型，相当于“自己批卷”。</p>
+        </section>
+
+        <section class="section" id="ch2" data-nav="第2章 怎么做到的">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 2 · How it works</p>
+            <h2 class="x-title">它是怎么做到的</h2>
+            <p class="head__sub x-sub">一条从靶点到试管的流水线。</p>
+          </div>
+          <div class="x-scroll x-reveal">
+            <svg viewBox="0 0 980 170" role="img" aria-label="流水线：选定靶点，GPT-6.2 推理加写代码设计 3D 骨架，专用模型补序列，专用模型筛选候选，Onava 实验室合成并测结合">
+              <path id="pipe-path" class="x-pipe-line" d="M70 70 H910" fill="none" />
+              <g>
+                <circle class="x-pipe-node" cx="70" cy="70" r="16" /><text class="x-pipe-n" x="70" y="75" text-anchor="middle">1</text>
+                <text class="x-pipe-t" x="70" y="112" text-anchor="middle">选定靶点</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="280" cy="70" r="16" /><text class="x-pipe-n" x="280" y="75" text-anchor="middle">2</text>
+                <text class="x-pipe-t" x="280" y="112" text-anchor="middle">GPT-6.2 推理+写代码</text>
+                <text class="x-pipe-s" x="280" y="132" text-anchor="middle">设计 3D 骨架</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="490" cy="70" r="16" /><text class="x-pipe-n" x="490" y="75" text-anchor="middle">3</text>
+                <text class="x-pipe-t" x="490" y="112" text-anchor="middle">专用模型补氨基酸序列</text>
+                <text class="x-pipe-s" x="490" y="132" text-anchor="middle">SolubleMPNN / ProteinMPNN</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="700" cy="70" r="16" /><text class="x-pipe-n" x="700" y="75" text-anchor="middle">4</text>
+                <text class="x-pipe-t" x="700" y="112" text-anchor="middle">专用模型筛选候选</text>
+                <text class="x-pipe-s" x="700" y="132" text-anchor="middle">能折叠 / 能结合</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="910" cy="70" r="16" /><text class="x-pipe-n" x="910" y="75" text-anchor="middle">5</text>
+                <text class="x-pipe-t" x="910" y="112" text-anchor="middle">Onava 实验室</text>
+                <text class="x-pipe-s" x="910" y="132" text-anchor="middle">合成并测结合</text>
+              </g>
+              <circle class="x-dot" r="5">
+                <animateMotion dur="5s" repeatCount="indefinite" path="M70 70 H910" />
+              </circle>
+            </svg>
+          </div>
+          <p class="x-cap">GPT 负责设计骨架和序列，筛选和合成仍靠专用模型和湿实验。</p>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="oai-wetlab.jpg" alt="OpenAI 示意图：从蛋白设计到实验室测试的五步流程" /></button>
+            <figcaption>从设计到实验室测试：GPT 设计骨架→专用模型补序列→筛选→Onava 合成检测。<b>图：OpenAI（2026-11-24）</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+          <aside class="aside x-reveal">
+            <h3>模型是怎么想的</h3>
+            <p class="x-read">以设计结合 IL-7Rα 的小蛋白为例，模型先推测两者如何相互作用，再写代码尝试不同形状和氨基酸——它的推理和代码里用到了数学、物理、化学和生物知识。</p>
+            <figure class="x-oai x-oai--tall">
+              <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="oai-reasoning.jpg" alt="OpenAI 截图：模型设计结合 IL-7Rα 小蛋白时写下的推理文字与代码" loading="lazy" /></button>
+              <figcaption>模型设计结合 IL-7Rα 小蛋白时写下的推理与代码。<b>图：OpenAI（2026-11-24）</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+            </figure>
+          </aside>
+        </section>
+
+        <section class="section" id="ch3" data-nav="第3章 实验室成绩单">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 3 · Results</p>
+            <h2 class="x-title">实验室成绩单</h2>
+            <p class="head__sub x-sub">以下数据均为 OpenAI 自报/自测，部分使用未发布的内部模型。</p>
+          </div>
+
+          <div class="x-side x-reveal">
+            <figure class="chart">
+              <figcaption class="chart__cap">实验一：设计小蛋白去结合靶点，IL-17A 命中最多<small>每个靶点实验测到结合的设计个数，合计 35/322（10.9%）· OpenAI 自报</small></figcaption>
+              <div class="chart__canvas"><canvas id="c-hits" role="img" aria-label="五个靶点的命中数：PD-L1 5、IL-7Rα 3、TrkA 1、VEGF-A 8、IL-17A 18"></canvas></div>
+            </figure>
+            <figure class="x-art">
+              <img src="card-lab.jpg" alt="96 孔板，部分孔位发光，表示检测到结合的命中" />
+              <figcaption>AI 生成示意图：96 孔板上发光的即是命中孔</figcaption>
+            </figure>
+          </div>
+
+          <figure class="chart x-reveal">
+            <figcaption class="chart__cap">实验二：给已有骨架设计新序列，不同骨架差距很大<small>初筛结合率，括号为命中/总数 · OpenAI 自报</small></figcaption>
+            <div class="chart__canvas"><canvas id="c-seq" role="img" aria-label="初筛结合率：MDM2 85%、VEGF-A 62%、PD-1 14%、三个未发表骨架 13.1%"></canvas></div>
+          </figure>
+          <p class="x-cap">MDM2 85%（75/88）、VEGF-A 62%（26/42）、PD-1 14%（8/59）；另给三个未发表骨架设计新序列，107 个里 14 个（13.1%）结合。GPT-6.2 对同一个 PD-L1 骨架给出两条差异很大的序列（和原序列差 52、58/90，彼此差 44），都测到结合 → 说明不是靠记忆。</p>
+
+          <div class="x-side x-reveal">
+            <div class="x-stack">
+              <section class="stats">
+                <div class="stat"><span class="stat__fig">70%</span><span class="stat__label">六个抗 IL-4Rα VHH 重设计结合环：182 个里 128 个结合</span></div>
+                <div class="stat"><span class="stat__fig">66%</span><span class="stat__label">五个治疗性抗体改约一半的环：272 个片段里 179 个结合 PD-1 或 PD-L1</span></div>
+              </section>
+              <p class="x-cap">抗体改造：换掉抓取靶点的“手指”（结合环），多数片段仍然抓得住。数据为 OpenAI 自报。</p>
+            </div>
+            <figure class="x-art">
+              <img src="card-antibody.jpg" alt="Y 形抗体用发光的结合环抓住靶点" />
+              <figcaption>AI 生成示意图：抗体用结合环抓住靶点</figcaption>
+            </figure>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="oai-antibody.jpg" alt="OpenAI 图：抗体 CDR 环预测，内部模型与 ESMFold2 对比实验结构" loading="lazy" /></button>
+            <figcaption>预测抗体 CDR 环：内部模型（紫）与 ESMFold2（橙）对比实验结构（红）。<b>图：OpenAI（2026-11-24）</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+
+          <div class="x-side x-reveal">
+            <figure class="chart">
+              <figcaption class="chart__cap">分子对接：GPT-6 家族明显高于专用模型 DiffDock<small>预测正确的比例，两项对接测试 · OpenAI 自报</small></figcaption>
+              <div class="chart__canvas"><canvas id="c-dock" role="img" aria-label="PoseBusters：GPT-6.2 93%、内部模型 96%、DiffDock-L 50%；Scarpino：GPT-6.2 92%、内部模型 97%、DiffDock 60%"></canvas></div>
+            </figure>
+            <figure class="x-art">
+              <img src="card-docking.jpg" alt="小分子嵌入蛋白口袋，表示分子对接" />
+              <figcaption>AI 生成示意图：小分子嵌进蛋白口袋</figcaption>
+            </figure>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="oai-docking.jpg" alt="OpenAI 图：小分子在蛋白口袋中的预测位置与实验位置" loading="lazy" /></button>
+            <figcaption>预测小分子如何嵌入蛋白口袋；紫色为预测、青色为实验位置。<b>图：OpenAI（2026-11-24）</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+        </section>
+
+        <section class="section" id="ch4" data-nav="第4章 还能做什么">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 4 · What else</p>
+            <h2 class="x-title">还能做什么</h2>
+          </div>
+          <div class="cards x-reveal">
+            <div>
+              <h3>可编程设计</h3>
+              <p>用自然语言指定螺旋/折叠类别、几段螺旋几段链、哪些靶点残基被埋藏——内部模型几乎完全照做；设想未来像现在生成图片一样“描述即生成蛋白”。</p>
+            </div>
+            <div>
+              <h3>按指定折叠设计整条蛋白</h3>
+              <p>CATH 的 200 个挑战：内部模型 18.9%，专用模型 Proteina 17.1%。</p>
+            </div>
+            <div>
+              <h3>预测突变影响</h3>
+              <p>只靠推理排序 50 个变体：稳定性数据集 rank 相关从 GPT-5.6 的 0.41 升到内部模型 0.66；四个数据集上 GPT-6.2 和内部模型都优于专用模型 ESM2-650M。</p>
+            </div>
+            <div>
+              <h3>抗体对接逐代进步</h3>
+              <p>DockQ 从 GPT-5.6 约 0.05 → GPT-6 0.28 → GPT-6.2 0.57 → 内部模型 0.81（可能见过公开结构，需谨慎）。</p>
+            </div>
+          </div>
+          <figure class="chart x-reveal">
+            <figcaption class="chart__cap">抗体对接质量一代比一代高<small>DockQ 分数，越高越好 · OpenAI 自报，内部模型可能见过公开结构</small></figcaption>
+            <div class="chart__canvas"><canvas id="c-dockq" role="img" aria-label="DockQ：GPT-5.6 约 0.05、GPT-6 0.28、GPT-6.2 0.57、内部模型 0.81"></canvas></div>
+          </figure>
+        </section>
+
+        <section class="section" id="ch5" data-nav="第5章 核查+课堂">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 5 · Fact-check &amp; class</p>
+            <h2 class="x-title">核查台 + 课堂</h2>
+            <p class="head__sub x-sub">点卡片看结论。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“GPT-6 不用专用模型就能从头做出 minibinder”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--half">属实但要打折</span></p><p>骨架和序列两步可媲美专用模型，但筛选候选仍用了 Boltz-2、OpenDDE、ESMFold2 等专用模型，端到端零样本还没证明。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“AI 设计的蛋白在试管里能结合”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--ok">属实</span></p><p>五个靶点都测到结合，但结合只是第一步，特异性、稳定性、活性、安全性都还要验证。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“AI 会预测蛋白结构了”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--care">需要谨慎</span></p><p>从序列预测完整结构仍是弱项：内部模型平均 TM-score 0.38，专用 ESMFold2 为 0.93。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“有些跑分特别高”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--care">需要谨慎</span></p><p>从结构反推序列的任务，高分可能部分来自记忆或结构生成留下的规律。</p></span>
+              </span>
+            </div>
+          </div>
+          <div class="pair x-reveal">
+            <aside class="callout" aria-label="三问判断法">
+              <p class="callout__head">三问判断法</p>
+              <p class="callout__lead"><strong>谁测的？</strong> 跟谁比、什么条件？ 没说的是什么？</p>
+              <p class="fineprint">本页所有跑分都来自 OpenAI 自报，部分用未发布的内部模型。</p>
+            </aside>
+            <div class="aside">
+              <h3>课堂小测</h3>
+              <p class="fineprint">三道单选，点选项看反馈。</p>
+            </div>
+          </div>
+          <div class="cards x-reveal">
+            <div class="x-q">
+              <h3>1. 这次 GPT 自己做了哪两步？</h3>
+              <button type="button" data-right="1" data-fb="设计 3D 骨架和设计氨基酸序列。">设计骨架和序列</button>
+              <button type="button" data-fb="筛选和合成仍靠专用模型与湿实验。">筛选候选和合成蛋白</button>
+              <button type="button" data-fb="从序列预测完整结构恰恰是它的弱项。">预测完整结构和做动物实验</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>2. 10.9% 指什么？</h3>
+              <button type="button" data-fb="不是靶点比例，五个靶点都有命中。">五个靶点里结合成功的比例</button>
+              <button type="button" data-right="1" data-fb="322 个小蛋白设计里 35 个实验测到结合。">322 个设计里实验测到结合的比例</button>
+              <button type="button" data-fb="这不是对接测试的分数。">分子对接预测正确的比例</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>3. 仍明显落后专用模型的是？</h3>
+              <button type="button" data-fb="对接上 GPT-6 家族反而更高。">分子对接</button>
+              <button type="button" data-fb="MotifBench 上内部模型 43.7% 高于 RFdiffusion 27.8%。">骨架搭建</button>
+              <button type="button" data-right="1" data-fb="TM-score 0.38 对 ESMFold2 的 0.93。">从序列预测完整结构</button>
+              <p class="x-fb"></p>
+            </div>
+          </div>
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">编辑观点：对医学研究意味着什么</h3>
+          </div>
+          <div class="x-read">
+            <p>这是把“设计蛋白/药物”从多个专用工具拼装，变成“用自然语言描述需求”的早期一步，对抗体药、minibinder、酶设计有潜力。</p>
+            <p>但现在只到“体外结合”，离做成药还差特异性、稳定性、活性与安全性的大量验证；双用途与生物安全风险需按 Preparedness Framework 评估。看 AI 做科研，始终要分清“电脑里成功”和“试管里成功”。</p>
+            <p><strong>更通用，还是更可靠？这次 OpenAI 的答案是：通才已经能顶专才的两步，但从设计到药物，仍要靠湿实验一步步验证。</strong></p>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>本页为前沿速递教学用解读；数据除特别注明外均为 OpenAI 自报，部分使用未发布的内部模型，不同测试框架不可直接横比；插图为 AI 生成示意图。信息截至 2026 年 11 月 24 日。</p>
+        <nav aria-label="原始出处">
+          <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/" target="_blank" rel="noopener">OpenAI 官方发布页</a>
+          <a href="https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf" target="_blank" rel="noopener">预印本 PDF</a>
+        </nav>
+      </footer>
+    </div>
+    <script type="application/json" id="d-hits">
+      [{"target":"PD-L1","hits":5},{"target":"IL-7Rα","hits":3},{"target":"TrkA","hits":1},{"target":"VEGF-A","hits":8},{"target":"IL-17A","hits":18}]
+    </script>
+    <script type="application/json" id="d-seq">
+      [{"scaffold":"MDM2","rate":85},{"scaffold":"VEGF-A","rate":62},{"scaffold":"PD-1","rate":14},{"scaffold":"三个未发表骨架","rate":13.1}]
+    </script>
+    <script type="application/json" id="d-dock">
+      {"labels":["PoseBusters","Scarpino"],"GPT-6.2":[93,92],"内部模型":[96,97],"DiffDock":[50,60]}
+    </script>
+    <script type="application/json" id="d-dockq">
+      [{"model":"GPT-5.6","dockq":0.05},{"model":"GPT-6","dockq":0.28},{"model":"GPT-6.2","dockq":0.57},{"model":"内部模型","dockq":0.81}]
+    </script>
+    <script src="hark.js"></script>
+    <script src="chart.js"></script>
+    <script src="datalabels.js"></script>
+    <script src="hark-charts.js"></script>
+    <script>
+      (function () {
+        var items = document.querySelectorAll(".x-reveal");
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduce || !("IntersectionObserver" in window)) {
+          items.forEach(function (el) { el.classList.add("in"); });
+        } else {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+            });
+          }, { rootMargin: "0px 0px -10% 0px", threshold: 0.15 });
+          items.forEach(function (el) { io.observe(el); });
+        }
+        document.querySelectorAll(".x-flip").forEach(function (btn) {
+          var flip = function () {
+            var on = btn.classList.toggle("is-flipped");
+            btn.setAttribute("aria-pressed", on ? "true" : "false");
+          };
+          btn.addEventListener("click", flip);
+          btn.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); }
+          });
+        });
+        document.querySelectorAll(".x-oai .x-zoom").forEach(function (b) {
+          var fig = b.closest(".x-oai");
+          b.addEventListener("click", function () {
+            var open = fig.classList.toggle("is-open");
+            document.body.classList.toggle("x-locked", open);
+            b.setAttribute("aria-label", open ? "关闭大图" : "放大查看图片");
+          });
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key !== "Escape") return;
+          var o = document.querySelector(".x-oai.is-open");
+          if (o) { o.classList.remove("is-open"); document.body.classList.remove("x-locked"); o.querySelector(".x-zoom").setAttribute("aria-label", "放大查看图片"); }
+        });
+        document.querySelectorAll(".x-q").forEach(function (q) {
+          var fb = q.querySelector(".x-fb");
+          q.querySelectorAll("button").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var right = b.dataset.right === "1";
+              q.querySelectorAll("button").forEach(function (o) { o.classList.remove("is-right", "is-wrong"); });
+              b.classList.add(right ? "is-right" : "is-wrong");
+              fb.textContent = (right ? "答对了：" : "再想想：") + b.dataset.fb;
+            });
+          });
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var hits = Hark.data("d-hits");
+        new Chart(document.getElementById("c-hits"), {
+          type: "bar",
+          data: { labels: hits.map(function (d) { return d.target; }), datasets: [{ label: "命中数", data: hits.map(function (d) { return d.hits; }) }] },
+          options: { plugins: { legend: { display: false }, datalabels: Hark.labels.values, tooltip: { callbacks: { label: function (c) { return c.raw + " 个设计结合"; } } } } },
+        });
+
+        var seq = Hark.data("d-seq");
+        new Chart(document.getElementById("c-seq"), {
+          type: "bar",
+          data: { labels: seq.map(function (d) { return d.scaffold; }), datasets: [{ label: "初筛结合率", data: seq.map(function (d) { return d.rate; }), backgroundColor: "var(--chart-2)" }] },
+          options: {
+            indexAxis: "y",
+            scales: { x: { max: 100, ticks: { callback: function (v) { return v + "%"; } } } },
+            plugins: { legend: { display: false }, datalabels: Object.assign({}, Hark.labels.values, { formatter: function (v) { return v + "%"; } }), tooltip: { callbacks: { label: function (c) { return c.raw + "%"; } } } },
+          },
+        });
+
+        var dock = Hark.data("d-dock");
+        new Chart(document.getElementById("c-dock"), {
+          type: "bar",
+          data: {
+            labels: dock.labels,
+            datasets: ["GPT-6.2", "内部模型", "DiffDock"].map(function (n, i) {
+              return { label: n, data: dock[n], backgroundColor: ["var(--chart-1)", "var(--chart-2)", "var(--chart-muted)"][i] };
+            }),
+          },
+          options: {
+            scales: { y: { max: 100, ticks: { callback: function (v) { return v + "%"; } } } },
+            plugins: { datalabels: Object.assign({}, Hark.labels.values, { formatter: function (v) { return v + "%"; } }), tooltip: { callbacks: { label: function (c) { return c.dataset.label + " " + c.raw + "%"; } } } },
+          },
+        });
+
+        var dq = Hark.data("d-dockq");
+        new Chart(document.getElementById("c-dockq"), {
+          type: "bar",
+          data: {
+            labels: dq.map(function (d) { return d.model; }),
+            datasets: [{ label: "DockQ", data: dq.map(function (d) { return d.dockq; }), backgroundColor: dq.map(function (d) { return d.model === "内部模型" ? "var(--chart-muted)" : "var(--chart-ink)"; }) }],
+          },
+          options: { scales: { y: { max: 1 } }, plugins: { legend: { display: false }, datalabels: Hark.labels.values } },
+        });
+      })();
+    </script>
+  </body>
+</html>
