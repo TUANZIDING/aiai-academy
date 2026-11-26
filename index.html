@@ -29,10 +29,11 @@ location.replace(p+s+'#'+k)}go();addEventListener('hashchange',go)})();</script>
 <link rel="stylesheet" href="assets/home-blocksv1.1.css?v=1.1">
 <link rel="stylesheet" href="assets/musicv1.0.css?v=1.0">
 <link rel="stylesheet" href="assets/home-hubv1.0.css?v=1.0">
+<link rel="stylesheet" href="assets/home-oioiv1.0.css?v=1.0">
 <style>.brand .aiai-mark{height:38px;width:auto;display:block}.w-brand .aiai-mark{height:34px;width:auto;display:block}.w-brand .aiai-sub{display:flex;flex-direction:column;line-height:1.2;font-size:.92rem}.w-brand .aiai-sub small,.brand small{display:block;font-size:.6rem;letter-spacing:.2em;font-weight:500;opacity:.7}</style>
 <style>html.w-open .mroom,html.w-open body>.fb-ball,html.w-open body>.fb-trail{display:none}</style>
 </head>
-<body>
+<body class="ho">
 <a class="skip" href="#main">跳到主要内容</a>
 
 <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-label="aiai 人工智能学院欢迎页"><iframe id="wEnter" src="welcome/" title="aiai 人工智能学院 · 从一个问题出发" style="display:block;width:100%;height:100%;border:0"></iframe></div>
@@ -50,18 +51,26 @@ location.replace(p+s+'#'+k)}go();addEventListener('hashchange',go)})();</script>
   </section>
 </div>
 
+<div class="ho-top" id="hoTop">
+<div class="ho-signal" role="region" aria-label="学院信号条">
+  <div class="ho-sig-in">
+    <p class="ho-clock"><time id="hoDate">2026.11.26</time><span class="ho-tz">北京时间</span><b id="hoTime">--:--:--</b></p>
+    <p class="ho-tick"><span class="ho-pill">学院动态<svg viewBox="0 0 40 12" aria-hidden="true"><path d="M1 6h11l3-5 4 10 3-5h17"/></svg></span><a id="hoTick" href="#recent">正在整理最近更新……</a></p>
+    <a class="ho-cnt" href="#recent">近 30 天 <b id="hoCnt">–</b> 条更新 →</a>
+  </div>
+</div>
 <header class="nav">
-  <a class="brand" href="#top" aria-label="aiai 人工智能学院 首页">
+  <a class="brand" href="./" aria-label="aiai 人工智能学院 首页">
     <img class="aiai-mark" src="assets/aiai-wordmarkv1.0.webp" alt="aiai">
     <span>人工智能学院<small>AI × ART ACADEMY</small></span>
   </a>
   <nav aria-label="主导航">
-    <a href="playbook">学习路线</a>
-    <a href="works">作品</a>
-    <a href="watch">放映厅</a>
-    <a href="courses">课件</a>
-    <a href="frontier-watch">前沿观察</a>
-    <a href="watch#voices" class="nav-voices">AI VOICES</a>
+    <a href="playbook"><i class="ho-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/></svg></i><span>学习路线</span></a>
+    <a href="works"><i class="ho-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7"/></svg></i><span>作品</span></a>
+    <a href="watch"><i class="ho-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg></i><span>放映厅</span></a>
+    <a href="courses"><i class="ho-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="11" rx="2"/><path d="M12 15v3M8 21l4-3 4 3M7 8.5l3 2.5 3-3 4 3"/></svg></i><span>课件</span></a>
+    <a href="frontier-watch"><i class="ho-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14l11-6 2 3.6-11 6zM15 8l3-1.6 2 3.6-3 1.6M9 16.5L7.5 21M10.5 15.6L13 21"/></svg></i><span>前沿观察</span></a>
+    <a href="watch#voices" class="nav-voices"><i class="ho-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg></i><span>AI VOICES</span></a>
     <details class="nav-more"><summary><span class="nm-d">更多</span><span class="nm-m">菜单</span></summary><div class="menu">
       <p class="nm-h nm-only">主入口</p>
       <a class="nm-only" href="playbook">学习路线</a>
@@ -91,23 +100,25 @@ location.replace(p+s+'#'+k)}go();addEventListener('hashchange',go)})();</script>
   <button class="btn ghost" id="reWelcome" title="回到欢迎页">学院首页</button>
   <button class="btn ghost" id="projector" aria-pressed="false" title="线下投屏时放大字号">投屏模式</button>
 </header>
+</div>
 
-<main id="main">
-<section class="hero" id="top">
-  <div class="hero-text">
-   <div class="ht-top">
-    <p class="eyebrow">AI PLAYBOOK · 医生的 AI 战术手册</p>
-    <h1>先会用，<br><em>再用对。</em></h1>
-    <p class="lead">一名急诊创伤外科医生的 AI 实战课：每一招都配一个能点开的真实作品，每一个结论都要能被核查。</p>
-    <div class="cta">
-      <a class="btn primary" href="playbook">从 L0 开始 →</a>
-      <a class="btn ghost" href="works">直接看作品</a>
+<main id="main" class="ho-main">
+<section class="ho-hero" id="top" aria-labelledby="heroH">
+  <div class="ho-hero-in">
+    <div class="ho-copy">
+      <p class="ho-explore"><span class="ho-ex-k">MOVE TO EXPLORE</span><span class="ho-ex-n"><b id="hoExN">01</b> / 05</span></p>
+      <p class="ho-welcome"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="6.2" transform="rotate(-35 12 12)"/><path d="M8.6 15.4l6.8-6.8M10 11.2l2.8 2.8M11.6 9.6l2.8 2.8M8.4 12.8l2.8 2.8"/></svg>欢迎来到 aiai 人工智能学院</p>
+      <h1 id="heroH">先会用，<br>再用对。</h1>
+      <p class="ho-sub">一名急诊创伤外科医生的 AI 实战课：每一招都配一个能点开的真实作品，每一个结论都要能被核查。</p>
+      <div class="ho-cta">
+        <a class="ho-btn pri" href="playbook">从 L0 开始 ↗</a>
+        <a class="ho-btn gh" href="works">直接看作品 ↓</a>
+      </div>
+      <p class="ho-statline" id="hoStats"><span><b data-n="projects">28</b> 个公开作品</span><span><b data-n="live">11</b> 个在线演示</span><span><b data-n="camp">22</b> 堂训练营</span><span><b data-n="lessons">19</b> 门课件</span><span><b data-n="videos">11</b> 部视频</span></p>
+      <ul class="stats" id="stats" hidden></ul>
     </div>
-   </div>
-    <ul class="stats" id="stats" aria-label="站点数据"></ul>
-  </div>
-  <!-- HERO 右侧：AI PLAYBOOK 全 5 册 · 错落叠放（L1–L4 平放成摞、书脊朝外，第 1 册立在最上面） -->
-  <figure class="hero-books" aria-label="AI PLAYBOOK 全 5 册：L1–L4 叠成一摞，第 1 册 L0 立在最上面">
+    <div class="ho-stage" id="hoStage">
+      <figure class="hero-books" aria-label="AI PLAYBOOK 全 5 册：L1–L4 叠成一摞，第 1 册 L0 立在最上面">
     <div class="hbk-stage"><div class="hbk-scene"><div class="hbk-pile">
       <span class="hbk-floor" aria-hidden="true"></span>
       <a class="lb v4" href="playbook" style="--k:0" aria-label="第 5 册 L4 会治理：可审计智能体、可复现科研：让 AI 出错时能被发现。"><span class="ls"><span class="sh-l">L4</span><span class="sh-n">会治理</span><span class="sh-en">GOVERN</span><span class="sh-gap"></span><span class="sh-m">第 五 册</span><span class="sh-by">丁海祥 著</span></span><span class="lt" aria-hidden="true"></span><span class="le" aria-hidden="true"></span><span class="ll" aria-hidden="true"></span></a>
@@ -117,76 +128,240 @@ location.replace(p+s+'#'+k)}go();addEventListener('hashchange',go)})();</script>
       <a class="vol top v0" href="playbook" style="--i:0" aria-label="第 1 册 L0 会问：把临床问题说清楚：角色、背景、目标、格式。（AI PLAYBOOK 医生的 AI 战术手册，丁海祥 著）"><span class="bk"><span class="bf main"><span class="pb-top"><span>AIAI ACADEMY</span><span>全 5 册 · 第 1 册</span></span><span class="pb-title"><b>AI</b><b>PLAYBOOK</b></span><span class="pb-zh">医生的 AI 战术手册</span><span class="pb-yards" aria-hidden="true"><i data-l="L4">会治理</i><i data-l="L3">会做作品</i><i data-l="L2">会搭流程</i><i data-l="L1">会核对</i><i data-l="L0">会问</i></span><span class="pb-by">丁海祥 著<span class="pb-role"> · 急诊创伤外科医生</span></span><span class="pb-seal" aria-hidden="true"><b data-stat="0">28</b><small>个真实作品<br>全部可点开</small></span></span><span class="bs" aria-hidden="true"><span class="sp-no">一</span><span class="sp-n">会问</span><span class="sp-l">L0</span><span class="sp-m">AI PLAYBOOK</span><span class="sp-by">丁海祥</span></span><span class="be" aria-hidden="true"></span><span class="bt" aria-hidden="true"></span></span><span class="bsh" aria-hidden="true"></span></a>
     </div></div></div>
   </figure>
-  <script src="assets/herobooksv1.0.js?v=1.0"></script>
-</section>
-
-<section id="recent" class="section recent" aria-labelledby="recentH">
-  <div class="box-head">
-    <div><p class="eyebrow"><span class="jn">01</span><span class="ek">LATEST UPDATES</span></p><h2 id="recentH">最近<em>更新</em></h2></div>
-    <p>前沿观察、课件馆、AI VOICES 和放映厅里最新的 6 项，按日期从新到旧排；只收有明确日期的内容。</p>
+      <script src="assets/herobooksv1.0.js?v=1.0"></script>
+    </div>
   </div>
-  <div class="rc-rail" id="recentRail" aria-live="polite"><p class="rc-empty">正在整理最近更新……</p></div>
-  <noscript><p><a href="frontier-watch">前沿观察</a> · <a href="courses">课件馆</a> · <a href="watch#voices">AI VOICES</a> · <a href="watch">放映厅</a></p></noscript>
-</section>
-
-<section id="academy" class="section academy hub" aria-labelledby="hubH">
-  <div class="box-head rv">
-    <div><p class="eyebrow"><span class="jn">02</span><span class="ek">THE ACADEMY</span></p><h2 id="hubH">一盒，装下整座<em>训练场</em>。</h2></div>
-    <p>首页只放入口。每个场馆都有自己的页面，点进去，内容都在里面。</p>
-  </div>
-  <div class="bento">
-    <a class="bx w3 rv hb-play" href="playbook"><div class="pic hb-yard" aria-hidden="true"><ol><li data-y="10"><b>L0</b><span>会问</span><i>ASK</i></li><li data-y="20"><b>L1</b><span>会核对</span><i>VERIFY</i></li><li data-y="40"><b>L2</b><span>会搭流程</span><i>WORKFLOW</i></li><li data-y="70"><b>L3</b><span>会做作品</span><i>BUILD</i></li><li data-y="END"><b>L4</b><span>会治理</span><i>GOVERN</i></li></ol><span class="hb-ball"></span></div>
-      <div class="txt"><span class="k">PLAYBOOK · 学习路线</span><h3>五档战术路线</h3><p>从会问到会治理，一档一档推进；配战术词典、装备库、安全边界和开源工具箱。</p><div class="n"><b>5<small>档路线</small></b><span>从 L0 开始 →</span></div></div></a>
-    <a class="bx w3 rv" href="playbook#camp"><div class="pic" style="--op:50% 60%"><img src="assets/home/home-campv1.0.webp?v=3.1" alt="吉祥物团子教练在桌面球场上讲战术" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">TRAINING CAMP · 训练营</span><h3>训练营</h3><p>一堂一个招式：球场比喻、急诊或科研场景、一道课堂练习。</p><div class="n"><b data-n="camp">22<small>堂课</small></b><span>开始训练 →</span></div></div></a>
-    <a class="bx w2 rv" href="works"><div class="pic" style="--op:50% 55%"><img src="assets/home/home-galleryv1.0.webp?v=3.1" alt="吉祥物团子把作品摆上书架" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">GALLERY · 作品馆</span><h3>作品馆</h3><p>GitHub 公开项目，其中 <b data-n="live">11</b> 个能在线演示，课上直接打开。</p><div class="n"><b data-n="projects">28<small>个作品</small></b><span>逛一逛 →</span></div></div></a>
-    <a class="bx w2 rv" href="courses"><div class="pic" style="--op:50% 50%"><img src="assets/home/home-lessonsv1.0.webp?v=3.1" alt="吉祥物团子医生在投影前讲课" loading="lazy" width="1000" height="750"></div>
-      <div class="txt"><span class="k">LESSONS · 课件馆</span><h3>课件馆</h3><p>投屏课件、实战案例和示范路线，按主题筛选。</p><div class="n"><b data-n="lessons">19<small>门课件</small></b><span>看课件 →</span></div></div></a>
-    <a class="bx w2 rv" href="courses#micro"><div class="pic" style="--op:50% 45%"><img src="assets/fracture/fracture-herov1.0.webp" alt="胫骨干骨折愈合 3D 课件截图：小腿肌肉、血管与骨折处血肿" loading="lazy" width="1000" height="625"></div>
-      <div class="txt"><span class="k">MEDICAL HALL · 医学教学馆</span><h3>医学教学馆</h3><p>细胞分子漫游、3D 解剖与真实 CT 阅片，中英对照；另有 <b data-n="medsoon">2</b> 件筹备中。</p><div class="n"><b data-n="med">7<small>件上线</small></b><span>进馆 →</span></div></div></a>
-    <a class="bx w3 rv" href="watch"><div class="pic" style="--op:50% 50%"><img src="assets/home/home-libraryv1.0.webp?v=3.1" alt="吉祥物团子在录像室看比赛回放" loading="lazy" width="1000" height="747"></div>
-      <div class="txt"><span class="k">SCREENING ROOM · AI VOICES</span><h3>放映厅 · AI VOICES</h3><p>和 AI 一起做的原创视频，加上 <b data-n="voices">7</b> 期 AI 大师英文原声精读。</p><div class="n"><b data-n="videos">11<small>部视频</small></b><span>去看 →</span></div></div></a>
-    <a class="bx w3 rv" href="frontier-watch"><div class="pic" style="--op:50% 40%"><img src="assets/frontier/gemini4-brief-thumbv1.0.webp" alt="星空下的水滴、光球与钻石，象征 Gemini 4 三款模型（AI 生成）" loading="lazy" width="868" height="667"></div>
-      <div class="txt"><span class="k">FRONTIER WATCH · 前沿观察</span><h3>前沿观察</h3><p>医学与 AI 交叉处的新研究、新产品：先分清证据，再决定要不要兴奋。</p><div class="n"><b data-n="frontier">7<small>篇</small></b><span>读前沿 →</span></div></div></a>
-    <a class="bx w6 wide rv" href="games/"><div class="pic"><img src="games/assets/hall-herov2.0.webp" alt="团子和小机器人在摆满棋盘、谜题和英语绘本的游戏室里（AI 生成）" loading="lazy" width="1376" height="768"></div>
-      <div class="txt"><span class="k">PLAYGROUND · 团子游戏馆</span><h3>团子游戏馆</h3><p>用 AI 做给孩子的 11 款小游戏：棋类、益智、英语、闯关。课上就是一个“从想法到产品”的完整案例。</p><div class="n"><b>11<small>款游戏</small></b><span>进去玩 →</span></div></div></a>
+  <div class="ho-hero-bar">
+    <div class="ho-seg-w">
+      <ol class="ho-seg" id="hoSeg" aria-label="AI PLAYBOOK 五册">
+        <li><button type="button" aria-label="第 1 册 L0 会问" aria-current="true"><i></i></button></li>
+        <li><button type="button" aria-label="第 2 册 L1 会核对"><i></i></button></li>
+        <li><button type="button" aria-label="第 3 册 L2 会搭流程"><i></i></button></li>
+        <li><button type="button" aria-label="第 4 册 L3 会做作品"><i></i></button></li>
+        <li><button type="button" aria-label="第 5 册 L4 会治理"><i></i></button></li>
+      </ol>
+      <p class="ho-seg-cap" id="hoSegCap" aria-live="polite"><b>L0 会问</b>把临床问题说清楚：角色、背景、目标、格式。</p>
+    </div>
+    <p class="ho-swipe" aria-hidden="true">左右滑动探索</p>
+    <a class="ho-enter" href="#academy">ENTER ACADEMY <span aria-hidden="true">↵</span></a>
   </div>
 </section>
 
-<section id="about" class="section about" aria-labelledby="aboutH">
-  <div class="sec-art">
-  <figure class="rv"><img src="assets/home/home-coachv1.0.webp?v=3.1" alt="吉祥物团子教练站在球场边挥手" loading="lazy" width="1000" height="750"></figure>
-  <div>
-    <p class="eyebrow"><span class="jn">03</span><span class="ek">THE PERSON BEHIND IT</span></p>
-    <h2 id="aboutH">做这件事的人<em>。</em></h2>
-    <div class="ab-row">
-      <article class="ab-card rv">
-        <p class="ab-sign" aria-label="丁海祥 · Haixiang Ding, MD"><span class="zh">丁海祥</span><span class="dot" aria-hidden="true">·</span><span class="en">Haixiang Ding, MD</span>
-          <svg class="ab-swash" viewBox="0 0 320 24" aria-hidden="true" preserveAspectRatio="none"><path d="M4 16 C60 4 120 22 180 12 S280 4 316 14"/></svg></p>
-        <p class="ab-role">急诊创伤外科医生 · 医疗 AI 实践者</p>
-        <p class="ab-line">把临床问题、教学经验和开源实践放在同一张战术板上，帮医护人员从“想学 AI”走到“能用、用对”。</p>
-        <div class="cta">
-          <a class="btn primary" href="https://tuanziding.github.io/" target="_blank" rel="noopener">个人主页 ↗</a>
-          <a class="btn ghost" href="https://github.com/TUANZIDING" target="_blank" rel="noopener">GitHub ↗</a>
+<section class="ho-sec ho-upd" id="recent" aria-labelledby="recentH">
+  <div class="ho-wrap ho-upd-grid">
+    <div class="ho-upd-side ho-rv">
+      <div><p class="ho-k">01 / LATEST UPDATES</p>
+      <h2 class="ho-h2" id="recentH">近 30 天更新</h2></div>
+      <div class="ho-upd-act"><button class="ho-music" type="button" id="hoMusic"><span aria-hidden="true">♫</span> 音乐室</button><a class="ho-more" href="frontier-watch">看前沿观察目录 →</a></div>
+    </div>
+    <div class="ho-dark ho-rv" role="region" aria-label="最近更新胶片" aria-roledescription="自动滚动">
+      <div class="ho-dark-head">
+        <span class="ho-dh-l"><i class="ho-live" aria-hidden="true"></i>近 30 天 · <b id="hoUpdN">–</b> 条更新</span>
+        <span class="ho-flow">缓缓流动 · 随时停留</span>
+        <span class="ho-ctr"><b id="hoUpdI">01</b><span>/<span id="hoUpdT">–</span></span></span>
+      </div>
+      <div class="ho-film" id="hoFilmBox"><div class="ho-film-track" id="hoFilm" tabindex="0" aria-label="最近更新列表，可左右滚动"><p class="ho-film-empty">正在整理最近更新……</p></div></div>
+      <div class="ho-dark-foot">
+        <a class="ho-cap" id="hoCap" href="#recent">
+          <span class="ho-cap-m"><i class="ho-new" id="hoCapNew" hidden>新上</i><span id="hoCapMod">最近更新</span><span class="sep">·</span><time id="hoCapD"></time></span>
+          <b id="hoCapT">正在整理……</b>
+          <span class="ho-cap-s" id="hoCapS"></span>
+        </a>
+        <div class="ho-ctl">
+          <button type="button" id="hoPrev" aria-label="上一条">←</button>
+          <button type="button" id="hoPause" aria-label="暂停滚动" aria-pressed="false">‖</button>
+          <button type="button" id="hoNext" aria-label="下一条">→</button>
         </div>
-      </article>
-      <a class="ab-ask rv" href="https://github.com/TUANZIDING/aiai-academy/issues/new?title=%E6%88%91%E6%83%B3%E5%AD%A6%EF%BC%9A" target="_blank" rel="noopener">
-        <span class="k">A NOTE TO THE COACH</span>
-        <h3>告诉我，下一课想学什么</h3>
-        <p>在 GitHub 留一句话就够，写下你想学的或卡住的地方。</p>
-        <span class="go">去留言 ↗</span>
+      </div>
+    </div>
+  </div>
+  <noscript><p class="ho-wrap"><a href="frontier-watch">前沿观察</a> · <a href="courses">课件馆</a> · <a href="watch#voices">AI VOICES</a> · <a href="watch">放映厅</a></p></noscript>
+</section>
+
+<section class="ho-sec ho-acad" id="academy" aria-labelledby="hubH">
+  <div class="ho-wrap">
+    <div class="ho-head ho-rv"><p class="ho-k">02 / THE ACADEMY</p><h2 class="ho-h2" id="hubH">一盒，装下整座训练场。</h2></div>
+    <div class="ho-bento">
+      <a class="ho-t s2x1 t-play ho-rv" href="playbook">
+        <div class="ho-tx"><p class="ho-tk">PLAYBOOK · 学习路线</p><h3>五档战术路线</h3><p class="ho-tl">从会问到会治理，一档一档推进；配战术词典、装备库、安全边界和 <b data-n="toolbox">12</b> 件开源装备。</p>
+          <span class="ho-sp"></span><p class="ho-c"><b>5</b><small>档路线 · L0–L4</small></p><span class="ho-go">从 L0 开始 ↗</span></div>
+        <div class="ho-yard" aria-hidden="true"><ol><li><b>L0</b><span>会问</span></li><li><b>L1</b><span>会核对</span></li><li><b>L2</b><span>会搭流程</span></li><li><b>L3</b><span>会做作品</span></li><li><b>L4</b><span>会治理</span></li></ol><i class="ho-ball"></i></div>
+      </a>
+      <a class="ho-t s2x1 ho-rv" href="works">
+        <div class="ho-tx"><p class="ho-tk">GALLERY · 作品馆</p><h3>作品馆</h3><p class="ho-tl">GitHub 公开项目，其中 <b data-n="live">11</b> 个能在线演示，课上直接打开。</p>
+          <span class="ho-sp"></span><p class="ho-c"><b data-n="projects">28</b><small>个作品</small></p><span class="ho-go">逛一逛 ↗</span></div>
+        <figure class="ho-pic"><img src="assets/home/home-galleryv1.0.webp?v=3.1" alt="吉祥物团子把作品摆上书架（AI 生成）" loading="lazy" width="1000" height="750"></figure>
+      </a>
+      <a class="ho-t s1x2 t-med ho-rv" href="courses#micro">
+        <div class="ho-tx"><p class="ho-tk">MEDICAL HALL · 医学教学馆</p><h3>医学教学馆</h3><p class="ho-tl">细胞分子漫游、3D 解剖与真实 CT 阅片，中英对照；另有 <b data-n="medsoon">2</b> 件筹备中。</p>
+          <p class="ho-c"><b data-n="med">7</b><small>件上线</small></p><span class="ho-go">进馆 ↗</span></div>
+        <figure class="ho-pic"><img src="assets/fracture/fracture-herov1.0.webp" alt="胫骨干骨折愈合 3D 课件截图：小腿肌肉、血管与骨折处血肿" loading="lazy" width="1000" height="625"></figure>
+      </a>
+      <a class="ho-t t-small ho-rv" href="courses">
+        <div class="ho-tx"><p class="ho-tk">LESSONS · 课件馆</p><h3>课件馆</h3><p class="ho-tl">投屏课件、实战案例和示范路线，按主题筛选。</p>
+          <span class="ho-sp"></span><p class="ho-c"><b data-n="lessons">19</b><small>门课件</small></p><span class="ho-go">看课件 ↓</span></div>
+      </a>
+      <a class="ho-t s2x1 ho-rv" href="frontier-watch">
+        <div class="ho-tx"><p class="ho-tk">FRONTIER WATCH · 前沿观察</p><h3>前沿观察</h3><p class="ho-tl">医学与 AI 交叉处的新研究、新产品：先分清证据，再决定要不要兴奋。</p>
+          <span class="ho-sp"></span><p class="ho-c"><b data-n="frontier">7</b><small>篇</small></p><span class="ho-go">读前沿 ↗</span></div>
+        <figure class="ho-pic"><img src="assets/frontier/gemini4-brief-thumbv1.0.webp" alt="星空下的水滴、光球与钻石，象征 Gemini 4 三款模型（AI 生成）" loading="lazy" width="868" height="667"></figure>
+      </a>
+      <a class="ho-t t-small t-watch ho-rv" href="watch">
+        <div class="ho-tx"><p class="ho-tk">SCREENING ROOM</p><h3>放映厅</h3><p class="ho-tl">原创视频，加 <b data-n="voices">7</b> 期 AI VOICES 原声精读。</p>
+          <p class="ho-c"><b data-n="videos">11</b><small>部视频</small></p><span class="ho-go">去看 ↓</span></div>
+        <figure class="ho-pic"><img src="assets/home/home-libraryv1.0.webp?v=3.1" alt="吉祥物团子在录像室看比赛回放（AI 生成）" loading="lazy" width="1000" height="747"></figure>
+      </a>
+      <a class="ho-t s2x1 ho-rv" href="playbook#camp">
+        <div class="ho-tx"><p class="ho-tk">TRAINING CAMP · 训练营</p><h3>训练营</h3><p class="ho-tl">一堂一个招式：球场比喻、急诊或科研场景、一道课堂练习。</p>
+          <span class="ho-sp"></span><p class="ho-c"><b data-n="camp">22</b><small>堂课</small></p><span class="ho-go">开始训练 ↗</span></div>
+        <figure class="ho-pic"><img src="assets/home/home-campv1.0.webp?v=3.1" alt="吉祥物团子教练在桌面球场上讲战术（AI 生成）" loading="lazy" width="1000" height="750"></figure>
+      </a>
+      <a class="ho-t s2x1 ho-rv" href="games/">
+        <div class="ho-tx"><p class="ho-tk">PLAYGROUND · 团子游戏馆</p><h3>团子游戏馆</h3><p class="ho-tl">用 AI 做给孩子的小游戏：棋类、益智、英语、闯关，也是一个“从想法到产品”的完整案例。</p>
+          <span class="ho-sp"></span><p class="ho-c"><b data-n="games">11</b><small>款游戏</small></p><span class="ho-go">进去玩 ↗</span></div>
+        <figure class="ho-pic"><img src="games/assets/hall-herov2.0.webp" alt="团子和小机器人在摆满棋盘、谜题和英语绘本的游戏室里（AI 生成）" loading="lazy" width="1376" height="768"></figure>
+      </a>
+      <a class="ho-t s2x1 t-cur ho-rv" href="#recent">
+        <div class="ho-tx"><p class="ho-tk">A LITTLE CURIOSITY</p><h3>和团子一起探索</h3><p class="ho-tl">每一个新发现，都从一个问得好的问题开始。</p>
+          <span class="ho-sp"></span><span class="ho-go">看看最近更新 ↑</span></div>
+        <figure class="ho-pic ho-pic-sq"><img src="assets/homeoioi/curiosityv1.0.webp?v=1.0" alt="团子举着放大镜看橄榄球上长出的小嫩芽（AI 生成）" loading="lazy" width="480" height="480"></figure>
       </a>
     </div>
   </div>
+</section>
+
+<section class="ho-filmsec" id="film" aria-labelledby="filmH">
+  <div class="ho-wrap ho-film-in">
+    <p class="ho-k">放映厅 · TRAILER · <span id="hoFilmDur">02:49</span></p>
+    <h2 id="filmH">3 分钟，认识团子。</h2>
+    <p class="ho-film-sub" id="hoFilmSub">团子讲组学 · 读懂三种转录组：普通、单细胞、空间转录组 3 分钟讲清（中英字幕）。</p>
+    <div class="ho-player" id="hoPlayer" data-id="omics101">
+      <img class="ho-poster" src="media/v/omics101/poster.webp" alt="团子讲组学 · 读懂三种转录组 视频封面" width="1280" height="720" loading="lazy" onerror="this.onerror=null;this.src='assets/home/home-libraryv1.0.webp?v=3.1'">
+      <video playsinline preload="none" muted aria-label="团子讲组学 · 读懂三种转录组"></video>
+      <button class="ho-bigplay" type="button" aria-label="播放"><span aria-hidden="true">▶</span></button>
+      <div class="ho-pctl">
+        <button type="button" class="ho-pc-play" aria-label="播放">▷ 播放</button>
+        <span class="ho-pc-gap"></span>
+        <button type="button" class="ho-pc-snd" aria-pressed="false">♪ 开启声音</button>
+        <button type="button" class="ho-pc-fs">全屏</button>
+      </div>
+    </div>
+    <a class="ho-film-more" href="watch">去放映厅看全部 <b data-n="videos">11</b> 部 →</a>
+  </div>
+</section>
+
+<section class="ho-sec ho-qp" id="pause" aria-labelledby="qpH" data-p="dawn">
+  <div class="ho-qp-panel ho-rv">
+    <div class="ho-qp-copy">
+      <p class="ho-k">03 / A QUIET PAUSE</p>
+      <h2 class="ho-h2" id="qpH">天色流转，<em>球场依旧。</em></h2>
+      <div class="ho-qp-now"><span class="en" id="qpEn">DAWN</span><b id="qpZh">清晨</b></div>
+      <p class="ho-qp-line" id="qpLine">先摆好标志桶，再开始今天的训练。</p>
+      <svg class="ho-arc" id="qpArc" viewBox="0 0 600 170" role="img" aria-label="一天的天色：日出 6:00、日落 18:00，太阳标出此刻北京时间">
+        <g class="arc-dots" id="qpDots"></g>
+        <line class="arc-base" x1="0" y1="140" x2="600" y2="140"/>
+        <g class="arc-yard" id="qpYard"></g>
+        <text x="0" y="164">0:00</text><text x="150" y="164" text-anchor="middle">6:00</text><text x="300" y="164" text-anchor="middle">12:00</text><text x="450" y="164" text-anchor="middle">18:00</text><text x="600" y="164" text-anchor="end">24:00</text>
+        <circle class="arc-sun" id="qpSun" cx="150" cy="140" r="11"/>
+      </svg>
+      <div class="ho-qp-ctl"><button type="button" id="qpPrev" aria-label="上一段天色">‹</button><span><b id="qpI">01</b> / 04</span><button type="button" id="qpNext" aria-label="下一段天色">›</button><span class="ho-qp-clock">此刻北京时间 <time id="qpNow">--:--</time></span></div>
+      <p class="ho-qp-cr">插画 · AI 生成 · 按北京时间自动换景</p>
+    </div>
+    <div class="ho-qp-art">
+      <span class="ho-qp-stack" aria-hidden="true"><i></i><i></i></span>
+      <button class="ho-flip" id="qpFlip" type="button" aria-pressed="false" aria-label="翻面看看这一刻的提醒">
+        <span class="ho-flip-in">
+          <span class="ho-face front"><img id="qpImg" src="assets/homeoioi/qp-dawnv1.0.webp?v=1.0" alt="清晨的橄榄球场，团子在摆标志桶（AI 生成）" width="720" height="894"></span>
+          <span class="ho-face back"><span class="ho-k">THIS MOMENT</span><b id="qpBack">清晨适合想清楚一个问题：今天最想让 AI 帮你核对的，是哪一句话？</b><small>— aiai 人工智能学院</small></span>
+        </span>
+      </button>
+      <p class="ho-flip-hint">点击翻面</p>
+    </div>
+  </div>
+</section>
+
+<section class="ho-sec ho-about" id="about" aria-labelledby="aboutH">
+  <div class="ho-wrap">
+    <div class="ho-head ho-rv"><p class="ho-k">04 / THE PERSON BEHIND IT</p><h2 class="ho-h2" id="aboutH">做这件事的人。</h2></div>
+    <div class="ho-about-grid">
+      <article class="ho-card ho-person ho-rv">
+        <figure class="ho-sig">
+          <img src="assets/homeoioi/person-doctorv1.0.webp?v=1.0" alt="穿白大褂、拿战术板的团子医生插画（AI 生成，非本人照片）" width="640" height="783" loading="lazy">
+          <p class="ho-sign" aria-label="丁海祥 · Haixiang Ding, MD"><span class="zh">丁海祥</span><span class="en">Haixiang Ding, MD</span><svg viewBox="0 0 320 24" aria-hidden="true" preserveAspectRatio="none"><path d="M4 16 C60 4 120 22 180 12 S280 4 316 14"/></svg></p>
+        </figure>
+        <div class="ho-person-tx">
+          <p class="ho-role">急诊创伤外科医生 · 医疗 AI 实践者</p>
+          <p class="ho-blurb">把临床问题、教学经验和开源实践放在同一张战术板上，帮医护人员从“想学 AI”走到“能用、用对”。</p>
+          <ul class="ho-tenets">
+            <li><b>Learn AI</b><span>先会用：把临床问题问清楚</span></li>
+            <li><b>Verify Everything</b><span>再用对：每个结论都能核查</span></li>
+            <li><b>Build for Care</b><span>做成作品：给病人、学生和孩子</span></li>
+          </ul>
+          <span class="ho-sp"></span>
+          <p class="ho-links"><a href="https://tuanziding.github.io/" target="_blank" rel="noopener">看完整个人主页 ↗</a><a href="https://github.com/TUANZIDING" target="_blank" rel="noopener">GitHub ↗</a></p>
+        </div>
+      </article>
+      <a class="ho-card ho-note ho-rv" href="https://github.com/TUANZIDING/aiai-academy/issues/new?title=%E6%88%91%E6%83%B3%E5%AD%A6%EF%BC%9A" target="_blank" rel="noopener">
+        <p class="ho-k">A NOTE TO THE COACH</p>
+        <h3>告诉我，下一节想学什么</h3>
+        <p>在 GitHub 留一句话就够，写下你想学的或卡住的地方。</p>
+        <span class="ho-sp"></span>
+        <span class="ho-note-foot"><span class="ho-btn pri sm">去留言 ↗</span><img src="assets/homeoioi/notev1.0.webp?v=1.0" alt="团子坐在小书桌前写信（AI 生成）" width="480" height="480" loading="lazy"></span>
+      </a>
+      <article class="ho-card ho-share ho-rv">
+        <p class="ho-k">分享 · SHARE &amp; PROJECT</p>
+        <h3>先公开，再带进课堂。</h3>
+        <p>扫码把学院分享给同事；线下讲课时，一键放大全站字号。</p>
+        <p class="ho-share-b"><a class="ho-btn pri sm" href="#share-qr">扫码分享 ↓</a><button class="ho-btn gh sm" type="button" id="hoProj" aria-pressed="false">投屏模式</button></p>
+        <span class="ho-sp"></span>
+        <img src="assets/homeoioi/sharev1.1.webp?v=1.0" alt="团子站在投影幕旁，向大家展示球场战术图（AI 生成）" width="720" height="485" loading="lazy">
+      </article>
+    </div>
+    <div class="ho-card ho-close ho-rv"><b>让 AI 回到诊室和课堂。</b><p>不必先成为程序员。先把一个临床问题问清楚、核对清楚，留下一个能复用的结果，就已经在前进。</p></div>
   </div>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="endzone" aria-hidden="true"><span>AIAI</span><span>AI × ART ACADEMY</span></div>
-  <div class="ft-grid">
-    <nav class="ft-map" id="site-map" aria-label="站点地图">
+<footer class="foot ho-foot">
+  <svg class="ho-beat" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 H360 l10-6 l16 6 h14 l12-22 l12 30 l10-8 H1440"/></svg>
+  <div class="ho-wrap ho-foot-grid">
+    <div class="ho-fbrand">
+      <img class="aiai-mark" src="assets/aiai-wordmarkv1.0.webp" alt="aiai" width="120" height="40" loading="lazy">
+      <b>aiai 人工智能学院</b>
+      <em>Learn AI. Verify Everything. Build for Care.</em>
+    </div>
+    <nav class="ho-fmap" aria-label="主要入口">
+      <a href="playbook">学习路线</a><a href="frontier-watch">前沿观察</a>
+      <a href="works">作品馆</a><a href="courses">课件馆</a>
+      <a href="courses#micro">医学教学馆</a><a href="watch">放映厅</a>
+      <a href="watch#voices">AI VOICES</a><a href="games/">团子游戏馆</a>
+    </nav>
+    <figure class="ft-qr" id="share-qr">
+      <img src="assets/home/share-qrv1.0.png?v=1.0" alt="aiai-academy.com 网站二维码" width="232" height="232" loading="lazy">
+      <figcaption><b>扫码分享</b><span>把学院分享给同事和朋友</span><a href="assets/home/share-qrv1.0.png?v=1.0" download="aiai-academy-qrv1.0.png">下载二维码 ↓</a></figcaption>
+    </figure>
+  </div>
+  <div class="ho-wrap">
+    <div class="ho-board">
+      <p class="ho-k">AIAI SCOREBOARD · 全站数据</p>
+      <ul>
+        <li><b data-n="projects">28</b><span>公开作品</span></li>
+        <li><b data-n="live">11</b><span>在线演示</span></li>
+        <li><b data-n="toolbox">12</b><span>开源装备</span></li>
+        <li><b data-n="camp">22</b><span>训练营</span></li>
+        <li><b data-n="lessons">19</b><span>课件</span></li>
+        <li><b data-n="med">7</b><span>医学教学</span></li>
+        <li><b data-n="videos">11</b><span>视频</span></li>
+        <li><b data-n="voices">7</b><span>AI VOICES</span></li>
+        <li><b data-n="frontier">7</b><span>前沿</span></li>
+        <li><b data-n="games">11</b><span>游戏</span></li>
+      </ul>
+      <p class="ho-upd-at" id="updated"></p>
+    </div>
+  </div>
+  <div class="ho-wrap">
+    <details class="ho-fullmap" id="site-map-box"><summary>完整站点地图</summary>
+      <nav class="ft-map" id="site-map" aria-label="站点地图">
       <div class="ft-col"><h4>学院</h4>
         <a href="./">首页</a><a href="#academy">学院总览</a><a href="#recent">最近更新</a><a href="playbook">学习路线</a><a href="playbook#concepts">战术词典</a><a href="playbook#gear">装备库</a><a href="playbook#camp">训练营</a><a href="playbook#library">延伸学习</a><a href="welcome/">欢迎页</a>
       </div>
@@ -241,27 +416,22 @@ location.replace(p+s+'#'+k)}go();addEventListener('hashchange',go)})();</script>
         <a href="playbook#safety">安全边界</a><a href="playbook#toolbox">开源工具箱</a><a href="playbook#mystudy">我的学习</a><a href="#about">关于</a><a href="https://tuanziding.github.io/" target="_blank" rel="noopener">个人主页 ↗</a><a href="https://github.com/TUANZIDING" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </nav>
-    <figure class="ft-qr" id="share-qr">
-      <img src="assets/home/share-qrv1.0.png?v=1.0" alt="aiai-academy.com 网站二维码" width="232" height="232" loading="lazy">
-      <figcaption><b>扫码分享</b><span>把学院分享给同事和朋友</span><a href="assets/home/share-qrv1.0.png?v=1.0" download="aiai-academy-qrv1.0.png">下载二维码 ↓</a></figcaption>
-    </figure>
+    </details>
   </div>
-  <p>aiai 人工智能学院 · Learn AI. Verify Everything. Build for Care.</p>
-  <p class="muted" id="updated"></p>
-  <details class="muted mr-credits"><summary>音乐室曲目署名：10 首，均为 Kevin MacLeod (incompetech.com) · CC BY 4.0（点开查看）</summary><ol><li>“Gymnopedie No 1” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 01” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Peaceful Desolation” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Dreamer” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Touching Moments Two - Higher” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Gymnopedie No 2” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%202.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 02” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Lasting Hope” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Carefree” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Unity” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unity.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li></ol></details>
-  <p class="ft-top"><a href="#top">回到顶部 ↑</a></p>
+  <div class="ho-wrap ho-foot-bot">
+    <a class="ho-totop" href="#top">回到顶部 ↑</a>
+    <details class="muted mr-credits"><summary>音乐室曲目署名：10 首，均为 Kevin MacLeod (incompetech.com) · CC BY 4.0（点开查看）</summary><ol><li>“Gymnopedie No 1” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%201.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 01” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Peaceful Desolation” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Peaceful%20Desolation.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Dreamer” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Touching Moments Two - Higher” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Touching%20Moments%20Two%20-%20Higher.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Gymnopedie No 2” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gymnopedie%20No%202.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Meditation Impromptu 02” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Lasting Hope” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Carefree” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li><li>“Unity” Kevin MacLeod (<a href="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unity.mp3" target="_blank" rel="noopener">incompetech.com</a>) · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 站内转码为 96 kbps</li></ol></details>
+  </div>
 </footer>
+
 <script src="assets/appv1.3.js?v=1.3"></script>
 <script src="assets/welcomev1.1.js?v=1.1"></script>
 <script src="assets/cursorv1.0.js?v=2.0.1" defer></script>
-<script src="assets/home-v3v1.0.js?v=3.0.1" defer></script>
 <script src="assets/lessons-catalogv1.2.js?v=1.4" defer></script>
 <script src="assets/med-hallv1.2.js?v=1.2" defer></script>
-<script src="assets/recentv1.1.js?v=1.3" defer></script>
-<script src="assets/homehubv1.0.js?v=1.0" defer></script>
-<script src="assets/shelfv1.2.js?v=1.2" defer></script>
 <script src="assets/hashalignv1.0.js?v=1.0" defer></script>
 <script src="assets/musicv1.0.js?v=1.0" defer></script>
+<script src="assets/home-oioiv1.0.js?v=1.0" defer></script>
 <script>document.addEventListener("click",e=>{const d=document.querySelector(".nav-more[open]");if(d&&(!d.contains(e.target)||e.target.closest(".menu a")))d.removeAttribute("open")});</script>
 </body>
 </html>
