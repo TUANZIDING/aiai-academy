@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="NASA 开源 bulk RNA-seq 基础模型 BridgeRNA：人鼠数据同训、可补全基因表达和生成样本嵌入。数字、流程、成绩单核查、对医学研究的意义与课堂小测。" />
+    <title>AI×医学 前沿速递 · 第 4 期：NASA 开源 BridgeRNA，一个读懂基因表达谱的基础模型 | aiai 学院</title>
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <link rel="stylesheet" href="hark-charts.css" />
+    <meta name="color-scheme" content="light" />
+    <style>
+      /* Light-only palette: white page, near-black text. */
+      :root, :root[data-theme], :root[data-theme="dark"] {
+        color-scheme: light !important;
+        --x-purple: #6c5ce7; --x-purple-tint: #f3f1fe;
+        --x-teal: #14b8a6; --x-teal-ink: #0f766e; --x-teal-tint: #f0f8f8;
+        --x-coral: #f0795a; --x-coral-ink: #c2512f; --x-coral-tint: #fff4f0;
+        --x-grey: #9aa3ad; --x-band: #f6f7f9;
+        --text-primary: #111111; --text-secondary: #4b5563;
+        --fill-primary-on: #ffffff; --fill-tertiary: #f6f7f9;
+        --stroke-primary: #11111824; --stroke-secondary: #11111812;
+        --hero-surface: #f0f8f8; --hero-text: #111111; --hero-text-muted: #374151;
+        --hero-scrim-strong: rgb(255 255 255 / 0.94); --hero-scrim-soft: rgb(255 255 255 / 0.62); --hero-scrim-side: rgb(255 255 255 / 0.55);
+        --hero-glass: rgb(255 255 255 / 0.78); --hero-glass-faint: rgb(255 255 255 / 0.78); --hero-glass-stroke: rgb(108 92 231 / 0.35);
+        --hark-shadow: 0 6px 28px #1111181a;
+        --chart-ink: #6c5ce7; --chart-1: #6c5ce7; --chart-2: #14b8a6; --chart-3: #f0795a; --chart-muted: #9aa3ad;
+      }
+      html, body { background: #ffffff; color: #111111; }
+      .theme-btn { display: none !important; }
+      .nav.glass { background: rgb(255 255 255 / 0.92); border-color: var(--stroke-primary); }
+      .nav .seg { background: var(--x-band); }
+      .nav .seg a { color: var(--text-secondary); }
+      .nav .seg a:hover { color: var(--text-primary); }
+      .nav .seg a[aria-current="true"] { background: #ffffff; color: var(--x-purple); box-shadow: inset 0 -2px 0 var(--x-purple); }
+      .hero__eyebrow { color: var(--x-purple); }
+
+      .x-oai { margin: 0; border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--stroke-primary); background: #ffffff; }
+      .x-oai .x-zoom { display: block; width: 100%; padding: 0; border: 0; background: #ffffff; cursor: zoom-in; }
+      .x-oai img { display: block; width: 100%; max-width: 100%; height: auto; margin-inline: auto; }
+      .x-oai--tall img { max-width: 560px; }
+      .x-oai figcaption { padding: 10px 14px; font: var(--type-caption); line-height: 1.6; color: var(--text-secondary); background: var(--x-band); border-top: 1px solid var(--stroke-secondary); }
+      .x-oai figcaption b { color: var(--x-purple); font-weight: var(--weight-medium); }
+      .x-oai__hint { color: var(--x-purple); white-space: nowrap; }
+      .x-oai.is-open { position: fixed; inset: 0; z-index: 100; border: 0; border-radius: 0; display: flex; flex-direction: column; background: rgb(255 255 255 / 0.97); }
+      .x-oai.is-open .x-zoom { flex: 1; min-height: 0; overflow: auto; cursor: zoom-out; background: transparent; padding: 12px; }
+      .x-oai.is-open img { width: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+      .x-oai.is-open.x-oai--tall img { max-height: none; }
+      .x-oai.is-open figcaption { flex: none; }
+      body.x-locked { overflow: hidden; }
+
+      .x-reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+      .x-reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) { .x-reveal { opacity: 1; transform: none; transition: none; } }
+
+      .x-back { display: inline-flex; align-items: center; min-height: var(--tap); font-size: var(--size-small); color: var(--text-secondary); text-decoration: none; }
+      .x-mast { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke-primary); }
+      .x-mast b { font: var(--type-label); letter-spacing: .02em; }
+      .x-mast span { font-size: var(--size-small); color: var(--text-secondary); }
+
+      .x-read { max-width: 640px; font-size: 17px; line-height: 1.75; }
+      .x-read p + p { margin-top: 1em; }
+      .x-cap { max-width: 640px; font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+      .x-eyebrow { font: var(--type-tag); letter-spacing: .16em; text-transform: uppercase; color: var(--text-secondary); }
+      .x-title { font-size: clamp(28px, 4.6vw, 40px); font-weight: var(--weight-medium); line-height: 1.25; letter-spacing: -.01em; }
+      .x-sub { font-size: 17px; line-height: 1.7; color: var(--text-secondary); max-width: 640px; }
+      .x-stack { display: grid; gap: 16px; }
+
+      .x-flips { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: stretch; }
+      .x-flip { perspective: 1200px; background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; height: 250px; }
+      .x-flip__in { position: relative; display: block; height: 250px; transform-style: preserve-3d; transition: transform .6s var(--ease-out); }
+      .x-flip.is-flipped .x-flip__in { transform: rotateY(180deg); }
+      @media (prefers-reduced-motion: reduce) { .x-flip__in { transition: none; } }
+      .x-flip { --acc: var(--x-purple); --acc-ink: var(--x-purple); --acc-tint: var(--x-purple-tint); }
+      .x-flip:nth-child(3n+2) { --acc: var(--x-teal); --acc-ink: var(--x-teal-ink); --acc-tint: var(--x-teal-tint); }
+      .x-flip:nth-child(3n) { --acc: var(--x-coral); --acc-ink: var(--x-coral-ink); --acc-tint: var(--x-coral-tint); }
+      .x-flip__f, .x-flip__b { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: #ffffff; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; overflow: auto; box-shadow: var(--hark-shadow); }
+      .x-flip__f { border-top: 4px solid var(--acc); }
+      .x-flip__f h3 { color: var(--text-primary); }
+      .x-flip__b { transform: rotateY(180deg); background: var(--acc-tint); color: #111111; border-color: var(--acc); }
+      .x-flip h3 { font: var(--type-heading); }
+      .x-flip p { font-size: 15px; line-height: 1.7; }
+      .x-hint { font: var(--type-caption); color: var(--text-secondary); }
+      .x-flip__b .x-hint { color: var(--acc-ink); }
+      .x-flip:nth-child(3n+1) .x-flip__b .x-hint { color: #5b4bd6; }
+      .x-flip:nth-child(3n) .x-flip__b .x-hint { color: #a8452a; }
+      .x-fig { font: var(--weight-medium) clamp(42px, 8vw, 68px)/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.02em; color: var(--acc-ink); }
+      .stat__fig { color: var(--x-purple); }
+      .stat:nth-child(2) .stat__fig { color: var(--x-teal-ink); }
+
+      .x-art { border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--stroke-primary); }
+      .x-art img { width: 100%; height: 100%; object-fit: cover; }
+      .x-art figcaption { padding: 10px 14px; font: var(--type-caption); color: var(--text-secondary); background: var(--fill-tertiary); }
+      .x-side { display: grid; gap: 16px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+      @media (max-width: 760px) { .x-side { grid-template-columns: minmax(0, 1fr); } }
+
+      .x-scroll { overflow-x: auto; scrollbar-width: thin; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: var(--x-teal-tint); padding: 16px 0; }
+      .x-scroll svg { min-width: 760px; width: 100%; height: auto; display: block; }
+      .x-pipe-line { stroke: var(--x-teal); stroke-width: 2; stroke-dasharray: 700; stroke-dashoffset: 700; }
+      .in .x-pipe-line { transition: stroke-dashoffset 1.4s var(--ease-out); stroke-dashoffset: 0; }
+      .x-pipe-node { fill: #ffffff; stroke: var(--x-purple); stroke-width: 2; }
+      .x-pipe-t { font: var(--weight-medium) 13px var(--sans); fill: var(--text-primary); }
+      .x-pipe-s { font: 12px var(--sans); fill: var(--text-secondary); }
+      .x-pipe-n { font: var(--weight-medium) 13px var(--sans); fill: var(--x-purple); }
+      .x-dot { fill: var(--x-coral); }
+      @media (prefers-reduced-motion: reduce) { .x-pipe-line { stroke-dashoffset: 0; } .x-dot { display: none; } }
+
+      .x-stamp { display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--stamp-ink, currentColor); border-radius: 8px; padding: 3px 10px; font: var(--type-tag); color: var(--stamp-ink); background: #ffffff; transform: rotate(-4deg); }
+      .x-stamp::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--stamp-ink); }
+      .x-stamp--ok { --stamp-ink: var(--x-teal-ink); }
+      .x-stamp--half { --stamp-ink: var(--x-coral-ink); }
+      .x-stamp--care { --stamp-ink: #c0262d; }
+
+      .x-q { border: 1px solid var(--stroke-primary); border-radius: var(--r-m); padding: 16px; display: grid; gap: 10px; }
+      .x-q h3 { font: var(--type-heading); }
+      .x-q button { display: block; width: 100%; text-align: left; min-height: var(--tap); padding: 10px 14px; border-radius: var(--r-s); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: inherit; font-size: 15px; line-height: 1.6; cursor: pointer; }
+      .x-q button:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-q button.is-right { border: 2px solid var(--fill-system-green); }
+      .x-q button.is-wrong { border: 2px solid var(--fill-system-red); }
+      .x-q button.is-right::before { content: "✓ "; }
+      .x-q button.is-wrong::before { content: "✗ "; }
+      .x-code { margin: 10px 0; padding: 14px 16px; border-radius: var(--r-s); background: var(--x-band); border: 1px solid var(--stroke-secondary); overflow-x: auto; font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: #111111; white-space: pre; }
+      .x-fb { font-size: var(--size-small); line-height: 1.6; color: var(--text-secondary); }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <a class="x-back" href="../../index.html#frontier">← 返回前沿观察</a>
+      <div class="x-mast">
+        <b>AI×医学 前沿速递 · 第 4 期 · 2026年12月1日</b>
+        <span>中学生与医生都能读懂的 AI 新闻</span>
+      </div>
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="hero-bridgerna.jpg" alt="BridgeRNA 把近百万份人和小鼠样本的基因表达谱画成一团彩色点云，颜色代表组织类型" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">开源模型 · 机构自测（论文准备中，未经同行评审）</p>
+            <h1>NASA 开源 BridgeRNA：一个读懂“基因表达谱”的基础模型</h1>
+            <p class="hero__sub">NASA 发布面向 bulk RNA-seq 的基础模型 BridgeRNA：人和小鼠数据一起训练，太空实验数据也在其中；能补全缺失的基因表达，把每个样本压成 512 维“指纹”，再用于生存、药敏等下游预测。</p>
+            <p class="hero__meta">依据：NASA Science 官方文章（2026-12-01）、Hugging Face 模型卡、GitHub 代码与基准报告</p>
+          </div>
+          <p class="hero__credit">图：Walter Alvarado/NASA（为适配浅色页面做了明暗反转）</p>
+        </section>
+
+        <aside class="callout x-reveal" aria-label="要点速览">
+          <p class="callout__head">要点速览 / TL;DR</p>
+          <p class="callout__lead">① 4560 万参数的 Transformer（12 层、512 维、8 个注意力头），读 15,165 个基因的 log1p(TPM)；代码和权重以 Apache-2.0 开源。</p>
+          <p class="callout__lead">② NASA 自测：遮住 TCGA 肿瘤样本 70% 的基因，补全值与实测值的相关仍约 0.90。</p>
+          <p class="callout__lead">③ 只供科研：不是临床诊断工具；基准都是 NASA 自己做的，论文还在准备中。</p>
+        </aside>
+
+        <section class="section" id="ch1" data-nav="第1章 快讯">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 1 · The news</p>
+            <h2 class="x-title">NASA 把一个“基因表达读卡器”送给了所有人</h2>
+            <p class="head__sub x-sub">先搞清三个词，再看这次新在哪里。</p>
+          </div>
+          <div class="cards x-reveal">
+            <div>
+              <h3>bulk RNA-seq 是什么</h3>
+              <p>把一块组织里成千上万个细胞一起打碎测序，得到“每个基因开得多大”的一张表。它是平均值，不分单个细胞（那是单细胞测序 scRNA-seq）。</p>
+            </div>
+            <div>
+              <h3>基础模型 Foundation model</h3>
+              <p>NASA 的定义：先在海量无标签数据上自学规律，再用少得多的有标签数据微调到具体任务。BridgeRNA 学的是“基因之间怎么一起涨落”。</p>
+            </div>
+            <div>
+              <h3>人和小鼠一起学</h3>
+              <p>训练数据同时有人和小鼠样本；小鼠基因先换成一一对应的人类同源基因（ortholog）再输入，所以两种生物落在同一个“坐标系”里。</p>
+            </div>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="nasa-iss.jpg" alt="从太空拍摄的国际空间站，四对太阳能板展开" /></button>
+            <figcaption>NASA 在国际空间站做实验，研究太空飞行如何影响生物体；这些实验数据也用于训练 BridgeRNA。<b>图：NASA</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">① 这次到底新在哪</h3>
+            <p class="head__sub x-sub">点卡片翻面看一句话说明。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>完全开源</h3><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>权重放在 Hugging Face，完整代码和 11 项基准报告放在 GitHub，许可证 Apache-2.0；还有一个可在线浏览样本的可视化门户。</p><p class="x-hint">再点一下翻回</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>太空数据入训</h3><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>训练数据来自 NASA 开放科学数据库 OSDR（太空飞行和地面模拟实验）、经 ARCHS4 处理的 NIH GEO 数据，以及其他公开数据。</p><p class="x-hint">再点一下翻回</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>一个主干多种用途</h3><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>同一个冻结的模型，可以补全缺失表达、给样本做“指纹”、找相似样本，再接一个小预测头做生存、药敏、组织分类。</p><p class="x-hint">再点一下翻回</p></span>
+              </span>
+            </div>
+          </div>
+
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">② 四个数字</h3>
+            <p class="head__sub x-sub">点数字翻面看它从哪来。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">4560万</span><p class="x-hint">参数量 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>精确是 45,593,601 个参数：12 层、512 维、8 个注意力头。比动辄千亿参数的大语言模型小得多。</p><p class="x-hint">模型卡公开信息</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">15,165</span><p class="x-hint">基因词表 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>模型只认这 15,165 个基因，而且顺序固定；你的数据缺哪个基因，会被补 0 并在报告里列出来。</p><p class="x-hint">模型卡与 README</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">0.90</span><p class="x-hint">遮住 70% 还能补 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>1000 个 TCGA 肿瘤样本，随机遮住 70% 基因，补全值与实测值的 Pearson 相关约 0.90（报告值 0.899）。</p><p class="x-hint">NASA 自测，非同行评审</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">21/32</span><p class="x-hint">生存预测 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>NASA 称：32 种癌症里有 21 种至少胜过两种对比方法之一，8 种胜过两种。下文核查台有复核。</p><p class="x-hint">NASA 自测，非同行评审</p></span>
+              </span>
+            </div>
+          </div>
+          <p class="fineprint">数字都来自 NASA 官方文章、模型卡和 GitHub 基准报告；基准是团队自己跑的，相当于“自己出题自己批卷”。</p>
+        </section>
+
+        <section class="section" id="ch2" data-nav="第2章 怎么做到的">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 2 · How it works</p>
+            <h2 class="x-title">它是怎么做到的</h2>
+            <p class="head__sub x-sub">一条从“样本 × 基因表格”到下游预测的流水线。</p>
+          </div>
+          <div class="x-scroll x-reveal">
+            <svg viewBox="0 0 980 170" role="img" aria-label="流水线：样本乘基因的表达表格，对齐到 15165 个基因并转成 log1p TPM，12 层 Transformer 读入，输出补全表达和 512 维样本嵌入，再接小预测头做生存药敏分类">
+              <path class="x-pipe-line" d="M70 70 H910" fill="none" />
+              <g>
+                <circle class="x-pipe-node" cx="70" cy="70" r="16" /><text class="x-pipe-n" x="70" y="75" text-anchor="middle">1</text>
+                <text class="x-pipe-t" x="70" y="112" text-anchor="middle">样本 × 基因表格</text>
+                <text class="x-pipe-s" x="70" y="132" text-anchor="middle">counts / TPM</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="280" cy="70" r="16" /><text class="x-pipe-n" x="280" y="75" text-anchor="middle">2</text>
+                <text class="x-pipe-t" x="280" y="112" text-anchor="middle">对齐 15,165 个基因</text>
+                <text class="x-pipe-s" x="280" y="132" text-anchor="middle">log1p(TPM)，小鼠→人同源</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="490" cy="70" r="16" /><text class="x-pipe-n" x="490" y="75" text-anchor="middle">3</text>
+                <text class="x-pipe-t" x="490" y="112" text-anchor="middle">12 层 Transformer</text>
+                <text class="x-pipe-s" x="490" y="132" text-anchor="middle">训练时遮住 15% 去猜</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="700" cy="70" r="16" /><text class="x-pipe-n" x="700" y="75" text-anchor="middle">4</text>
+                <text class="x-pipe-t" x="700" y="112" text-anchor="middle">两种输出</text>
+                <text class="x-pipe-s" x="700" y="132" text-anchor="middle">补全表达 / 512 维嵌入</text>
+              </g>
+              <g>
+                <circle class="x-pipe-node" cx="910" cy="70" r="16" /><text class="x-pipe-n" x="910" y="75" text-anchor="middle">5</text>
+                <text class="x-pipe-t" x="910" y="112" text-anchor="middle">接小预测头</text>
+                <text class="x-pipe-s" x="910" y="132" text-anchor="middle">生存 / 药敏 / 分类</text>
+              </g>
+              <circle class="x-dot" r="5">
+                <animateMotion dur="5s" repeatCount="indefinite" path="M70 70 H910" />
+              </circle>
+            </svg>
+          </div>
+          <p class="x-cap">示意图（本站绘制）：根据 GitHub README 与模型卡整理。主干保持冻结，下游任务只训练一个小“头”。</p>
+          <div class="cards x-reveal">
+            <div>
+              <h3>像做“完形填空”</h3>
+              <p>训练时随机遮住 15% 的基因表达（用 −10 作遮盖标记），让模型根据其余基因猜回来。猜得准，说明它学到了基因之间的协同关系。</p>
+            </div>
+            <div>
+              <h3>样本“指纹”</h3>
+              <p>把最后一层所有基因的表示取平均，得到一个 512 维向量，就是这个样本的嵌入（embedding）。相似的样本，指纹也相近。</p>
+            </div>
+            <div>
+              <h3>训练规模</h3>
+              <p>模型卡记录：64 万训练样本 + 16 万验证样本，20 个 epoch，AdamW，学习率 1e-4；算力来自 NASA Ames 的先进超算设施。</p>
+            </div>
+          </div>
+          <aside class="aside x-reveal">
+            <h3>为什么要把太空实验数据放进去</h3>
+            <p class="x-read">太空飞行的机会很少，每个实验样本量都小。NASA 希望把各自独立完成的实验放进同一个模型，找出跨数据集的规律——创建者 Walter Alvarado 的说法是“让数据获得新生命”。下图的 AVATAR 项目会用器官芯片研究辐射和微重力对人体的影响，NASA 认为 BridgeRNA 可帮助预测个体对太空飞行的反应。</p>
+            <figure class="x-oai">
+              <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="nasa-avatar.jpg" alt="宇航服手套托着一枚透明的器官芯片" loading="lazy" /></button>
+              <figcaption>AVATAR（A Virtual Astronaut Tissue Analog Response）项目使用的器官芯片。<b>图：Josh Valcarcel/NASA</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+            </figure>
+          </aside>
+        </section>
+
+        <section class="section" id="ch3" data-nav="第3章 成绩单">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 3 · Results</p>
+            <h2 class="x-title">成绩单：亮眼的地方和要打折的地方</h2>
+            <p class="head__sub x-sub">以下数据均来自 NASA 在 GitHub 公开的基准报告（团队自测，未经同行评审）。</p>
+          </div>
+
+          <figure class="chart x-reveal">
+            <figcaption class="chart__cap">测试一：遮住越多基因，BridgeRNA 掉得越慢<small>1000 个 TCGA 肿瘤样本，补全值与实测值的 Pearson 相关（3 次随机遮盖取平均）· NASA 自测</small></figcaption>
+            <div class="chart__canvas"><canvas id="c-imp" role="img" aria-label="遮盖 15%、30%、50%、70%、90%、100% 时的相关：BridgeRNA 0.955、0.952、0.939、0.899、0.678、0.052；BulkFormer-147M 0.909、0.682、0.280、0.016、0.007、无法计算；BulkFormer-50M 0.886、0.851、0.312、0.049、-0.012、-0.013；训练集平均表达基线约 0.81"></canvas></div>
+          </figure>
+          <p class="x-cap">遮住 70% 时：BridgeRNA 0.899，“三倍多大”的 BulkFormer-147M 只有 0.016。但要看两条细节：① 一个什么都不学、只填训练集平均表达的基线就有约 <strong>0.81</strong>；② 各模型用的基因集不同，报告自己写明“不是同一题目的比较”。</p>
+
+          <figure class="x-oai x-oai--tall x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="nasa-embedding.jpg" alt="黑色背景上的彩色点云，每个点是一个样本，颜色代表组织类型" loading="lazy" /></button>
+            <figcaption>原图：BridgeRNA 把近百万份人和小鼠样本的表达谱映射成多维点云，颜色代表组织类型，相近的点表达谱相似。<b>图：Walter Alvarado/NASA</b> <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+
+          <div class="x-side x-reveal">
+            <figure class="chart">
+              <figcaption class="chart__cap">测试二：合并看生存预测，三种表示几乎打平<small>TCGA 32 种癌症合并 C-index（同一个 Cox MLP 预测头，5 折交叉）· NASA 自测</small></figcaption>
+              <div class="chart__canvas"><canvas id="c-surv" role="img" aria-label="合并 C-index：BridgeRNA 嵌入 0.758、PCA-128 0.764、全部原始表达 0.759"></canvas></div>
+            </figure>
+            <div class="x-stack">
+              <section class="stats">
+                <div class="stat"><span class="stat__fig">9,668</span><span class="stat__label">名 TCGA 患者，32 种癌症，2,774 个总生存事件</span></div>
+                <div class="stat"><span class="stat__fig">0.758</span><span class="stat__label">BridgeRNA 嵌入的合并 C-index；PCA-128 为 0.764</span></div>
+              </section>
+              <p class="x-cap">报告结论：BridgeRNA 的 512 维嵌入“保留了相当多的预后信息”，但没有显示出对 PCA 或原始表达的系统性优势；各组差异经多重校正后都不显著。</p>
+            </div>
+          </div>
+          <p class="fineprint">C-index（一致性指数）：0.5 相当于瞎猜，1.0 完全排对谁先发生事件。报告还包括药敏、组织/癌种分类、基因功能、跨物种癫痫、肺类器官暴露等 11 项基准。</p>
+        </section>
+
+        <section class="section" id="ch4" data-nav="第4章 对医学研究">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 4 · For clinicians &amp; researchers</p>
+            <h2 class="x-title">对临床医生和医学研究者意味着什么</h2>
+            <p class="head__sub x-sub">它不会出现在门诊里，但可能出现在你的转录组分析流程里。</p>
+          </div>
+          <div class="cards x-reveal">
+            <div>
+              <h3>太空医学的原定目标</h3>
+              <p>NASA 明说，要为登月和登火星的宇航员研究肌萎缩、骨丢失和辐射暴露的防护，BridgeRNA 可帮助把小鼠上的发现“翻译”到人。</p>
+            </div>
+            <div>
+              <h3>小鼠模型研究者</h3>
+              <p>小鼠 bulk RNA-seq 可以先映射到人类同源基因再输入，和人类样本放进同一空间比较。NASA 提醒：人和小鼠的分数校准可能不同。</p>
+            </div>
+            <div>
+              <h3>小样本课题</h3>
+              <p>放射性骨骼肌损伤、失用性肌萎缩这类课题，单个数据集往往只有十几到几十个样本；冻结主干 + 小预测头，正是为“标签少”设计的思路。</p>
+            </div>
+          </div>
+
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">想试试？三个起步练习</h3>
+            <p class="head__sub x-sub">以骨骼肌转录组为例，都在电脑上完成，不需要新做实验。</p>
+          </div>
+          <div class="cards x-reveal">
+            <div>
+              <h3>1. 看看“像谁”</h3>
+              <p>把照射组 / 对照组小鼠肌肉的 bulk 表达表转成 512 维嵌入，画出分布，再和 ARCHS4 参考样本做相似检索，看它们和哪些组织、处理最接近。</p>
+            </div>
+            <div>
+              <h3>2. 先验证再补全</h3>
+              <p>测序覆盖不足时，可以先人为遮住一部分<strong>已测到</strong>的基因，看模型猜得准不准；在自己的数据上验证过，再考虑用 impute 补全真正缺失的基因。</p>
+            </div>
+            <div>
+              <h3>3. 小头分类</h3>
+              <p>用公开的太空飞行或后肢卸载（地面模拟）肌肉数据训练一个线性头，区分“处理 vs 对照”；训练集和测试集必须来自不同研究（study-disjoint），否则分数虚高。</p>
+            </div>
+          </div>
+          <div class="pair x-reveal">
+            <div class="aside">
+              <h3>上手只要几行</h3>
+              <pre class="x-code"><code>pip install -e ./BridgeRNA   # 在 nasa/AI4LS 仓库内
+from bridgerna import from_pretrained, prepare_expression, extract_embeddings
+model = from_pretrained("nasa-compbio/NASA-BridgeRNA-Foundation-Model", device="cuda")
+x, audit = prepare_expression(df, input_type="tpm", species="mouse")
+emb = extract_embeddings(model, x)   # 样本 × 512</code></pre>
+              <p class="fineprint">需要 Python 3.10+，官方建议用 CUDA GPU 做全长推理；行为样本、列为基因。模型卡建议固定权重版本（revision）以便复现。</p>
+            </div>
+            <aside class="callout" aria-label="使用边界">
+              <p class="callout__head">使用边界（来自模型卡与 README）</p>
+              <p class="callout__lead">只支持 bulk RNA-seq，不是单细胞模型；不是临床诊断工具，也不是经过验证的批次校正方法。</p>
+              <p class="fineprint">嵌入相似和预测的 Hallmark 通路分数都不能证明因果机制；缺基因、换测序平台、模型预训练时可能见过你的公开数据，都会影响结果。</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section" id="ch5" data-nav="第5章 核查+课堂">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 5 · Fact-check &amp; class</p>
+            <h2 class="x-title">核查台 + 课堂</h2>
+            <p class="head__sub x-sub">我们对照 NASA 文章、模型卡和 GitHub 报告逐条复核。点卡片看结论。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“遮住 70% 仍有 0.90，胜过三倍大的模型”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--half">属实但要打折</span></p><p>报告值 0.899 对 BulkFormer-147M 0.016；但各模型基因集不同，只填训练均值的基线也有 0.81，TCGA 是否在预训练中出现过也未确认。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“32 种癌症里 21 种胜出”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--care">需要谨慎</span></p><p>报告是点估计计数，不是显著性胜出。按报告复核：MLP 头 13+15−8=20 种，线性头 20+14−12=22 种；“21”我们未能复现。合并 C-index 还略低于 PCA。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“近百万人和小鼠样本”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--half">属实但要打折</span></p><p>这是 NASA 对可视化点云的图注；模型卡记录的训练配置是 64 万训练 + 16 万验证，共 80 万样本。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“开源，谁都能下载”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--ok">属实</span></p><p>代码、预训练权重和 Hallmark 头都是 Apache-2.0；第三方注释表保留各自原始条款。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“可能帮助发现新疗法”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--care">需要谨慎</span></p><p>原话是“希望……可能有用”。论文仍在准备中；GitHub 只重跑了已保存的结果，完整流水线重算标注为“未运行”。</p></span>
+              </span>
+            </div>
+          </div>
+          <div class="pair x-reveal">
+            <aside class="callout" aria-label="三问判断法">
+              <p class="callout__head">三问判断法</p>
+              <p class="callout__lead"><strong>谁测的？</strong> 跟谁比、什么条件？ 没说的是什么？</p>
+              <p class="fineprint">本页所有跑分都来自 NASA 团队自测，尚无同行评审论文和第三方复现。</p>
+            </aside>
+            <div class="aside">
+              <h3>课堂小测</h3>
+              <p class="fineprint">三道单选，点选项看反馈。</p>
+            </div>
+          </div>
+          <div class="cards x-reveal">
+            <div class="x-q">
+              <h3>1. BridgeRNA 处理的是哪类数据？</h3>
+              <button type="button" data-fb="单细胞测序不在它的适用范围内。">单细胞 RNA-seq</button>
+              <button type="button" data-right="1" data-fb="它是 bulk RNA-seq 基础模型，输入 15,165 个基因的 log1p(TPM)。">bulk RNA-seq 基因表达</button>
+              <button type="button" data-fb="那是蛋白结构模型的活，上期 GPT-6 讲过。">蛋白质 3D 结构</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>2. “0.90”指什么？</h3>
+              <button type="button" data-fb="不是准确率，是相关系数。">诊断准确率 90%</button>
+              <button type="button" data-fb="生存预测的合并 C-index 约 0.758。">生存预测的 C-index</button>
+              <button type="button" data-right="1" data-fb="遮住 70% 基因后，补全值与实测值的 Pearson 相关约 0.90。">遮住 70% 基因后补全值与实测值的相关</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>3. 下面哪个说法正确？</h3>
+              <button type="button" data-fb="模型卡明确写着不是临床诊断工具。">可以直接用于临床诊断</button>
+              <button type="button" data-right="1" data-fb="小鼠基因先映射到一一对应的人类同源基因。">小鼠数据先换成人类同源基因再输入</button>
+              <button type="button" data-fb="论文还在准备中，未经同行评审。">已发表同行评审论文</button>
+              <p class="x-fb"></p>
+            </div>
+          </div>
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">编辑观点：对医学研究意味着什么</h3>
+          </div>
+          <div class="x-read">
+            <p>BridgeRNA 的价值不在“又一个更大的模型”，而在于一家机构把权重、代码、基准报告和局限一起摊开：4560 万参数不算大，普通实验室一块 GPU 就能试；报告里连“训练均值基线就有 0.81”“合并 C-index 不如 PCA”这类不讨喜的结果也写了，这本身值得称赞。</p>
+            <p>对做肌萎缩、辐射损伤、骨丢失这类小样本转录组课题的人来说，它更像一把新尺子：把自己的数据放进几十万公开样本组成的坐标系里，看看“像谁”。但尺子本身还没被独立校准，结论要回到自己的数据、独立队列和实验去验证。</p>
+            <p><strong>更开放，还是更可靠？这次 NASA 先做到了“更开放”；“更可靠”要等同行评审和第三方复现来回答。</strong></p>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>本页为前沿速递教学用解读；基准数据均为 NASA BridgeRNA 团队自测（GitHub 报告），不同模型的基因集与预处理不同，不可直接横比。图片来自 NASA（公有领域），首屏图为明暗反转处理；流水线为本站绘制的示意图。信息截至 2026 年 12 月 2 日。</p>
+        <nav aria-label="原始出处">
+          <a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/" target="_blank" rel="noopener">NASA 官方文章</a>
+          <a href="https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model" target="_blank" rel="noopener">Hugging Face 模型卡</a>
+          <a href="https://github.com/nasa/AI4LS/tree/bridgerna-release/BridgeRNA" target="_blank" rel="noopener">GitHub 代码</a>
+          <a href="https://github.com/nasa/AI4LS/tree/bridgerna-release/BridgeRNA/benchmarks" target="_blank" rel="noopener">基准报告</a>
+          <a href="https://visualization.osdr.nasa.gov/bridgerna/" target="_blank" rel="noopener">可视化门户</a>
+          <a href="https://science.nasa.gov/super-intelligence-science/" target="_blank" rel="noopener">NASA 科学基础模型计划</a>
+        </nav>
+      </footer>
+    </div>
+    <script type="application/json" id="d-imp">
+      {"labels":["15%","30%","50%","70%","90%","100%"],"BridgeRNA (45.6M)":[0.955,0.952,0.939,0.899,0.678,0.052],"BulkFormer-147M":[0.909,0.682,0.28,0.016,0.007,null],"BulkFormer-50M":[0.886,0.851,0.312,0.049,-0.012,-0.013],"训练集平均基线":[0.811,0.812,0.812,0.812,0.812,0.812]}
+    </script>
+    <script type="application/json" id="d-surv">
+      [{"rep":"BridgeRNA 嵌入","c":0.758},{"rep":"PCA-128","c":0.764},{"rep":"全部原始表达","c":0.759}]
+    </script>
+    <script src="hark.js"></script>
+    <script src="chart.js"></script>
+    <script src="datalabels.js"></script>
+    <script src="hark-charts.js"></script>
+    <script>
+      (function () {
+        var items = document.querySelectorAll(".x-reveal");
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduce || !("IntersectionObserver" in window)) {
+          items.forEach(function (el) { el.classList.add("in"); });
+        } else {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+            });
+          }, { rootMargin: "0px 0px -10% 0px", threshold: 0.15 });
+          items.forEach(function (el) { io.observe(el); });
+        }
+        document.querySelectorAll(".x-flip").forEach(function (btn) {
+          var flip = function () {
+            var on = btn.classList.toggle("is-flipped");
+            btn.setAttribute("aria-pressed", on ? "true" : "false");
+          };
+          btn.addEventListener("click", flip);
+          btn.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); }
+          });
+        });
+        document.querySelectorAll(".x-oai .x-zoom").forEach(function (b) {
+          var fig = b.closest(".x-oai");
+          b.addEventListener("click", function () {
+            var open = fig.classList.toggle("is-open");
+            document.body.classList.toggle("x-locked", open);
+            b.setAttribute("aria-label", open ? "关闭大图" : "放大查看图片");
+          });
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key !== "Escape") return;
+          var o = document.querySelector(".x-oai.is-open");
+          if (o) { o.classList.remove("is-open"); document.body.classList.remove("x-locked"); o.querySelector(".x-zoom").setAttribute("aria-label", "放大查看图片"); }
+        });
+        document.querySelectorAll(".x-q").forEach(function (q) {
+          var fb = q.querySelector(".x-fb");
+          q.querySelectorAll("button").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var right = b.dataset.right === "1";
+              q.querySelectorAll("button").forEach(function (o) { o.classList.remove("is-right", "is-wrong"); });
+              b.classList.add(right ? "is-right" : "is-wrong");
+              fb.textContent = (right ? "答对了：" : "再想想：") + b.dataset.fb;
+            });
+          });
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var imp = Hark.data("d-imp");
+        var names = ["BridgeRNA (45.6M)", "BulkFormer-147M", "BulkFormer-50M", "训练集平均基线"];
+        var cols = ["var(--chart-1)", "var(--chart-3)", "var(--chart-2)", "var(--chart-muted)"];
+        new Chart(document.getElementById("c-imp"), {
+          type: "line",
+          data: {
+            labels: imp.labels,
+            datasets: names.map(function (n, i) {
+              return { label: n, data: imp[n], borderColor: cols[i], backgroundColor: cols[i], borderDash: i === 3 ? [6, 4] : [], pointRadius: i === 3 ? 0 : 4, tension: 0.2, spanGaps: false };
+            }),
+          },
+          options: {
+            scales: { y: { min: -0.1, max: 1 }, x: { title: { display: true, text: "被遮住的基因比例" } } },
+            plugins: { datalabels: { display: false }, tooltip: { callbacks: { label: function (c) { return c.dataset.label + " " + (c.raw === null ? "无法计算" : c.raw); } } } },
+          },
+        });
+
+        var sv = Hark.data("d-surv");
+        new Chart(document.getElementById("c-surv"), {
+          type: "bar",
+          data: { labels: sv.map(function (d) { return d.rep; }), datasets: [{ label: "合并 C-index", data: sv.map(function (d) { return d.c; }), backgroundColor: sv.map(function (d, i) { return i === 0 ? "var(--chart-1)" : "var(--chart-muted)"; }) }] },
+          options: {
+            scales: { y: { min: 0.5, max: 0.8 } },
+            plugins: { legend: { display: false }, datalabels: Hark.labels.values, tooltip: { callbacks: { label: function (c) { return "C-index " + c.raw; } } } },
+          },
+        });
+      })();
+    </script>
+  </body>
+</html>

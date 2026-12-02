@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-02",
  "topics": [
   {
    "id": "onco",
@@ -27,6 +27,20 @@
   }
  ],
  "items": [
+  {
+   "t": [
+    "bio",
+    "onco"
+   ],
+   "no": "09",
+   "kind": "AI×医学 前沿速递 · 第 4 期",
+   "title": "NASA 开源 BridgeRNA：一个读懂基因表达谱的基础模型",
+   "d": "NASA 发布面向 bulk RNA-seq 的开源基础模型 BridgeRNA，人和小鼠数据一起训练、太空实验数据也在其中。四个关键数字、从表达表格到下游预测的流水线、成绩单与核查台、对医学研究者的三个起步练习与课堂小测，附 NASA 原图。",
+   "level": "开源模型 · 机构自测（未经同行评审）",
+   "date": "2026-12-01",
+   "img": "assets/frontier/bridgerna-thumbv1.0.webp",
+   "href": "frontier/bridgerna/bridgernav1.0.html"
+  },
   {
    "t": [
     "agent",
