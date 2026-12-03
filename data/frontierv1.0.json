@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "topics": [
   {
    "id": "onco",
@@ -27,6 +27,19 @@
   }
  ],
  "items": [
+  {
+   "t": [
+    "agent"
+   ],
+   "no": "10",
+   "kind": "AI×医学 前沿速递 · 第 5 期",
+   "title": "Loop、Harness、Graph：AI 顶尖公司怎么让智能体自己干活",
+   "d": "对照 Anthropic、OpenAI、Google 的官方工程博客与文档，用大白话分清管一次运行的 Harness、管一串运行的 Loop、管流程结构的 Graph；附 Stripe 与 Karpathy 的落地对照、五条共识、对医生和研究者的三个起步练习、核查台与课堂小测，含 7 张官方原图。",
+   "level": "官方资料解读（效果多为厂商自报）",
+   "date": "2026-12-03",
+   "img": "assets/frontier/agent-loops-thumbv1.0.webp",
+   "href": "frontier/agent-loops/agent-loopsv1.0.html"
+  },
   {
    "t": [
     "bio",

@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Loop、Harness、Graph 是什么？对照 Anthropic、OpenAI、Google 官方资料，看顶尖公司如何让 AI 智能体长时间自己干活，以及对医生和研究者的意义、核查台与课堂小测。" />
+    <title>AI×医学 前沿速递 · 第 5 期：Loop、Harness、Graph——AI 顶尖公司怎么让智能体自己干活 | aiai 学院</title>
+    <link rel="stylesheet" href="hark.css" />
+    <link rel="stylesheet" href="hark-hero.css" />
+    <meta name="color-scheme" content="light" />
+    <style>
+      /* Light-only palette: white page, near-black text. */
+      :root, :root[data-theme], :root[data-theme="dark"] {
+        color-scheme: light !important;
+        --x-purple: #6c5ce7; --x-purple-tint: #f3f1fe;
+        --x-teal: #14b8a6; --x-teal-ink: #0f766e; --x-teal-tint: #f0f8f8;
+        --x-coral: #f0795a; --x-coral-ink: #c2512f; --x-coral-tint: #fff4f0;
+        --x-grey: #9aa3ad; --x-band: #f6f7f9;
+        --text-primary: #111111; --text-secondary: #4b5563;
+        --fill-primary-on: #ffffff; --fill-tertiary: #f6f7f9;
+        --stroke-primary: #11111824; --stroke-secondary: #11111812;
+        --hero-surface: #f0f8f8; --hero-text: #111111; --hero-text-muted: #374151;
+        --hero-scrim-strong: rgb(255 255 255 / 0.94); --hero-scrim-soft: rgb(255 255 255 / 0.62); --hero-scrim-side: rgb(255 255 255 / 0.55);
+        --hero-glass: rgb(255 255 255 / 0.78); --hero-glass-faint: rgb(255 255 255 / 0.78); --hero-glass-stroke: rgb(108 92 231 / 0.35);
+        --hark-shadow: 0 6px 28px #1111181a;
+        --chart-ink: #6c5ce7; --chart-1: #6c5ce7; --chart-2: #14b8a6; --chart-3: #f0795a; --chart-muted: #9aa3ad;
+      }
+      html, body { background: #ffffff; color: #111111; }
+      .theme-btn { display: none !important; }
+      .nav.glass { background: rgb(255 255 255 / 0.92); border-color: var(--stroke-primary); }
+      .nav .seg { background: var(--x-band); }
+      .nav .seg a { color: var(--text-secondary); }
+      .nav .seg a:hover { color: var(--text-primary); }
+      .nav .seg a[aria-current="true"] { background: #ffffff; color: var(--x-purple); box-shadow: inset 0 -2px 0 var(--x-purple); }
+      .hero__eyebrow { color: var(--x-purple); }
+
+      .x-oai { margin: 0; border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--stroke-primary); background: #ffffff; }
+      .x-oai .x-zoom { display: block; width: 100%; padding: 0; border: 0; background: #ffffff; cursor: zoom-in; }
+      .x-oai img { display: block; width: 100%; max-width: 100%; height: auto; margin-inline: auto; }
+      .x-oai--tall img { max-width: 560px; }
+      .x-oai figcaption { padding: 10px 14px; font: var(--type-caption); line-height: 1.6; color: var(--text-secondary); background: var(--x-band); border-top: 1px solid var(--stroke-secondary); }
+      .x-oai figcaption b { color: var(--x-purple); font-weight: var(--weight-medium); }
+      .x-oai__hint { color: var(--x-purple); white-space: nowrap; }
+      .x-oai.is-open { position: fixed; inset: 0; z-index: 100; border: 0; border-radius: 0; display: flex; flex-direction: column; background: rgb(255 255 255 / 0.97); }
+      .x-oai.is-open .x-zoom { flex: 1; min-height: 0; overflow: auto; cursor: zoom-out; background: transparent; padding: 12px; }
+      .x-oai.is-open img { width: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+      .x-oai.is-open.x-oai--tall img { max-height: none; }
+      .x-oai.is-open figcaption { flex: none; }
+      body.x-locked { overflow: hidden; }
+
+      .x-reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+      .x-reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) { .x-reveal { opacity: 1; transform: none; transition: none; } }
+
+      .x-back { display: inline-flex; align-items: center; min-height: var(--tap); font-size: var(--size-small); color: var(--text-secondary); text-decoration: none; }
+      .x-mast { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; padding-bottom: 12px; border-bottom: 1px solid var(--stroke-primary); }
+      .x-mast b { font: var(--type-label); letter-spacing: .02em; }
+      .x-mast span { font-size: var(--size-small); color: var(--text-secondary); }
+
+      .x-read { max-width: 640px; font-size: 17px; line-height: 1.75; }
+      .x-read p + p { margin-top: 1em; }
+      .x-cap { max-width: 640px; font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+      .x-eyebrow { font: var(--type-tag); letter-spacing: .16em; text-transform: uppercase; color: var(--text-secondary); }
+      .x-title { font-size: clamp(28px, 4.6vw, 40px); font-weight: var(--weight-medium); line-height: 1.25; letter-spacing: -.01em; }
+      .x-sub { font-size: 17px; line-height: 1.7; color: var(--text-secondary); max-width: 640px; }
+      .x-stack { display: grid; gap: 16px; }
+
+      .x-flips { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: stretch; }
+      .x-flip { perspective: 1200px; background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; height: 250px; }
+      .x-flip__in { position: relative; display: block; height: 250px; transform-style: preserve-3d; transition: transform .6s var(--ease-out); }
+      .x-flip.is-flipped .x-flip__in { transform: rotateY(180deg); }
+      @media (prefers-reduced-motion: reduce) { .x-flip__in { transition: none; } }
+      .x-flip { --acc: var(--x-purple); --acc-ink: var(--x-purple); --acc-tint: var(--x-purple-tint); }
+      .x-flip:nth-child(3n+2) { --acc: var(--x-teal); --acc-ink: var(--x-teal-ink); --acc-tint: var(--x-teal-tint); }
+      .x-flip:nth-child(3n) { --acc: var(--x-coral); --acc-ink: var(--x-coral-ink); --acc-tint: var(--x-coral-tint); }
+      .x-flip__f, .x-flip__b { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: #ffffff; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; overflow: auto; box-shadow: var(--hark-shadow); }
+      .x-flip__f { border-top: 4px solid var(--acc); }
+      .x-flip__f h3 { color: var(--text-primary); }
+      .x-flip__b { transform: rotateY(180deg); background: var(--acc-tint); color: #111111; border-color: var(--acc); }
+      .x-flip h3 { font: var(--type-heading); }
+      .x-flip p { font-size: 15px; line-height: 1.7; }
+      .x-hint { font: var(--type-caption); color: var(--text-secondary); }
+      .x-flip__b .x-hint { color: var(--acc-ink); }
+      .x-flip:nth-child(3n+1) .x-flip__b .x-hint { color: #5b4bd6; }
+      .x-flip:nth-child(3n) .x-flip__b .x-hint { color: #a8452a; }
+      .x-fig { font: var(--weight-medium) clamp(42px, 8vw, 68px)/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.02em; color: var(--acc-ink); }
+      .stat__fig { color: var(--x-purple); }
+      .stat:nth-child(2) .stat__fig { color: var(--x-teal-ink); }
+
+      .x-art { border-radius: var(--r-m); overflow: hidden; border: 1px solid var(--stroke-primary); }
+      .x-art img { width: 100%; height: 100%; object-fit: cover; }
+      .x-art figcaption { padding: 10px 14px; font: var(--type-caption); color: var(--text-secondary); background: var(--fill-tertiary); }
+      .x-side { display: grid; gap: 16px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+      @media (max-width: 760px) { .x-side { grid-template-columns: minmax(0, 1fr); } }
+
+      .x-scroll { overflow-x: auto; scrollbar-width: thin; border-radius: var(--r-m); border: 1px solid var(--stroke-primary); background: var(--x-teal-tint); padding: 16px 0; }
+      .x-scroll svg { min-width: 760px; width: 100%; height: auto; display: block; }
+      .x-pipe-line { stroke: var(--x-teal); stroke-width: 2; stroke-dasharray: 700; stroke-dashoffset: 700; }
+      .in .x-pipe-line { transition: stroke-dashoffset 1.4s var(--ease-out); stroke-dashoffset: 0; }
+      .x-pipe-node { fill: #ffffff; stroke: var(--x-purple); stroke-width: 2; }
+      .x-pipe-t { font: var(--weight-medium) 13px var(--sans); fill: var(--text-primary); }
+      .x-pipe-s { font: 12px var(--sans); fill: var(--text-secondary); }
+      .x-pipe-n { font: var(--weight-medium) 13px var(--sans); fill: var(--x-purple); }
+      .x-dot { fill: var(--x-coral); }
+      @media (prefers-reduced-motion: reduce) { .x-pipe-line { stroke-dashoffset: 0; } .x-dot { display: none; } }
+
+      .x-stamp { display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--stamp-ink, currentColor); border-radius: 8px; padding: 3px 10px; font: var(--type-tag); color: var(--stamp-ink); background: #ffffff; transform: rotate(-4deg); }
+      .x-stamp::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--stamp-ink); }
+      .x-stamp--ok { --stamp-ink: var(--x-teal-ink); }
+      .x-stamp--half { --stamp-ink: var(--x-coral-ink); }
+      .x-stamp--care { --stamp-ink: #c0262d; }
+
+      .x-q { border: 1px solid var(--stroke-primary); border-radius: var(--r-m); padding: 16px; display: grid; gap: 10px; }
+      .x-q h3 { font: var(--type-heading); }
+      .x-q button { display: block; width: 100%; text-align: left; min-height: var(--tap); padding: 10px 14px; border-radius: var(--r-s); border: 1px solid var(--stroke-primary); background: var(--fill-primary-on); color: inherit; font-size: 15px; line-height: 1.6; cursor: pointer; }
+      .x-q button:hover { box-shadow: inset 0 0 0 100px var(--hover-wash); }
+      .x-q button.is-right { border: 2px solid var(--fill-system-green); }
+      .x-q button.is-wrong { border: 2px solid var(--fill-system-red); }
+      .x-q button.is-right::before { content: "✓ "; }
+      .x-q button.is-wrong::before { content: "✗ "; }
+      .x-fb { font-size: var(--size-small); line-height: 1.6; color: var(--text-secondary); }
+      .x-code { margin: 10px 0; padding: 14px 16px; border-radius: var(--r-s); background: var(--x-band); border: 1px solid var(--stroke-secondary); overflow-x: auto; font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: #111111; white-space: pre; }
+      .x-tag { display: inline-block; font: var(--type-tag); padding: 2px 8px; border-radius: 999px; margin-right: 6px; vertical-align: 1px; white-space: nowrap; }
+      .x-tag--fact { background: var(--x-teal-tint); color: var(--x-teal-ink); border: 1px solid #14b8a655; }
+      .x-tag--claim { background: var(--x-purple-tint); color: #5b4bd6; border: 1px solid #6c5ce755; }
+      .x-tag--mine { background: var(--x-coral-tint); color: var(--x-coral-ink); border: 1px solid #f0795a55; }
+      .x-legend { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: var(--size-small); color: var(--text-secondary); }
+      .x-pts { display: grid; gap: 12px; }
+      .x-pts p { font-size: 16px; line-height: 1.75; max-width: 720px; }
+      .x-tl { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid var(--stroke-primary); display: grid; gap: 18px; max-width: 760px; }
+      .x-tl li { position: relative; }
+      .x-tl li::before { content: ""; position: absolute; left: -29px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #ffffff; border: 3px solid var(--x-purple); }
+      .x-tl li.is-loop::before { border-color: var(--x-teal); }
+      .x-tl li.is-graph::before { border-color: var(--x-coral); }
+      .x-tl time { font: var(--type-tag); color: var(--text-secondary); letter-spacing: .04em; }
+      .x-tl h3 { font: var(--type-heading); margin: 2px 0 4px; }
+      .x-tl p { font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+      .x-tl a { color: inherit; }
+      .x-tbl-wrap { overflow-x: auto; border: 1px solid var(--stroke-primary); border-radius: var(--r-m); }
+      .x-tbl { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 14px; line-height: 1.55; }
+      .x-tbl th, .x-tbl td { padding: 9px 12px; border-bottom: 1px solid var(--stroke-secondary); text-align: left; vertical-align: top; }
+      .x-tbl th { background: var(--x-band); font-weight: var(--weight-medium); white-space: nowrap; }
+      .x-tbl td:nth-child(3) { white-space: nowrap; }
+      .x-tbl a { color: var(--x-purple); word-break: break-all; }
+      .x-lvl { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; white-space: nowrap; }
+      .x-lvl--off { background: var(--x-teal-tint); color: var(--x-teal-ink); }
+      .x-lvl--first { background: var(--x-purple-tint); color: #5b4bd6; }
+      .x-lvl--second { background: var(--x-band); color: var(--text-secondary); }
+      .x-lvl--pre { background: var(--x-coral-tint); color: var(--x-coral-ink); }
+      .x-steps { counter-reset: s; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+      .x-steps > div { counter-increment: s; border: 1px solid var(--stroke-primary); border-radius: var(--r-m); padding: 16px; background: #ffffff; }
+      .x-steps > div::before { content: "练习 " counter(s); font: var(--type-tag); color: var(--x-teal-ink); }
+      .x-steps h3 { font: var(--type-heading); margin: 6px 0; }
+      .x-steps p { font-size: 15px; line-height: 1.7; }
+      .x-src { font-size: var(--size-small); color: var(--text-secondary); }
+      .x-src a { color: var(--x-purple); }
+      .x-related { border: 1px dashed var(--x-teal); background: var(--x-teal-tint); border-radius: var(--r-m); padding: 14px 16px; font-size: 15px; line-height: 1.7; }
+      .x-pipe-line--long { stroke-dasharray: 900; stroke-dashoffset: 900; }
+      .in .x-pipe-line--long { stroke-dashoffset: 0; }
+      @media (prefers-reduced-motion: reduce) { .x-pipe-line--long { stroke-dashoffset: 0; } }
+      @media (max-width: 760px) { .hero__img { object-position: 0% 50% !important; } }
+      .x-related a { color: var(--x-teal-ink); font-weight: var(--weight-medium); }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <a class="x-back" href="../../index.html#frontier">← 返回前沿观察</a>
+      <div class="x-mast">
+        <b>AI×医学 前沿速递 · 第 5 期 · 2026年12月3日</b>
+        <span>中学生与医生都能读懂的 AI 新闻</span>
+      </div>
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="hero">
+          <img class="hero__img" src="hero-loops.jpg" alt="自绘示意：最里面是模型，外面一层是 Harness（工具、权限、上下文、验收），再外面一圈是 Loop（一轮又一轮直到满足停止条件），最外面是 Graph（检索、数据、人工、发布这些节点和它们之间的边）" />
+          <div class="hero__copy">
+            <p class="hero__eyebrow">方法解读 · 官方资料汇编</p>
+            <h1>Loop、Harness、Graph：AI 顶尖公司怎么让智能体自己干活</h1>
+            <p class="hero__sub">模型只是“大脑”。真正让它连续干几个小时活、还不乱来的，是外面三层：管一次运行的 Harness、管一串运行的 Loop、管流程结构的 Graph。</p>
+            <p class="hero__meta">依据：Anthropic、OpenAI、Google 官方工程博客与文档（2025-11 至 2026-11），Stripe 工程博客，LangChain 博客与一篇 arXiv 预印本综述</p>
+          </div>
+          <p class="hero__credit">自绘示意</p>
+        </section>
+
+        <aside class="callout x-reveal" aria-label="要点速览">
+          <p class="callout__head">要点速览 / TL;DR</p>
+          <p class="callout__lead">① 三家公司的说法不同，但做法相通：给模型装上验收标准、把记忆写进文件、让另一个“检查者”判断完没完。</p>
+          <p class="callout__lead">② 这些成绩（几小时无人值守、几百个合并请求）几乎都是公司自己报告的，而且多在写代码这种“能自动判对错”的任务上。</p>
+          <p class="callout__lead">③ 对医生和研究者：能写出停止条件的重复活（文献周报、数据清洗、统计复核）适合交给 loop；临床决策不适合无人值守。</p>
+        </aside>
+
+        <section class="section" id="ch1" data-nav="1 三个词">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 1 · Three words</p>
+            <h2 class="x-title">先用一句话分清三个词</h2>
+            <p class="head__sub x-sub">点卡片翻面。打个比方：模型是一位很聪明但没有记忆的新同事，下面三样是你给他搭的工作环境。</p>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>Harness：管“一次运行”</h3><p>模型外面那层代码。</p><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>给模型配哪些工具、能动哪些文件、喂什么上下文、哪些操作要拦住、做到什么程度才算“完成”。Anthropic 的说法是：循环、工具、上下文管理和护栏。</p><p class="x-hint">像给新同事配工位、权限和验收单</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>Loop：管“一串运行”</h3><p>谁来启动下一轮、什么时候停。</p><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>Claude Code 团队的定义：智能体反复执行工作周期，直到满足停止条件。触发可以是你的一句话、一个定时器，或一个外部事件。</p><p class="x-hint">像“每周一早上整理一次，直到清单清空”</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>Graph：管“流程结构”</h3><p>节点和边，每一步由谁做主。</p><p class="x-hint">点一下翻面</p></span>
+                <span class="x-flip__b"><p>Google Cloud 的定义：把任务拆成节点、用边连起来，并决定每一步由代码、模型还是人来控制下一步。一个 loop 其实就是带回边的小图。</p><p class="x-hint">像临床路径图：哪步必做、哪步可选、哪步要签字</p></span>
+              </span>
+            </div>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="goog-harness.jpg" alt="Google 示意图：模型（推理引擎）加上 Harness（API、文件系统、代码执行等工具）等于智能体，智能体循环直到完成用户目标" /></button>
+            <figcaption>模型 + Harness = 智能体：模型负责推理，Harness 负责接通真实世界，两者一起“循环直到目标完成”。<b>图：Google 2026-11-07</b>（<a href="https://codelabs.developers.google.com/harness-engineering-antigravity" target="_blank" rel="noopener">Antigravity Harness 工程实践课</a>，页面最后更新日期） <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">这三个词从哪来：一条时间线</h3>
+            <p class="head__sub x-sub">三个词都不是某家公司的“发明专利”，而是工程师们在同一年里接连给老问题起的新名字。</p>
+          </div>
+          <ol class="x-tl x-reveal">
+            <li><time>2025-11-26 · Anthropic</time><h3><a href="https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents" target="_blank" rel="noopener">Effective harnesses for long-running agents</a></h3><p>用“初始化智能体 + 编码智能体”让 Claude 跨很多个上下文窗口持续干活。“harness”一词在长时任务里的用法由此被广泛引用。</p></li>
+            <li><time>2026-02-11 · OpenAI</time><h3><a href="https://openai.com/index/harness-engineering/" target="_blank" rel="noopener">Harness engineering</a></h3><p>一个小团队五个月里不手写一行代码、全部由 Codex 生成一个内部产品，总结出“工程师的工作变成设计环境、表达意图、搭反馈回路”。</p></li>
+            <li class="is-loop"><time>2026-06-07 · Addy Osmani 个人博客</time><h3><a href="https://addyosmani.com/blog/loop-engineering" target="_blank" rel="noopener">Loop Engineering</a></h3><p>把“loop engineering”讲成一套方法：五个积木（定时自动化、worktree、skills、插件、子智能体）+ 一份写在磁盘上的状态记录。作者个人网站自述现为 Anthropic 技术人员，此文为个人观点。</p></li>
+            <li class="is-loop"><time>2026-06-30 · Claude 官方</time><h3><a href="https://claude.com/resources/articles/getting-started-with-loops" target="_blank" rel="noopener">Loop engineering: Getting started with loops</a></h3><p>Claude Code 团队给出官方定义，并按“怎么触发、怎么停止”分出四类 loop。</p></li>
+            <li class="is-graph"><time>2026-07-22 · LangChain</time><h3><a href="http://langchain.com/blog/3-years-of-graph-engineering-with-langgraph" target="_blank" rel="noopener">3 Years of Graph Engineering with LangGraph</a></h3><p>指出“graph engineering”是从 X 上的一条帖子开始流行的新说法，但“把智能体画成图”LangGraph 已经做了三年；并强调 loop 只是简单的图。</p></li>
+            <li class="is-graph"><time>2026-08-21（v2 于 08-26）· arXiv 预印本</time><h3><a href="https://arxiv.org/html/2608.21156v2" target="_blank" rel="noopener">Graph Engineering in the Era of LLM Agents（综述）</a></h3><p>把提示词工程 → 上下文工程 → harness 工程 → loop 工程 → graph 工程排成一条演进线。未经同行评审。</p></li>
+            <li class="is-graph"><time>2026-09-29 · Google Cloud</time><h3><a href="https://cloud.google.com/blog/topics/developers-practitioners/graph-workflows-in-adk-everything-you-need-to-know" target="_blank" rel="noopener">Graph Workflows in ADK</a></h3><p>给出 graph engineering 的工程定义，并用“退款流程”一步步演示并行、路由、人工审核和循环。</p></li>
+          </ol>
+          <p class="fineprint">注意：graph engineering 没有单一的“官方起源”——LangChain 说它源自社交媒体讨论，综述把它定义为新范式，Google 给出的是工程定义。三者都可以看，但别当成同一件事的权威出处。</p>
+        </section>
+
+        <section class="section" id="ch2" data-nav="2 Anthropic">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 2 · Anthropic</p>
+            <h2 class="x-title">Anthropic：先定义“什么算完”，再让另一个模型来判</h2>
+            <p class="head__sub x-sub">每段前的小标签：<span class="x-tag x-tag--fact">事实</span>原文写明的做法与数字；<span class="x-tag x-tag--claim">官方说法</span>公司自己的判断或自报效果；<span class="x-tag x-tag--mine">我的解读</span>本站的理解。</p>
+          </div>
+
+          <h3 class="x-title x-reveal" style="font-size: clamp(20px, 2.6vw, 24px)">① 四种 loop：按“谁启动、何时停”来分</h3>
+          <div class="cards x-reveal">
+            <div><h3>轮次型（turn-based）</h3><p>你发一句话就启动一轮；Claude 认为做完或需要更多信息就停。适合一次性的短任务。</p></div>
+            <div><h3>目标型（<a href="https://code.claude.com/docs/en/goal" target="_blank" rel="noopener">/goal</a>）</h3><p>你写下完成条件，例如“首页评分到 90 分以上，最多试 5 次”。每当 Claude 想停，另一个评估模型检查条件，没达到就送回去继续。</p></div>
+            <div><h3>定时型（<a href="https://code.claude.com/docs/en/scheduled-tasks" target="_blank" rel="noopener">/loop、/schedule</a>）</h3><p>按时间间隔重跑同一个提示，比如每 5 分钟看一眼代码审核意见。/loop 跑在你电脑上，关机就停；/schedule 把它挪到云端。</p></div>
+            <div><h3>主动型（<a href="https://code.claude.com/docs/en/routines" target="_blank" rel="noopener">routines</a>）</h3><p>由事件或日程触发、没有人实时在场：每小时检查一次新的 bug 报告，逐条分诊、修复、复核。</p></div>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="claude-goal.jpg" alt="Claude 官方示意图：目标型 loop。Claude 工作，想停时评估模型检查条件，未满足就送回继续，满足目标或达到轮次上限时结束" loading="lazy" /></button>
+            <figcaption>目标型 loop：干活的是 Claude，判断“完没完”的是另一个评估模型；没达标就送回去，达标或到了轮次上限才结束。<b>图：Claude 2026-06-30</b>（<a href="https://claude.com/resources/articles/getting-started-with-loops" target="_blank" rel="noopener">原文</a>） <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+          <div class="x-pts x-reveal">
+            <p><span class="x-tag x-tag--fact">事实</span>官方文档说明：/goal 每轮结束后把“条件 + 对话记录”交给一个小而快的模型判断，返回“未满足 / 已满足 / 不可能”三种结论；这个评估模型不调用工具，只能看 Claude 已经在对话里展示出来的证据，评估的 token 另外计费。</p>
+            <p><span class="x-tag x-tag--claim">官方说法</span>测试通过数、分数阈值这类“确定性条件”最有效；不是所有任务都需要复杂的 loop，先从最简单的做起。</p>
+            <p><span class="x-tag x-tag--mine">我的解读</span>关键不在“循环”本身，而在“把停止条件交给一个不带偏见的检查者”。条件写得越像化验单上的参考值，loop 越靠谱。</p>
+          </div>
+
+          <h3 class="x-title x-reveal" style="font-size: clamp(20px, 2.6vw, 24px)">② 长时任务：初始化智能体 + 每次只做一件事的编码智能体</h3>
+          <div class="x-pts x-reveal">
+            <p><span class="x-tag x-tag--fact">事实</span>2025 年 11 月的文章里，第一个会话先由“初始化智能体”搭好环境：一个启动脚本 init.sh、一个记录进度的 claude-progress.txt、一次初始 git 提交，外加一份功能清单——在“克隆 claude.ai”的例子里超过 200 条，全部先标成“未通过”。之后每个“编码智能体”会话只挑一条做，做完用浏览器自动化像真人一样测试，再写进度、提交代码。</p>
+            <p><span class="x-tag x-tag--claim">官方说法</span>功能清单用 JSON 而不是 Markdown，因为模型更不容易乱改 JSON；常见失败是“一口气想做完”和“看到有进展就宣布完工”。</p>
+            <p><span class="x-tag x-tag--mine">我的解读</span>这就是“交班本”：模型每次上岗都没有记忆，那就让它先读交班记录和待办清单，下班前再写清楚。</p>
+          </div>
+
+          <h3 class="x-title x-reveal" style="font-size: clamp(20px, 2.6vw, 24px)">③ 三个角色：规划者 → 生成者 → 评估者</h3>
+          <div class="x-pts x-reveal">
+            <p><span class="x-tag x-tag--fact">事实</span>2026 年 3 月 24 日的<a href="https://www.anthropic.com/engineering/harness-design-long-running-apps" target="_blank" rel="noopener">文章</a>：规划者把一两句需求扩成完整产品说明；生成者按“冲刺”逐个功能实现；评估者用 Playwright 像用户一样点击运行中的应用，每条标准有硬门槛，不达标就打回。用 Opus 4.5 做“复古游戏编辑器”：单智能体约 20 分钟、9 美元，完整三角色约 6 小时、200 美元，贵了 20 多倍，但只有后者的游戏真正能玩。</p>
+            <p><span class="x-tag x-tag--fact">事实</span>换用 Opus 4.6 后作者拆掉了“冲刺”结构，把评估改为最后跑一次；做一个浏览器音乐工作站共约 3 小时 50 分、124.70 美元，评估者仍抓出“录音按钮只是摆设”等缺口。</p>
+            <p><span class="x-tag x-tag--claim">官方说法</span>Harness 里的每个零件都编码了一个“模型自己做不到什么”的假设，模型变强后这些假设会过时，值得逐个拆掉试试；评估者“值不值”取决于任务是否超出模型单独可靠完成的边界。</p>
+          </div>
+
+          <h3 class="x-title x-reveal" style="font-size: clamp(20px, 2.6vw, 24px)">④ Managed Agents：把“大脑”和“手”拆开</h3>
+          <div class="x-side x-reveal">
+            <div class="x-pts">
+              <p><span class="x-tag x-tag--fact">事实</span>2026 年 4 月 8 日的<a href="https://www.anthropic.com/engineering/managed-agents" target="_blank" rel="noopener">文章</a>把智能体拆成三块：会话（只追加的事件日志）、harness（调用 Claude 并转发工具调用的循环）、沙盒（运行代码的环境）。“大脑”= Claude + harness，“手”= 沙盒和工具，调用方式统一成 execute(name, input) → string。</p>
+              <p><span class="x-tag x-tag--claim">官方说法</span>拆开后容器坏了就换一个，不必“养宠物”；凭据放在沙盒碰不到的地方，防提示注入；首个 token 等待时间中位数下降约 60%、p95 下降超过 90%（自测）。</p>
+              <p><span class="x-tag x-tag--fact">事实</span>文中举例：为 Sonnet 4.5 加的“上下文重置”，到了 Opus 4.5 已经成了累赘。4 月 2 日的 <a href="https://claude.com/blog/harnessing-claudes-intelligence" target="_blank" rel="noopener">Claude 博客</a>把这总结成一个问题：“我可以不再做什么？”</p>
+            </div>
+            <figure class="x-oai x-oai--tall">
+              <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="anth-managed.jpg" alt="Anthropic 示意图：Harness 居中，左边是会话日志，右边是沙盒，上方是工具与 MCP，下方是编排，各自通过接口连接" loading="lazy" /></button>
+              <figcaption>Harness 居中，会话、沙盒、工具、编排都通过接口相连，可以单独替换。<b>图：Anthropic 2026-04-08</b>（<a href="https://www.anthropic.com/engineering/managed-agents" target="_blank" rel="noopener">原文</a>） <span class="x-oai__hint">· 点图放大</span></figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section" id="ch3" data-nav="3 OpenAI">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 3 · OpenAI</p>
+            <h2 class="x-title">OpenAI：仓库就是“唯一真相”，给地图而不是给百科全书</h2>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">0 行</span><p class="x-hint">人工手写代码 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>约五个月，一个内部产品的应用逻辑、测试、CI、文档全部由 Codex 写；OpenAI 估计只用了手写所需时间的约 1/10。</p><p class="x-hint">OpenAI 自报</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">~1500</span><p class="x-hint">合并的拉取请求 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>最初 3 名工程师驱动 Codex，平均每人每天 3.5 个；团队增至 7 人后吞吐量反而上升。仓库约百万行代码。</p><p class="x-hint">OpenAI 自报</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">6 小时+</span><p class="x-hint">单次运行时长 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>常见单个 Codex 运行连续处理一个任务超过 6 小时，“往往是在人睡觉的时候”。</p><p class="x-hint">OpenAI 自报</p></span>
+              </span>
+            </div>
+          </div>
+          <div class="x-pts x-reveal">
+            <p><span class="x-tag x-tag--fact">事实</span><a href="https://openai.com/index/harness-engineering/" target="_blank" rel="noopener">2026 年 2 月 11 日的文章</a>里的四个做法：① 知识全部放进仓库里结构化的 docs/ 目录，当作唯一真相；② AGENTS.md 只有约 100 行，像目录一样指路——“渐进式披露”；③ 计划是一等公民，执行计划连同进度和决策日志一起版本化；④ 让 Codex 自审，再请其他智能体审，回应意见，循环到所有审查智能体满意为止，大部分审查已由智能体对智能体完成。</p>
+            <p><span class="x-tag x-tag--claim">官方说法</span>智能体卡住时，答案几乎从不是“再努力点”，而是问“缺了什么能力，怎样让它对智能体既看得见又强制执行”。团队曾每周五花 20% 时间清理“AI 垃圾代码”，后来改成写进仓库的“黄金原则”加定期后台清理。</p>
+            <p><span class="x-tag x-tag--mine">我的解读</span>这套做法高度依赖他们这个仓库的结构和工具，OpenAI 自己也写了“不要假设能直接推广”。</p>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="oai-limits.jpg" alt="OpenAI 示意图：智能体知识的边界。Codex 的知识是一个气泡，Google 文档、Slack 消息和人脑里的隐性知识都在气泡之外，只有写进代码库成为 Markdown 才能被看见" loading="lazy" /></button>
+            <figcaption>Codex 看不见的就等于不存在：文档、聊天记录、人脑里的经验，都要写进仓库才算数。<b>图：OpenAI 2026-02-11</b>（<a href="https://openai.com/index/harness-engineering/" target="_blank" rel="noopener">原文</a>） <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+          <aside class="aside x-reveal">
+            <h3>Symphony：把任务看板变成调度台</h3>
+            <p class="x-read"><span class="x-tag x-tag--fact">事实</span>2026 年 4 月 27 日 OpenAI 开源了 <a href="https://openai.com/index/open-source-codex-orchestration-symphony/" target="_blank" rel="noopener">Symphony</a>：本质上是一份 SPEC.md 规范，让 Linear 看板上每个待办任务都分到一个独立工作区里的智能体，持续运行直到交到“人工审核”状态；任务之间有依赖时，没解锁的不开工。<span class="x-tag x-tag--claim">官方说法</span>多数人同时盯 3～5 个会话就开始吃力；用上 Symphony 后部分团队前三周合并的拉取请求增加 500%。</p>
+          </aside>
+        </section>
+
+        <section class="section" id="ch4" data-nav="4 Google">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 4 · Google</p>
+            <h2 class="x-title">Google：能画出来的流程就用图，模型只管需要“想”的那几步</h2>
+          </div>
+          <div class="x-pts x-reveal">
+            <p><span class="x-tag x-tag--fact">事实</span>ADK 2.0 加入了图工作流（graph）、动态工作流（dynamic）和协作工作流（collaborative）。<a href="https://adk.dev/2.0/" target="_blank" rel="noopener">官方文档</a>写明 Python 版 2026-05-19 正式发布，Go 版 06-30，TypeScript 版 08-21。</p>
+            <p><span class="x-tag x-tag--claim">官方说法</span>7 月 1 日的<a href="https://developers.googleblog.com/en/why-we-built-adk-20" target="_blank" rel="noopener">博客</a>：如果 B 必须在 A 之后，就别等模型去“推理”下一步；把退款流程画成图后，示例里 token 从 5,152 降到 2,265（约 50%）、耗时从 7.2 秒降到 5.7 秒——但作者注明这是用模拟接口跑的“示意性”结果。图本身也是安全边界：模型被提示注入了，图里没有那条边就走不过去。</p>
+            <p><span class="x-tag x-tag--fact">事实</span><a href="https://adk.dev/graphs/routes/" target="_blank" rel="noopener">ADK 文档</a>里，loop 就是一条从后面节点指回前面节点的“回边”；一个环里至少要有一条带条件的边，而且框架不会自动限制循环次数，退出条件要你自己保证。</p>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="goog-graph.jpg" alt="Google Cloud 示意图：退款流程的边列表。开始后并行查订单、支付、历史三项，汇合后由规则路由决定自动批准、人工审核或拒绝，紫色节点才调用模型" loading="lazy" /></button>
+            <figcaption>整条退款流程写成一张“边列表”：三项查询并行，汇合后由规则路由；只有写回复邮件那一步才调用模型。<b>图：Google Cloud 2026-09-29</b>（<a href="https://cloud.google.com/blog/topics/developers-practitioners/graph-workflows-in-adk-everything-you-need-to-know" target="_blank" rel="noopener">原文</a>） <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+
+          <h3 class="x-title x-reveal" style="font-size: clamp(20px, 2.6vw, 24px)">一个通宵 11 小时的真实案例</h3>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">11 小时</span><p class="x-hint">无人值守 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>Gemini 4 Argon 在 Antigravity 里以 /goal 模式通宵优化 ADK Python 仓库：约 20.5 万行、近 800 个文件、近 1.7 万个单元测试。</p><p class="x-hint">Google 自报</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">6 → 2</span><p class="x-hint">提案与上线 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>提了 6 项优化（涉及 32 个文件），代码审查后只上线 2 项，4 项被拒：有的依赖库的私有属性，有的只在合成测试上有效。</p><p class="x-hint">Google 自报</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><span class="x-fig">≈40%</span><p class="x-hint">长会话准备时间下降 · 点一下翻面</p></span>
+                <span class="x-flip__b"><p>内存会话准备开销在长会话中下降约 40%，冷启动导入快 21%；158 轮完整运行从 65.6 秒降到 56.1 秒。</p><p class="x-hint">Google 自报，用其自写的留出基准</p></span>
+              </span>
+            </div>
+          </div>
+          <div class="x-pts x-reveal">
+            <p><span class="x-tag x-tag--fact">事实</span><a href="https://developers.googleblog.com/optimizing-a-200000-line-python-codebase-overnight-with-gemini-4-argon/" target="_blank" rel="noopener">10 月 13 日的文章</a>写了两轮对比：第一轮约 2 小时、没给仓库规范，它改动了公开接口的结构、只跑了 216 个附近测试；第二轮先把维护者的审查规范写进 .agents/skills，它开工前读了 12 份规范文件，结束前跑完全部 16,892 个测试。</p>
+            <p><span class="x-tag x-tag--claim">官方说法</span>分工是“智能体负责探索，维护者负责做减法”。</p>
+          </div>
+          <figure class="x-oai x-reveal">
+            <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="goog-subtract.jpg" alt="Google 示意图：通宵提出 6 项优化，2 项上线（聊天记录、启动速度），4 项被删；上线的共涉及 22 个文件和 17 个新测试" loading="lazy" /></button>
+            <figcaption>“智能体探索，维护者做减法”：6 项提案里 2 项上线（22 个文件、17 个新测试），4 项在审查中被删。<b>图：Google 2026-11-07</b>（<a href="https://codelabs.developers.google.com/harness-engineering-antigravity" target="_blank" rel="noopener">Antigravity Harness 工程实践课</a>，页面最后更新日期） <span class="x-oai__hint">· 点图放大</span></figcaption>
+          </figure>
+          <div class="cards x-reveal">
+            <div><h3>两难：审批疲劳 vs 全自动</h3><p>Antigravity 实践课（页面 2026-11-07 更新）点出两种失败：每条命令都点“批准”，人很快就不看直接盖章；全部自动放行，又挡不住一条幻觉出来的删库命令。它给的出路是沙盒 + 规则 + 用小模型做的“安全分类钩子”。</p></div>
+            <div><h3>失败一次，修一次 harness</h3><p>11 月 18 日的 <a href="https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops" target="_blank" rel="noopener">Google Cloud 文章</a>：运行失败或需要人介入时，连同代码一起修补 harness——加一个测试、在 AGENTS.md 加一行、在 skill 里加一条注释，下一轮就继承了这次教训。文中“每步 95% 正确、20 步只剩 36%”是作者明说的示意算术，不是基准测试。</p></div>
+            <div><h3>/teamwork：并行探索 + 证伪者</h3><p>11 月 13 日 <a href="https://www.research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/" target="_blank" rel="noopener">Google Research 博客</a>：多个智能体并行尝试，再由“证伪者”自动检验（如 Lean 4 证明检查器、未修改的测试套件）；每个智能体只拿到这一步需要的文件和工具，审查者在干净的上下文里复核。</p></div>
+          </div>
+        </section>
+
+        <section class="section" id="ch5" data-nav="5 工业落地">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 5 · In industry</p>
+            <h2 class="x-title">工业落地对照：一家支付公司，一位研究者</h2>
+          </div>
+          <div class="x-side x-reveal">
+            <div class="x-pts">
+              <h3 class="x-title" style="font-size: clamp(20px, 2.6vw, 24px)">Stripe “小黄人”（Minions）</h3>
+              <p><span class="x-tag x-tag--fact">事实</span><a href="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2" target="_blank" rel="noopener">2026 年 2 月 19 日 Part 2</a>（作者 Alistair Gray）：每周合并超过 1,300 个完全由 minion 生成的拉取请求，都经人工审核，不含人手写的代码。</p>
+              <p><span class="x-tag x-tag--fact">事实</span>它们由“蓝图”（blueprint）编排：一种用代码写的工作流，有的节点是确定性代码（跑 linter、推送代码，不调用模型），有的节点是智能体（实现任务、修 CI 失败）。CI 最多跑两轮：第一轮失败就把报错交回智能体再修一次，第二轮后无论结果都交还给人。</p>
+              <p><span class="x-tag x-tag--claim">官方说法</span>把模型“装进小盒子”能在全系统层面累积出可靠性；无限轮 CI 的边际收益递减。</p>
+            </div>
+            <figure class="x-oai x-oai--tall">
+              <button class="x-zoom" type="button" aria-label="放大查看图片"><img src="stripe-blueprint.jpg" alt="Stripe 示意图：蓝图示例，云朵形状是智能体节点（实现任务、修复 lint、修复 CI 失败），方框是确定性节点（运行 linter、推送分支等待 CI）" loading="lazy" /></button>
+              <figcaption>蓝图示例：方框是确定性代码，云朵是智能体。<b>图：Stripe 2026-02-19</b>（<a href="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2" target="_blank" rel="noopener">原文</a>） <span class="x-oai__hint">· 点图放大</span></figcaption>
+            </figure>
+          </div>
+          <aside class="aside x-reveal">
+            <h3>Karpathy 的 autoresearch：小规模的科研 loop</h3>
+            <p class="x-read"><span class="x-tag x-tag--fact">事实</span>2026 年 3 月 9 日，Andrej Karpathy 在 X 上报告：让 <a href="https://github.com/karpathy/autoresearch" target="_blank" rel="noopener">autoresearch</a>（每次改代码、训练 5 分钟、看验证损失、好就留差就退）自己调了约 2 天，找到约 20 项可叠加的改进，把 nanochat 排行榜上的“训练到 GPT-2 水平所需时间”从 2.02 小时降到 1.80 小时（约 11%）。<a href="https://venturebeat.com/technology/andrej-karpathys-new-open-source-autoresearch-lets-you-run-hundreds-of-ai" target="_blank" rel="noopener">VentureBeat（3-9）</a>和 <a href="https://fortune.com/2026/03/17/andrej-karpathy-loop-autonomous-ai-agents-future" target="_blank" rel="noopener">Fortune（3-17）</a>转述其约 700 次实验。<span class="x-tag x-tag--mine">我的解读</span>它之所以能自己跑，是因为有一个数字能自动判好坏（验证损失）和一个固定的时间预算；医学研究里很多问题恰恰缺这样的“裁判”。另有中文媒体报道为 276 次实验、29 项改进，与原帖口径不同，本页以原帖为准。</p>
+          </aside>
+          <p class="x-src x-reveal">另：近期 X 上有一篇<a href="https://x.com/mr_buzzoni/status/2083061585858158636" target="_blank" rel="noopener">引发讨论的帖子</a>把这些概念打包推广，本页不转述其内容，以上均以官方原文为准。</p>
+        </section>
+
+        <section class="section" id="ch6" data-nav="6 对医生的意义">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 6 · What it means</p>
+            <h2 class="x-title">五条共识，以及对医生和研究者意味着什么</h2>
+            <p class="head__sub x-sub">以下“共识”是本站对上面官方材料的归纳，属于<span class="x-tag x-tag--mine">我的解读</span>。</p>
+          </div>
+          <div class="cards x-reveal">
+            <div><h3>1. 先写验收标准</h3><p>/goal 的条件、Anthropic 的功能清单、Stripe 的 CI、Karpathy 的验证损失：能自动判对错，loop 才能自己转。</p></div>
+            <div><h3>2. 记忆写在磁盘上</h3><p>进度文件、git 记录、AGENTS.md、看板状态。模型每轮都“失忆”，交班本不能丢。</p></div>
+            <div><h3>3. 干活的和检查的分开</h3><p>评估模型、评估智能体、证伪者、人工审核——自己给自己打分总是偏高。</p></div>
+            <div><h3>4. 能确定的步骤交给代码</h3><p>Stripe 的确定性节点、Google 的图工作流：省 token、少出错，也更难被提示注入带偏。</p></div>
+            <div><h3>5. 设上限，留一道能说“不”的关卡</h3><p>轮次上限、CI 最多两轮、预算上限；最后一步仍由人签字，而且这个人要真的有权否决。</p></div>
+          </div>
+          <div class="x-scroll x-reveal">
+            <svg viewBox="0 0 980 180" role="img" aria-label="自绘示意：文献周报 loop。每周一触发，检索新文献，按纳入标准筛选，写摘要并附原文链接，自动核对引用，人工审阅签字后发布；核对不通过就退回重写，最多两次">
+              <path class="x-pipe-line x-pipe-line--long" d="M70 70 H910" fill="none" />
+              <path d="M742 52 C 700 28, 616 28, 574 52" fill="none" stroke="#c2512f" stroke-width="2" stroke-dasharray="6 6" />
+              <text class="x-pipe-s" x="658" y="18" text-anchor="middle" style="fill:#c2512f">核对不通过 → 退回重写（最多 2 次）</text>
+              <g><circle class="x-pipe-node" cx="70" cy="70" r="16" /><text class="x-pipe-n" x="70" y="75" text-anchor="middle">1</text><text class="x-pipe-t" x="70" y="112" text-anchor="middle">每周一触发</text><text class="x-pipe-s" x="70" y="132" text-anchor="middle">定时型</text></g>
+              <g><circle class="x-pipe-node" cx="238" cy="70" r="16" /><text class="x-pipe-n" x="238" y="75" text-anchor="middle">2</text><text class="x-pipe-t" x="238" y="112" text-anchor="middle">检索新文献</text><text class="x-pipe-s" x="238" y="132" text-anchor="middle">确定性代码</text></g>
+              <g><circle class="x-pipe-node" cx="406" cy="70" r="16" /><text class="x-pipe-n" x="406" y="75" text-anchor="middle">3</text><text class="x-pipe-t" x="406" y="112" text-anchor="middle">按纳入标准筛选</text><text class="x-pipe-s" x="406" y="132" text-anchor="middle">模型 + 规则</text></g>
+              <g><circle class="x-pipe-node" cx="574" cy="70" r="16" /><text class="x-pipe-n" x="574" y="75" text-anchor="middle">4</text><text class="x-pipe-t" x="574" y="112" text-anchor="middle">写摘要附原文链接</text><text class="x-pipe-s" x="574" y="132" text-anchor="middle">模型</text></g>
+              <g><circle class="x-pipe-node" cx="742" cy="70" r="16" /><text class="x-pipe-n" x="742" y="75" text-anchor="middle">5</text><text class="x-pipe-t" x="742" y="112" text-anchor="middle">自动核对引用</text><text class="x-pipe-s" x="742" y="132" text-anchor="middle">DOI/PMID 是否真实</text></g>
+              <g><circle class="x-pipe-node" cx="910" cy="70" r="16" style="stroke:#c2512f" /><text class="x-pipe-n" x="910" y="75" text-anchor="middle">6</text><text class="x-pipe-t" x="910" y="112" text-anchor="middle">人工签字发布</text><text class="x-pipe-s" x="910" y="132" text-anchor="middle">能说“不”的关卡</text></g>
+              <circle class="x-dot" r="5"><animateMotion dur="6s" repeatCount="indefinite" path="M70 70 H910" /></circle>
+            </svg>
+          </div>
+          <p class="x-cap">自绘示意：一个“文献周报”loop 的样子。每一步写明谁做主，停止条件是“引用全部核对通过 + 人签字”。</p>
+          <div class="pair x-reveal">
+            <div class="cards">
+              <div><h3>适合交给 loop 的</h3><p>文献周报、数据清洗（缺失值、单位、编码一致性检查）、统计结果复核（换一种方法重算，数对得上才过）、投稿格式检查。共同点：做完没做完能写成条件，错了也容易发现、能撤回。</p></div>
+              <div><h3>不适合无人值守的</h3><p>诊断、用药、手术决策这类临床判断：错误代价高、难撤回，也没有可靠的自动“裁判”。可以让 AI 准备材料、列出依据，但决定和签字必须是人。</p></div>
+            </div>
+          </div>
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">三个起步练习</h3>
+          </div>
+          <div class="x-steps x-reveal">
+            <div><h3>写一张“验收单”</h3><p>挑一件你每周都在做的重复活，写下三条可以客观核对的完成条件，例如“每篇文献都有可点开的 DOI”。写不出来，说明它还不适合交给 loop。</p></div>
+            <div><h3>建一本“交班本”</h3><p>在项目文件夹里放一份 progress.md：做到哪、下一步、遇到的坑。每次让 AI 开工前先读它、收工前更新它。</p></div>
+            <div><h3>画一张流程图</h3><p>把这件事画成 5～7 个方框，用三种颜色标出：代码能做的、需要模型想的、必须人签字的。先把代码能做的那几格自动化。</p></div>
+          </div>
+          <p class="x-related x-reveal">想系统地学？课件馆里有一份互动课件：<a href="../../lessons/loop-graph-playbookv2.2.html">《Loop 与 Graph：只签最后一步》</a>，用骨折手术的比喻讲清 loop 和 graph 的分工，可以和本期对照着看。</p>
+        </section>
+
+        <section class="section" id="ch7" data-nav="7 核查+小测">
+          <div class="head">
+            <p class="head__eyebrow x-eyebrow">Chapter 7 · Fact-check &amp; quiz</p>
+            <h2 class="x-title">核查台 + 小测</h2>
+            <p class="head__sub x-sub">本页每个数字都回到原文核对过。证据级别：官方 = 公司官方博客或文档；一手 = 当事人个人发布；二手 = 媒体转述；预印本 = 未经同行评审的论文。</p>
+          </div>
+          <div class="x-tbl-wrap x-reveal">
+            <table class="x-tbl">
+              <thead><tr><th>来源</th><th>机构</th><th>日期</th><th>证据级别</th><th>链接</th></tr></thead>
+              <tbody>
+                <tr><td>Effective harnesses for long-running agents</td><td>Anthropic</td><td>2025-11-26</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents" target="_blank" rel="noopener">anthropic.com</a></td></tr>
+                <tr><td>Harness engineering</td><td>OpenAI</td><td>2026-02-11</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://openai.com/index/harness-engineering/" target="_blank" rel="noopener">openai.com</a></td></tr>
+                <tr><td>Minions Part 2</td><td>Stripe</td><td>2026-02-19</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2" target="_blank" rel="noopener">stripe.dev</a></td></tr>
+                <tr><td>autoresearch 结果帖</td><td>Andrej Karpathy</td><td>2026-03-09</td><td><span class="x-lvl x-lvl--first">一手</span></td><td><a href="https://github.com/karpathy/autoresearch" target="_blank" rel="noopener">GitHub 项目</a></td></tr>
+                <tr><td>autoresearch 报道</td><td>VentureBeat / Fortune</td><td>2026-03-09 / 03-17</td><td><span class="x-lvl x-lvl--second">二手</span></td><td><a href="https://venturebeat.com/technology/andrej-karpathys-new-open-source-autoresearch-lets-you-run-hundreds-of-ai" target="_blank" rel="noopener">VentureBeat</a> · <a href="https://fortune.com/2026/03/17/andrej-karpathy-loop-autonomous-ai-agents-future" target="_blank" rel="noopener">Fortune</a></td></tr>
+                <tr><td>Harness design for long-running apps</td><td>Anthropic</td><td>2026-03-24</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://www.anthropic.com/engineering/harness-design-long-running-apps" target="_blank" rel="noopener">anthropic.com</a></td></tr>
+                <tr><td>Harnessing Claude's intelligence</td><td>Claude</td><td>2026-04-02</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://claude.com/blog/harnessing-claudes-intelligence" target="_blank" rel="noopener">claude.com</a></td></tr>
+                <tr><td>Scaling Managed Agents</td><td>Anthropic</td><td>2026-04-08</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://www.anthropic.com/engineering/managed-agents" target="_blank" rel="noopener">anthropic.com</a></td></tr>
+                <tr><td>Symphony</td><td>OpenAI</td><td>2026-04-27</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://openai.com/index/open-source-codex-orchestration-symphony/" target="_blank" rel="noopener">openai.com</a></td></tr>
+                <tr><td>ADK 2.0 文档（GA 日期）</td><td>Google</td><td>Python GA 2026-05-19</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://adk.dev/2.0/" target="_blank" rel="noopener">adk.dev</a> · <a href="https://adk.dev/graphs/routes/" target="_blank" rel="noopener">routes</a></td></tr>
+                <tr><td>Loop Engineering</td><td>Addy Osmani（个人博客）</td><td>2026-06-07</td><td><span class="x-lvl x-lvl--first">一手</span></td><td><a href="https://addyosmani.com/blog/loop-engineering" target="_blank" rel="noopener">addyosmani.com</a></td></tr>
+                <tr><td>Getting started with loops</td><td>Claude</td><td>2026-06-30</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://claude.com/resources/articles/getting-started-with-loops" target="_blank" rel="noopener">claude.com</a> · <a href="https://code.claude.com/docs/en/goal" target="_blank" rel="noopener">/goal 文档</a></td></tr>
+                <tr><td>Why we built ADK 2.0</td><td>Google</td><td>2026-07-01</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://developers.googleblog.com/en/why-we-built-adk-20" target="_blank" rel="noopener">googleblog.com</a></td></tr>
+                <tr><td>3 Years of Graph Engineering</td><td>LangChain</td><td>2026-07-22</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="http://langchain.com/blog/3-years-of-graph-engineering-with-langgraph" target="_blank" rel="noopener">langchain.com</a></td></tr>
+                <tr><td>Graph Engineering 综述</td><td>Feng 等 35 位作者</td><td>2026-08-21 / v2 08-26</td><td><span class="x-lvl x-lvl--pre">预印本</span></td><td><a href="https://arxiv.org/html/2608.21156v2" target="_blank" rel="noopener">arXiv 2608.21156</a></td></tr>
+                <tr><td>Graph Workflows in ADK</td><td>Google Cloud</td><td>2026-09-29</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://cloud.google.com/blog/topics/developers-practitioners/graph-workflows-in-adk-everything-you-need-to-know" target="_blank" rel="noopener">cloud.google.com</a></td></tr>
+                <tr><td>Gemini 4 Argon 通宵优化 ADK</td><td>Google</td><td>2026-10-13</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://developers.googleblog.com/optimizing-a-200000-line-python-codebase-overnight-with-gemini-4-argon/" target="_blank" rel="noopener">googleblog.com</a></td></tr>
+                <tr><td>Antigravity Harness 工程实践课</td><td>Google</td><td>2026-11-07（更新）</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://codelabs.developers.google.com/harness-engineering-antigravity" target="_blank" rel="noopener">codelabs</a></td></tr>
+                <tr><td>Antigravity /teamwork</td><td>Google Research</td><td>2026-11-13</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://www.research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/" target="_blank" rel="noopener">research.google</a></td></tr>
+                <tr><td>From Instructions to Loops</td><td>Google Cloud</td><td>2026-11-18</td><td><span class="x-lvl x-lvl--off">官方</span></td><td><a href="https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops" target="_blank" rel="noopener">cloud.google.com</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="x-flips x-reveal">
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“智能体已经能通宵自己写代码了”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--half">属实但要打折</span></p><p>OpenAI、Google 都报告了 6 小时以上的运行，但都是自报，且在测试齐全的代码库里；Google 的 6 项提案只上线了 2 项。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“图工作流省一半 token”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--care">需要谨慎</span></p><p>5,152→2,265 是 Google 用模拟接口跑的示意结果，原文自己注明“illustrative”，不能当成普遍规律。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“Graph engineering 是某公司提出的”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--care">不准确</span></p><p>没有单一起源：LangChain 说是社交媒体上流行起来的新名字，综述是预印本，Google 给的是工程定义。</p></span>
+              </span>
+            </div>
+            <div class="x-flip" role="button" tabindex="0" aria-pressed="false">
+              <span class="x-flip__in">
+                <span class="x-flip__f"><h3>“三角色 harness 比单智能体好”</h3><p class="x-hint">点一下看结论</p></span>
+                <span class="x-flip__b"><p><span class="x-stamp x-stamp--ok">属实，有代价</span></p><p>在 Anthropic 的例子里只有三角色版本的游戏能玩，但时间约 18 倍（20 分钟→6 小时）、花费 20 多倍（9→200 美元）。</p></span>
+              </span>
+            </div>
+          </div>
+          <div class="pair x-reveal">
+            <aside class="callout" aria-label="三问判断法">
+              <p class="callout__head">三问判断法</p>
+              <p class="callout__lead"><strong>谁测的？</strong> 跟谁比、什么条件？ 没说的是什么？</p>
+              <p class="fineprint">本页绝大部分效果数字来自公司自报，场景几乎都是软件开发。</p>
+            </aside>
+            <div class="aside">
+              <h3>课堂小测</h3>
+              <p class="fineprint">五道单选，点选项看反馈。</p>
+            </div>
+          </div>
+          <div class="cards x-reveal">
+            <div class="x-q">
+              <h3>1. “做完没做完由谁判断”主要属于哪一层？</h3>
+              <button type="button" data-fb="模型本身负责推理，但让它自己判断“完成”往往偏乐观。">模型本身</button>
+              <button type="button" data-right="1" data-fb="Loop 管一串运行：谁启动下一轮、什么时候停；/goal 就是把停止判断交给另一个评估模型。">Loop（停止条件）</button>
+              <button type="button" data-fb="Graph 管流程结构；循环在图里是一条回边，但停止条件仍要另外写清。">只靠画图</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>2. Anthropic 让长时任务不“失忆”的关键文件是？</h3>
+              <button type="button" data-fb="系统提示词每次都在，但记不住上一轮做到哪。">一份很长的系统提示词</button>
+              <button type="button" data-right="1" data-fb="初始化智能体写下 claude-progress.txt 和功能清单，每个新会话先读再干。">进度文件 + 功能清单</button>
+              <button type="button" data-fb="文中恰恰用 JSON 功能清单，因为模型不容易乱改。">一张 Excel 表</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>3. OpenAI 的 AGENTS.md 大约多长？</h3>
+              <button type="button" data-right="1" data-fb="约 100 行，只当目录用，详细内容放在 docs/ 里——“渐进式披露”。">约 100 行，只当目录</button>
+              <button type="button" data-fb="他们试过“一份巨型 AGENTS.md”，失败了。">上千行，写全所有规则</button>
+              <button type="button" data-fb="文件存在且被注入上下文，只是很短。">不需要这个文件</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>4. Stripe 的 minion 最多跑几轮 CI 就交还给人？</h3>
+              <button type="button" data-fb="不是无限轮，Stripe 认为边际收益递减。">直到通过为止</button>
+              <button type="button" data-right="1" data-fb="第一轮失败给一次修复机会，第二轮后交还人工。">两轮</button>
+              <button type="button" data-fb="本地还会先跑 linter，但完整 CI 不止一次。">零轮，直接交人</button>
+              <p class="x-fb"></p>
+            </div>
+            <div class="x-q">
+              <h3>5. 下面哪件事最不适合无人值守的 loop？</h3>
+              <button type="button" data-fb="每周检索、筛选、写摘要，停止条件可以写清楚，适合。">每周文献周报</button>
+              <button type="button" data-fb="缺失值、单位、编码检查能自动核对，适合。">数据清洗检查</button>
+              <button type="button" data-right="1" data-fb="错误代价高、难撤回、没有可靠的自动裁判，决定和签字必须是人。">给具体病人定治疗方案</button>
+              <p class="x-fb"></p>
+            </div>
+          </div>
+          <div class="head">
+            <h3 class="x-title" style="font-size: clamp(22px, 3vw, 28px)">编辑观点</h3>
+          </div>
+          <div class="x-read">
+            <p>三家公司用了三个不同的词，讲的其实是同一件事：模型越来越强，但“它干完的活怎么验收、它忘掉的事写在哪、哪一步必须有人点头”，这些仍然要人来设计。</p>
+            <p>对医学来说，最值得借鉴的不是“让 AI 通宵干活”，而是这套工程纪律本身：先写验收单，再留交班本，最后保留一道真正能说“不”的签字关卡。</p>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p>本页为前沿速递教学用解读；效果数字除特别注明外均为各公司自报，场景以软件开发为主，不同公司的测试条件不可直接横比。插图来自 Anthropic/Claude、OpenAI、Google、Stripe 官方页面，版权归原公司，仅作教学引用；首屏图与文献周报流程为本站自绘示意。信息截至 2026 年 12 月 3 日。</p>
+        <nav aria-label="原始出处">
+          <a href="https://claude.com/resources/articles/getting-started-with-loops" target="_blank" rel="noopener">Claude：Getting started with loops</a>
+          <a href="https://www.anthropic.com/engineering/harness-design-long-running-apps" target="_blank" rel="noopener">Anthropic：Harness design</a>
+          <a href="https://openai.com/index/harness-engineering/" target="_blank" rel="noopener">OpenAI：Harness engineering</a>
+          <a href="https://cloud.google.com/blog/topics/developers-practitioners/graph-workflows-in-adk-everything-you-need-to-know" target="_blank" rel="noopener">Google Cloud：Graph Workflows in ADK</a>
+          <a href="../../lessons/loop-graph-playbookv2.2.html">课件馆《Loop 与 Graph》</a>
+        </nav>
+      </footer>
+    </div>
+    <script src="hark.js"></script>
+    <script>
+      (function () {
+        var items = document.querySelectorAll(".x-reveal");
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduce || !("IntersectionObserver" in window)) {
+          items.forEach(function (el) { el.classList.add("in"); });
+        } else {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+            });
+          }, { rootMargin: "0px 0px -10% 0px", threshold: 0.15 });
+          items.forEach(function (el) { io.observe(el); });
+        }
+        document.querySelectorAll(".x-flip").forEach(function (btn) {
+          var flip = function () {
+            var on = btn.classList.toggle("is-flipped");
+            btn.setAttribute("aria-pressed", on ? "true" : "false");
+          };
+          btn.addEventListener("click", flip);
+          btn.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); }
+          });
+        });
+        document.querySelectorAll(".x-oai .x-zoom").forEach(function (b) {
+          var fig = b.closest(".x-oai");
+          b.addEventListener("click", function () {
+            var open = fig.classList.toggle("is-open");
+            document.body.classList.toggle("x-locked", open);
+            b.setAttribute("aria-label", open ? "关闭大图" : "放大查看图片");
+          });
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key !== "Escape") return;
+          var o = document.querySelector(".x-oai.is-open");
+          if (o) { o.classList.remove("is-open"); document.body.classList.remove("x-locked"); o.querySelector(".x-zoom").setAttribute("aria-label", "放大查看图片"); }
+        });
+        document.querySelectorAll(".x-q").forEach(function (q) {
+          var fb = q.querySelector(".x-fb");
+          q.querySelectorAll("button").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var right = b.dataset.right === "1";
+              q.querySelectorAll("button").forEach(function (o) { o.classList.remove("is-right", "is-wrong"); });
+              b.classList.add(right ? "is-right" : "is-wrong");
+              fb.textContent = (right ? "答对了：" : "再想想：") + b.dataset.fb;
+            });
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
