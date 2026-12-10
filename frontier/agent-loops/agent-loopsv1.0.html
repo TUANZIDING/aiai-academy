@@ -158,7 +158,7 @@
       .x-pipe-line--long { stroke-dasharray: 900; stroke-dashoffset: 900; }
       .in .x-pipe-line--long { stroke-dashoffset: 0; }
       @media (prefers-reduced-motion: reduce) { .x-pipe-line--long { stroke-dashoffset: 0; } }
-      @media (max-width: 760px) { .hero__img { object-position: 0% 50% !important; } }
+      @media (max-width: 760px) { .hero { display: flex !important; flex-direction: column !important; min-height: 0 !important; } .hero::before, .hero::after { display: none !important; } .hero__img { position: relative !important; inset: auto !important; order: -1; width: 100% !important; height: auto !important; aspect-ratio: 1 / 1; object-fit: cover !important; object-position: 97% 50% !important; opacity: 1 !important; } .hero__copy { position: relative !important; } }
       .x-related a { color: var(--x-teal-ink); font-weight: var(--weight-medium); }
     </style>
   </head>
