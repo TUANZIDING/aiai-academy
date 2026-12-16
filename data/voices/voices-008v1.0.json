@@ -1,0 +1,1431 @@
+{
+  "schema": "aiai-voices/1.0",
+  "no": "AI VOICES 008",
+  "num": 8,
+  "version": "1.0.0",
+  "verifiedAt": "2026-12-16",
+  "publishedAt": null,
+  "speaker": {
+    "name": "Reid Hoffman",
+    "zh": "里德·霍夫曼",
+    "role": {
+      "zh": "LinkedIn 联合创始人、Greylock 合伙人，AI 新药公司 Manas AI 联合创始人；对谈主持人 Erik Torenberg、Josh Elman（a16z）",
+      "en": ""
+    }
+  },
+  "talk": {
+    "title": "a16z · Reid Hoffman on How AI Will Reach the Rest of the Economy",
+    "event": "The a16z Show 播客 · 主持人 Erik Torenberg、Josh Elman",
+    "deliveredOn": "2026-12-14",
+    "uploadedOn": "2026-12-14",
+    "duration": "2 段剪辑，共约 3 分 51 秒（原节目 59 分 49 秒）"
+  },
+  "video": {
+    "provider": "hls",
+    "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+    "channel": "a16z",
+    "channelUrl": "https://www.youtube.com/@a16z",
+    "official": false,
+    "hlsLib": "../assets/hlsv1.5.17.min.js",
+    "parts": [
+      {
+        "id": "p1",
+        "src": "../media/v/voices-008-p1/index.m3u8",
+        "poster": "../media/v/voices-008-p1/poster.webp",
+        "dur": 160.74
+      },
+      {
+        "id": "p2",
+        "src": "../media/v/voices-008-p2/index.m3u8",
+        "poster": "../media/v/voices-008-p2/poster.webp",
+        "dur": 70.4
+      }
+    ],
+    "playNote": {
+      "zh": "画面底部已内嵌中英字幕（aiai 学院制作）。右侧文稿与原声逐句同步：点任一句即可跳转、可循环本句；盲听时请只看视频、收起文稿。"
+    },
+    "credit": {
+      "zh": "视频片段剪辑自 a16z 于 2026-12-14 发布的 The a16z Show 节目（Reid Hoffman 访谈，主持 Erik Torenberg、Josh Elman）；画面字幕为 aiai 学院制作。aiai 学院仅作非商业学习预览，版权归原节目所有。"
+    },
+    "thumb": "../assets/voices/voices008-coverv1.0.webp",
+    "thumbFallback": "../assets/voices/voices008-coverv1.0.webp"
+  },
+  "question": {
+    "zh": "AI 会取代医学科学家吗？",
+    "en": "Will AI replace the scientist in drug discovery?"
+  },
+  "background": {
+    "zh": "LinkedIn 联合创始人 Reid Hoffman 谈他为什么要和肿瘤学家 Siddhartha Mukherjee 一起创办 AI 新药公司 Manas AI，以及为什么“生物比软件慢”。我们逐句听原声，再把每个说法放回证据里核对。",
+    "en": ""
+  },
+  "goals": [],
+  "transcriptNote": {
+    "zh": "英文为原声逐句转写（faster-whisper 语音识别，对照 YouTube 官方字幕与 uListen 文稿人工校对）；中文为课程翻译。时间轴按词级时间戳对齐，误差约 ±0.3 秒；口语中的停顿与重复做了少量删减。方括号 [ ] 内是为通顺补出的词。“Manas”在部分自动字幕中误作“Manus”，已按公司官方名称更正。",
+    "en": "English: speech recognition checked against YouTube captions and the uListen transcript. Chinese: course translation."
+  },
+  "segments": [
+    {
+      "id": "A",
+      "short": "片段1",
+      "part": "p1",
+      "title": {
+        "zh": "片段 1 · 为什么要做 Manas：AI 原生的新药研发",
+        "en": ""
+      },
+      "start": 0,
+      "end": 160.7,
+      "sentences": [
+        {
+          "id": "A001",
+          "start": 0.0,
+          "end": 6.99,
+          "en": "And so that's similar to, I think, a lot of the other kinds of work and also the industry transformation.",
+          "zh": "我觉得很多其他类型的工作、乃至整个行业的转型，也是同样的道理。"
+        },
+        {
+          "id": "A002",
+          "start": 6.99,
+          "end": 20.97,
+          "en": "So why Manas was… look, the organization of the pharma companies is around: we hire some of the brightest, you know, PhDs who sit around labs and go, “Eureka, I have an idea.”",
+          "zh": "那为什么要做 Manas？你看，药企的组织方式是：我们招一批最聪明的博士，他们待在实验室里，然后某天喊一声“尤里卡，我有个想法！”"
+        },
+        {
+          "id": "A003",
+          "start": 20.97,
+          "end": 23.33,
+          "en": "Super smart people, very useful.",
+          "zh": "都是非常聪明的人，也非常有用。"
+        },
+        {
+          "id": "A004",
+          "start": 23.33,
+          "end": 29.39,
+          "en": "But if you say the process is going to be reinvented from the beginning using AI, it's AI native,",
+          "zh": "但如果你说，这整个流程要从头开始用 AI 重新发明——也就是“AI 原生”——"
+        },
+        {
+          "id": "A005",
+          "start": 29.39,
+          "end": 43.98,
+          "en": "and it's AI native in everything from target discovery to molecule proposal to molecule evaluation before you get to biological things, to accelerating what you're doing in analysis and trials.",
+          "zh": "从靶点发现、提出候选分子、在进入生物学实验之前先评估分子，一直到加速数据分析和临床试验，每一环都是 AI 原生的，"
+        },
+        {
+          "id": "A006",
+          "start": 43.98,
+          "end": 47.05,
+          "en": "That's a reinvention of the whole process.",
+          "zh": "那就是对整个流程的重新发明。"
+        },
+        {
+          "id": "A007",
+          "start": 47.05,
+          "end": 58.17,
+          "en": "And someone who's, for example, a 40-year-old or a 50-year-old PhD biochemist goes, “Well, no, no, these are my skills, and I do it so much better than that AI.”",
+          "zh": "而一位四五十岁、有博士学位的生物化学家可能会说：“不不不，这是我的专业技能，我做得比那个 AI 好多了。”"
+        },
+        {
+          "id": "A008",
+          "start": 58.17,
+          "end": 60.75,
+          "en": "And it's like, yes, there is that thing you do better.",
+          "zh": "没错，确实有些事你做得更好。"
+        },
+        {
+          "id": "A009",
+          "start": 60.75,
+          "end": 73.59,
+          "en": "But the same reason, like with coding assistants, you can go, okay, yes, if I spent three weeks at it, I can make this piece of code better than the coding agent.",
+          "zh": "但道理和编程助手一样：你可以说，好吧，如果我花三周时间，我能把这段代码写得比编程智能体更好。"
+        },
+        {
+          "id": "A010",
+          "start": 73.59,
+          "end": 79.99,
+          "en": "Question is, the coding agent can generate it in 10 minutes, and then in the next 30 minutes you can make it better the way you could [in] three weeks.",
+          "zh": "问题是，编程智能体 10 分钟就能生成它，接下来 30 分钟里，你就能把它改到你原本要花三周才能达到的水平。"
+        },
+        {
+          "id": "A011",
+          "start": 79.99,
+          "end": 82.95,
+          "en": "That's the kind of AI-native reinvention.",
+          "zh": "这就是我说的 AI 原生式的重新发明。"
+        },
+        {
+          "id": "A012",
+          "start": 82.95,
+          "end": 91.51,
+          "en": "It doesn't mean replacement of humans, because, for example, I still think there's a role… you know, we have biochemists and Sid Mukherjee and so forth.",
+          "zh": "这并不意味着取代人。比如，我仍然认为人有自己的角色——我们公司就有生物化学家，还有悉达多·穆克吉等人。"
+        },
+        {
+          "id": "A013",
+          "start": 91.51,
+          "end": 97.25,
+          "en": "But it's sometimes what goes by taste, which is a weird name, judgment, metacognition.",
+          "zh": "但人的价值在于有时被称为“品味”的东西——这名字有点怪——也就是判断力、元认知。"
+        },
+        {
+          "id": "A014",
+          "start": 97.25,
+          "end": 107.53,
+          "en": "Like, no, no: how do I use that to get much more interesting, intelligent prospects, hypotheses quicker, evaluate them quicker, and make that cycle run quicker?",
+          "zh": "也就是：我怎样用 AI 更快地得到更有意思、更聪明的候选方向和假设，更快地评估它们，让整个循环转得更快？"
+        },
+        {
+          "id": "A015",
+          "start": 107.53,
+          "end": 112.05,
+          "en": "And that's… it's not replacement, but it's a transformation of the entire process.",
+          "zh": "所以，这不是取代，而是整个流程的转型。"
+        },
+        {
+          "id": "A016",
+          "start": 112.05,
+          "end": 120.88,
+          "en": "Josh Elman: And so in building Manas, rather than trying to go convince drug discovery companies and the existing pharma companies, are you kind of trying to show them a new way?",
+          "zh": "乔希·埃尔曼：那么在创办 Manas 时，你不是去说服药物研发公司和现有药企，而是想给他们示范一条新路？"
+        },
+        {
+          "id": "A017",
+          "start": 120.88,
+          "end": 127.94,
+          "en": "Do you build tools for them, or are you trying to actually go all the way through to discover the drugs and, you know, to discover the treatments and everything?",
+          "zh": "你们是给他们做工具，还是想一路做到底，自己去发现药物、发现治疗方法？"
+        },
+        {
+          "id": "A018",
+          "start": 127.94,
+          "end": 134.02,
+          "en": "Reid Hoffman: Well, I would be delighted for all of… because this is like, we just want the right outputs for humanity.",
+          "zh": "里德·霍夫曼：我很乐意看到——因为说到底，我们只想要对人类有益的结果。"
+        },
+        {
+          "id": "A019",
+          "start": 134.02,
+          "end": 139.41,
+          "en": "I would be delighted for all the pharma companies to reinvent themselves as AI-native companies.",
+          "zh": "我会很高兴看到所有药企都把自己重塑成 AI 原生公司。"
+        },
+        {
+          "id": "A020",
+          "start": 139.41,
+          "end": 145.85,
+          "en": "The problem, as you guys both know: when you go, “Here's a tool,” people go, “Well, I do it this way, and I ignore your tool.”",
+          "zh": "问题是，你们俩都知道：当你说“这是个工具”，人们会说“我习惯这么做”，然后就不理你的工具。"
+        },
+        {
+          "id": "A021",
+          "start": 145.85,
+          "end": 147.41,
+          "en": "And then nothing happens.",
+          "zh": "然后什么都没改变。"
+        },
+        {
+          "id": "A022",
+          "start": 147.41,
+          "end": 157.41,
+          "en": "So rebuilding the stuff where you go, “No, no, we're going to start using it. We're going to start making prospective molecules ourselves,” is, I think, the key way to do it.",
+          "zh": "所以自己从头重建——“不，我们自己来用，我们自己来做候选分子”——我认为这才是关键做法。"
+        },
+        {
+          "id": "A023",
+          "start": 157.41,
+          "end": 160.7,
+          "en": "And once they start seeing that, they may reinvent their processes.",
+          "zh": "等他们看到成果，或许就会重塑自己的流程。"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "short": "片段2",
+      "part": "p2",
+      "title": {
+        "zh": "片段 2 · 比特快、原子慢：为什么医学不会三个月就突破",
+        "en": ""
+      },
+      "start": 0,
+      "end": 70.35,
+      "sentences": [
+        {
+          "id": "B001",
+          "start": 0.0,
+          "end": 5.39,
+          "en": "And so that's part of the reason why I tend to be a little bit more cautionary.",
+          "zh": "这也是我往往更谨慎一些的部分原因。"
+        },
+        {
+          "id": "B002",
+          "start": 5.39,
+          "end": 10.15,
+          "en": "Like, you can kind of look, you know: bits, kind of bio bits, atoms.",
+          "zh": "你可以这样看：比特（纯数字世界）、生物比特、原子（物理世界）。"
+        },
+        {
+          "id": "B003",
+          "start": 10.15,
+          "end": 13.09,
+          "en": "I tend to be more cautionary when it gets to the atoms.",
+          "zh": "一到“原子”层面，我就更谨慎。"
+        },
+        {
+          "id": "B004",
+          "start": 13.09,
+          "end": 15.1,
+          "en": "And even bio bits, a little bit more careful.",
+          "zh": "即便是生物比特，也要更小心一些。"
+        },
+        {
+          "id": "B005",
+          "start": 15.1,
+          "end": 21.76,
+          "en": "Even having, you know, co-founded Manas AI: look, with bio you have clinical trials, you have a whole bunch of things.",
+          "zh": "虽然我联合创办了 Manas AI，但你看，生物领域有临床试验，还有一大堆别的环节。"
+        },
+        {
+          "id": "B006",
+          "start": 21.76,
+          "end": 29.71,
+          "en": "So yes, you can kind of extend the quick cycle time, the quick evolution and capability you get from bits into bio.",
+          "zh": "所以没错，你可以把数字世界里快速迭代、快速进化的能力延伸到生物领域。"
+        },
+        {
+          "id": "B007",
+          "start": 29.71,
+          "end": 31.27,
+          "en": "That's why I co-founded it.",
+          "zh": "这正是我联合创办它的原因。"
+        },
+        {
+          "id": "B008",
+          "start": 31.27,
+          "end": 35.57,
+          "en": "But it doesn't mean that, like, “Oh yeah, the cure to leukemia, it's here in three months,” right?",
+          "zh": "但这不意味着：“噢，白血病的治愈方法三个月就来了”，对吧？"
+        },
+        {
+          "id": "B009",
+          "start": 35.57,
+          "end": 42.21,
+          "en": "Because there's a whole bunch of things that, as you begin to work through our physical world, are challenging.",
+          "zh": "因为当你开始在真实的物理世界里推进时，有一大堆事情都很难。"
+        },
+        {
+          "id": "B010",
+          "start": 42.21,
+          "end": 52.29,
+          "en": "And it's one of the reasons why, despite the fact that everyone tends to go, “Okay, brains and bits done, now it's only just robotics,” it's like, no, no, no, no, no, there's a lot here that's still going.",
+          "zh": "这也是为什么，尽管大家都说“大脑和比特搞定了，现在只剩机器人了”，我会说：不不不，这里还有很多事情在进行中。"
+        },
+        {
+          "id": "B011",
+          "start": 52.29,
+          "end": 58.59,
+          "en": "Robots will come, but look at how long it's taken to do autonomous vehicles, right?",
+          "zh": "机器人会来，但看看自动驾驶花了多长时间，对吧？"
+        },
+        {
+          "id": "B012",
+          "start": 58.59,
+          "end": 62.27,
+          "en": "And autonomous vehicles are a very specific case of robot.",
+          "zh": "而自动驾驶只是机器人里一个非常特定的例子。"
+        },
+        {
+          "id": "B013",
+          "start": 62.27,
+          "end": 70.35,
+          "en": "And so if you say, well, robots everywhere in the streets, I guarantee you that's a number of years in the future.",
+          "zh": "所以如果你说满街都是机器人，我向你保证，那还要好些年。"
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "008-e0",
+      "phrase": "AI native",
+      "zh": "AI 原生：从一开始就围绕 AI 设计流程，而不是给旧流程加个工具",
+      "sid": "A004",
+      "at": {
+        "t": 23.33,
+        "label": "片段1 0:23"
+      },
+      "snippet": "But if you say the process is going to be reinvented from the beginning using AI, it's AI native,",
+      "keys": [
+        "native 原生的",
+        "reinvent 重新发明"
+      ],
+      "collocations": [
+        "an AI-native company",
+        "reinvented from the beginning"
+      ],
+      "context": {
+        "zh": "他用它区分“在旧流程里用 AI”与“围绕 AI 重建整条流程”。",
+        "en": ""
+      },
+      "example": {
+        "en": "Our lab is trying to make literature screening AI-native, not just AI-assisted.",
+        "zh": "我们实验室想让文献筛选变成“AI 原生”，而不只是“AI 辅助”。"
+      }
+    },
+    {
+      "id": "008-e1",
+      "phrase": "target discovery",
+      "zh": "靶点发现：找出药物应该作用的分子（如某个蛋白）",
+      "sid": "A005",
+      "at": {
+        "t": 29.39,
+        "label": "片段1 0:29"
+      },
+      "snippet": "and it's AI native in everything from target discovery to molecule proposal to molecule evaluation before you get to biological things, to accelerating what you're doing in analysis and trials.",
+      "keys": [
+        "target 靶点",
+        "discovery 发现"
+      ],
+      "collocations": [
+        "from target discovery to molecule proposal",
+        "a novel target"
+      ],
+      "context": {
+        "zh": "他列出 AI 原生流程的第一环。",
+        "en": ""
+      },
+      "example": {
+        "en": "AI helped with target discovery, but we still had to validate it in patient samples.",
+        "zh": "AI 帮我们做了靶点发现，但仍需在患者样本中验证。"
+      }
+    },
+    {
+      "id": "008-e2",
+      "phrase": "taste, judgment, metacognition",
+      "zh": "品味、判断力、元认知：知道什么问题值得做、怎样评估自己的思考",
+      "sid": "A013",
+      "at": {
+        "t": 91.51,
+        "label": "片段1 1:31"
+      },
+      "snippet": "But it's sometimes what goes by taste, which is a weird name, judgment, metacognition.",
+      "keys": [
+        "metacognition 元认知",
+        "judgment 判断力"
+      ],
+      "collocations": [
+        "what goes by taste",
+        "use judgment to pick hypotheses"
+      ],
+      "context": {
+        "zh": "他认为这是 AI 时代人的核心价值。",
+        "en": ""
+      },
+      "example": {
+        "en": "AI can draft the protocol, but choosing the right endpoint still takes clinical judgment.",
+        "zh": "AI 可以起草方案，但选对终点指标仍需要临床判断。"
+      }
+    },
+    {
+      "id": "008-e3",
+      "phrase": "make that cycle run quicker",
+      "zh": "让循环转得更快：缩短“提出假设—评估—修正”的周期",
+      "sid": "A014",
+      "at": {
+        "t": 97.25,
+        "label": "片段1 1:37"
+      },
+      "snippet": "Like, no, no: how do I use that to get much more interesting, intelligent prospects, hypotheses quicker, evaluate them quicker, and make that cycle run quicker?",
+      "keys": [
+        "cycle 循环、周期",
+        "quicker 更快"
+      ],
+      "collocations": [
+        "shorten the cycle time",
+        "evaluate them quicker"
+      ],
+      "context": {
+        "zh": "他描述 AI 加人的工作方式：不是一步到位，而是快速迭代。",
+        "en": ""
+      },
+      "example": {
+        "en": "We use AI to make the hypothesis–test cycle run quicker.",
+        "zh": "我们用 AI 让“假设—检验”循环转得更快。"
+      }
+    },
+    {
+      "id": "008-e4",
+      "phrase": "cautionary",
+      "zh": "谨慎的、警示性的",
+      "sid": "B001",
+      "at": {
+        "t": 0.0,
+        "label": "片段2 0:00"
+      },
+      "snippet": "And so that's part of the reason why I tend to be a little bit more cautionary.",
+      "keys": [
+        "cautionary 谨慎的"
+      ],
+      "collocations": [
+        "be more cautionary when it gets to the atoms",
+        "a cautionary tale"
+      ],
+      "context": {
+        "zh": "他说一旦进入物理/生物世界，他就更谨慎。",
+        "en": ""
+      },
+      "example": {
+        "en": "I'm more cautionary about AI claims once they reach the bedside.",
+        "zh": "一旦 AI 的说法走到床旁，我就更谨慎。"
+      }
+    },
+    {
+      "id": "008-e5",
+      "phrase": "it's not replacement, but a transformation",
+      "zh": "不是取代，而是转型",
+      "sid": "A015",
+      "at": {
+        "t": 107.53,
+        "label": "片段1 1:47"
+      },
+      "snippet": "And that's… it's not replacement, but it's a transformation of the entire process.",
+      "keys": [
+        "replacement 取代",
+        "transformation 转型"
+      ],
+      "collocations": [
+        "it's not X, but Y",
+        "a transformation of the entire process"
+      ],
+      "context": {
+        "zh": "整段对话的核心句式，适合用来概括你对 AI 的立场。",
+        "en": ""
+      },
+      "example": {
+        "en": "For doctors, AI is not replacement but a transformation of how we work.",
+        "zh": "对医生来说，AI 不是取代，而是工作方式的转型。"
+      }
+    }
+  ],
+  "ideas": [
+    {
+      "id": "i1",
+      "front": {
+        "zh": "AI 原生 = 重做整条流程，而不是给旧流程加工具",
+        "en": "AI-native means rebuilding the whole process."
+      },
+      "label": "speaker",
+      "quoteLabel": "他说：",
+      "quote": {
+        "en": "That's a reinvention of the whole process.",
+        "zh": "那就是对整个流程的重新发明。"
+      },
+      "meaning": {
+        "zh": "他把新药研发拆成靶点发现、提出分子、生物实验前的计算评估、分析与临床试验，主张每一环都围绕 AI 重建。已有个案支持“前端可以由 AI 完成”：rentosertib 的靶点和分子都来自生成式 AI，并完成了 2a 期随机试验。但“整条流程 AI 原生能提高最终获批率”还没有证据。",
+        "en": ""
+      },
+      "example": {
+        "zh": "读一篇“AI 设计新药”的新闻时，先问：AI 用在了哪一环？到了临床哪一期？有没有随机对照数据？",
+        "en": ""
+      },
+      "at": {
+        "sid": "A006",
+        "t": 43.98,
+        "label": "片段1 0:43"
+      }
+    },
+    {
+      "id": "i2",
+      "front": {
+        "zh": "人负责判断，AI 负责加速循环",
+        "en": "Humans judge; AI speeds up the loop."
+      },
+      "label": "analysis",
+      "quoteLabel": "他说：",
+      "quote": {
+        "en": "It's sometimes what goes by taste, which is a weird name, judgment, metacognition.",
+        "zh": "人的价值在于“品味”——也就是判断力、元认知。"
+      },
+      "meaning": {
+        "zh": "“10 分钟出草稿、30 分钟改到三周水平”是他的个人经验，不是测量结果。资深开发者的随机试验显示，人对 AI 提速的“感觉”可能与实际相反。真正稳定的结论是分工：AI 扩大候选和草稿，人决定哪个值得做、哪个可信。",
+        "en": ""
+      },
+      "example": {
+        "zh": "用 AI 写统计代码：AI 出第一版，你负责检查变量定义、缺失值处理和结果是否合乎临床常识。",
+        "en": ""
+      },
+      "at": {
+        "sid": "A013",
+        "t": 91.51,
+        "label": "片段1 1:31"
+      }
+    },
+    {
+      "id": "i3",
+      "front": {
+        "zh": "比特快，原子慢：临床试验仍是瓶颈",
+        "en": "Bits move fast; atoms and trials do not."
+      },
+      "label": "speaker",
+      "quoteLabel": "他说：",
+      "quote": {
+        "en": "But it doesn't mean that, like, “Oh yeah, the cure to leukemia, it's here in three months,” right?",
+        "zh": "但这不意味着白血病的治愈方法三个月就来了。"
+      },
+      "meaning": {
+        "zh": "他自己给 AI 新药设了边界：前端可以快，进入人体就要走临床试验和监管。进入 I 期的候选药物约九成最终失败；Mukherjee 2026 年 11 月也说，AI 节省的是前端，没有改变试验成本和“监管时钟”。",
+        "en": ""
+      },
+      "example": {
+        "zh": "向患者解释“AI 新药”时：可以说研发前端变快了，但一个药是否有效、安全，仍要看临床试验结果。",
+        "en": ""
+      },
+      "at": {
+        "sid": "B008",
+        "t": 31.27,
+        "label": "片段2 0:31"
+      }
+    }
+  ],
+  "labels": {
+    "speaker": {
+      "zh": "讲者原意",
+      "en": "Speaker’s view"
+    },
+    "analysis": {
+      "zh": "课程分析",
+      "en": "Our analysis"
+    },
+    "open": {
+      "zh": "尚无共识",
+      "en": "No consensus"
+    }
+  },
+  "claims": [
+    {
+      "said": {
+        "en": "and it's AI native in everything from target discovery to molecule proposal to molecule evaluation before you get to biological things, to accelerating what you're doing in analysis and trials.",
+        "zh": "AI 原生覆盖从靶点到临床试验的每一环"
+      },
+      "at": {
+        "sid": "A005",
+        "t": 29.39,
+        "label": "片段1 0:29"
+      },
+      "kind": {
+        "zh": "讲者的商业主张，部分环节已有个案证据。"
+      },
+      "support": {
+        "zh": "rentosertib：AI 发现的新靶点 TNIK + AI 生成的分子，2a 期 71 名 IPF 患者，12 周，60 mg 组 FVC +98.4 mL vs 安慰剂 −20.3 mL。"
+      },
+      "counter": {
+        "zh": "样本小、疗程短，作者自己说需要更大更长的试验；个案不能代表整个领域。"
+      },
+      "judge": {
+        "zh": "读作“前端由 AI 完成已经可行”，不是“AI 新药更有效”。"
+      },
+      "evidence": [
+        {
+          "zh": "Xu 2025 Nat Med：2a 期随机试验。",
+          "src": "rentosertib"
+        }
+      ]
+    },
+    {
+      "said": {
+        "en": "Question is, the coding agent can generate it in 10 minutes, and then in the next 30 minutes you can make it better the way you could [in] three weeks.",
+        "zh": "编程智能体 10 分钟生成，人 30 分钟改到三周的水平"
+      },
+      "at": {
+        "sid": "A010",
+        "t": 73.59,
+        "label": "片段1 1:13"
+      },
+      "kind": {
+        "zh": "个人经验与类比，不是测量结果。"
+      },
+      "support": {
+        "zh": "Copilot 对照实验：指定的简单任务快 55.8%；METR 2026：2025 年末的工具可能已带来加速。"
+      },
+      "counter": {
+        "zh": "METR 2025 随机试验：资深开发者在自己熟悉的大型项目上用 AI 反而慢 19%，而他们自己以为快了 20%。"
+      },
+      "judge": {
+        "zh": "提速幅度取决于任务和人；“感觉更快”需要计时验证。"
+      },
+      "evidence": [
+        {
+          "zh": "Peng 2023：快 55.8%。",
+          "src": "peng"
+        },
+        {
+          "zh": "Becker 2025：慢 19%（95% CI +2% 至 +39%）。",
+          "src": "metr25"
+        }
+      ]
+    },
+    {
+      "said": {
+        "en": "Even having, you know, co-founded Manas AI: look, with bio you have clinical trials, you have a whole bunch of things.",
+        "zh": "生物领域有临床试验，不能像软件一样快"
+      },
+      "at": {
+        "sid": "B005",
+        "t": 15.1,
+        "label": "片段2 0:15"
+      },
+      "kind": {
+        "zh": "与证据一致的事实性判断。"
+      },
+      "support": {
+        "zh": "约 90% 进入临床的候选药物最终失败；AI 发现分子 II 期成功率约 40%，与历史均值相当。"
+      },
+      "counter": {
+        "zh": "监管也在变：FDA 2025 年起鼓励用 AI 计算模型等替代部分动物试验（先从单抗开始）。"
+      },
+      "judge": {
+        "zh": "AI 能缩短前端、提高“像药”的比例，但疗效仍要在人身上证明。"
+      },
+      "evidence": [
+        {
+          "zh": "Sun 2022：临床开发失败率约 90%。",
+          "src": "sun"
+        },
+        {
+          "zh": "Jayatunga 2024：I 期 80–90%，II 期约 40%。",
+          "src": "jayatunga"
+        }
+      ]
+    }
+  ],
+  "debate": {
+    "q": {
+      "zh": "医生研究者该怎样对待 AI：先当“草稿机”，还是从一开始就按“AI 原生”重建自己的研究流程？",
+      "en": ""
+    },
+    "pro": {
+      "zh": "先当草稿机：每一步自己核对，风险小，适合起步。",
+      "en": "Start with AI as a draft machine: lower risk."
+    },
+    "con": {
+      "zh": "直接按 AI 原生重建：只加工具，老习惯会让工具闲置——这正是他说的“人们会忽略你的工具”。",
+      "en": "Rebuild AI-native: bolt-on tools get ignored."
+    }
+  },
+  "reflect": {
+    "english": {
+      "prompt": {
+        "zh": "用两三句英语说明：在你的科研或临床工作里，哪一步最适合先交给 AI，哪一步必须由你判断？",
+        "en": "Which step of your work would you hand to AI first, and which step must stay with your judgment?"
+      },
+      "starters": [
+        "The first step I would hand to AI is …",
+        "But I will still judge … myself, because …",
+        "I will check the AI's work by …"
+      ]
+    },
+    "prompt": {
+      "title": {
+        "zh": "继续和 AI 练英语",
+        "en": ""
+      },
+      "text": "Act as my English tutor. I studied a December 2026 a16z podcast in which Reid Hoffman explains why he co-founded the AI drug-discovery company Manas AI and why biology moves slower than software. Ask me one question at a time about how I would explain these ideas to a medical colleague in [your context]. Help me separate fact, association and speculation. Correct my English after each answer. Do not invent quotations, numbers or studies. End with a short Chinese summary."
+    },
+    "quiz": [
+      {
+        "q": {
+          "zh": "“AI 发现的分子 I 期成功率 80–90%”最准确的理解是？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "AI 新药的疗效比传统药物好一倍"
+          },
+          {
+            "zh": "AI 分子在安全性/成药性这一关表现好，但 II 期（看疗效）成功率与历史相当"
+          },
+          {
+            "zh": "AI 新药可以跳过 II 期试验"
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "Jayatunga 2024：I 期 80–90%，高于历史均值；II 期约 40%，与历史相当，且样本量有限。",
+          "en": ""
+        }
+      },
+      {
+        "q": {
+          "zh": "Hoffman 说“10 分钟 + 30 分钟 = 三周”，这条证据属于？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "随机对照试验结果"
+          },
+          {
+            "zh": "个人经验与类比，需要实测验证"
+          },
+          {
+            "zh": "监管机构的官方数据"
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "这是他的经验性说法；METR 的随机试验显示，资深开发者对 AI 提速的感觉可能与实际相反。",
+          "en": ""
+        }
+      },
+      {
+        "q": {
+          "zh": "关于“AI 让新药三个月就能出来”，下列哪项最符合本期内容？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "Hoffman 认为白血病很快会被 AI 治愈"
+          },
+          {
+            "zh": "AI 主要加速前端，临床试验与监管仍需数年"
+          },
+          {
+            "zh": "FDA 已经不再要求临床试验"
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "他明确说不会“三个月治愈白血病”；Mukherjee 也说 AI 没有改变试验成本和监管时钟。",
+          "en": ""
+        }
+      }
+    ]
+  },
+  "medical": {
+    "title": {
+      "zh": "医学视角 · 写给医生和医学研究者",
+      "en": ""
+    },
+    "author": {
+      "zh": "aiai 学院 · AI 辅助整理，医生审阅前请勿作为诊疗依据。每条标注【事实】【关联】【推测】。",
+      "en": ""
+    },
+    "points": [
+      {
+        "zh": "【事实】临床试验仍是最慢、最贵的一段。进入 I 期的候选药物约 90% 最终没有获批（Sun 2022 综述）。Manas 联合创始人、肿瘤学家 Mukherjee 2026 年 11 月说：AI 省下的是前端的时间和成本，“没有改变跑一个试验的成本和监管时钟”（Mint，2026-11-14）。对临床医生来说，这意味着：AI 设计的药，仍要靠我们参与设计和执行的临床试验来回答“有没有用”。",
+        "en": ""
+      },
+      {
+        "zh": "【事实】已经有“靶点和分子都来自 AI”的药走进随机试验。rentosertib 治疗特发性肺纤维化的 2a 期试验（71 例，12 周，Nat Med 2025）显示安全性与安慰剂相近，60 mg 组 FVC 平均 +98.4 mL，安慰剂组 −20.3 mL；但样本小、疗程短，作者明确说需要更大、更长的试验。读这类文献时，“AI 来源”不加分也不减分，证据等级只看试验设计。",
+        "en": ""
+      },
+      {
+        "zh": "【关联】AI 分子 I 期成功率 80–90%（历史约 40–65%），II 期约 40%、与历史持平（Jayatunga 2024，样本有限）。一种合理解读是：AI 擅长优化“像不像药”（毒性、药代），但“对不对病”仍取决于靶点生物学和患者选择——这恰恰是临床医生和转化研究者最能贡献判断的地方。",
+        "en": ""
+      },
+      {
+        "zh": "【推测】医生研究者与 AI 的新分工，可以借用他的“草稿—改进”循环：文献初筛、分析代码、方案初稿交给 AI，自己负责提出问题、选终点、查数据、判断结果是否合乎临床常识。但要计时、要核对：资深开发者曾以为 AI 让他们快了 20%，实测却慢了 19%（METR 2025）。“感觉更快”不等于“真的更快、更对”。",
+        "en": ""
+      },
+      {
+        "zh": "【推测】“生物实验之前先评估”正在部分进入监管。FDA 2025-04-10 宣布鼓励用 AI 计算毒理模型、类器官等替代部分动物试验，先从单抗开始。这会改变临床前阶段，但不会取代人体试验；对临床研究者而言，未来的 I 期方案可能更多引用计算模型数据，需要学会读懂和质疑它们。",
+        "en": ""
+      }
+    ]
+  },
+  "sources": [
+    "video",
+    "xpost",
+    "manas",
+    "slush",
+    "mint",
+    "jayatunga",
+    "rentosertib",
+    "sun",
+    "fda",
+    "metr25",
+    "metr26",
+    "peng",
+    "ulisten"
+  ],
+  "sourceMap": {
+    "video": {
+      "title": "a16z · Reid Hoffman on How AI Will Reach the Rest of the Economy（The a16z Show，2026-12-14，YouTube 官方完整节目，59:49）",
+      "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "note": {
+        "zh": "本课两段视频由 aiai 学院从 a16z 官方发布的节目中剪辑（片段 1：原节目 9:06–11:46；片段 2：6:09–7:19），画面中英字幕为课程制作。完整语境请看原节目。"
+      }
+    },
+    "xpost": {
+      "title": "a16z 官方 X 帖子（本课视频源文件来自该帖附带的节目视频）",
+      "url": "https://x.com/a16z/status/2132547512183795939"
+    },
+    "manas": {
+      "title": "Mukherjee S, Hoffman R. Introducing Manas AI: Disrupting Drug Discovery（Manas AI 官方博客，2025-01-26）",
+      "url": "https://manasai.co/news/introducing-manas-disrupting-drug-discovery"
+    },
+    "slush": {
+      "title": "ComplexDiscovery · Reid Hoffman 在 Slush 2026 谈 Manas：AI 加速前端，监管与临床试验仍须走完（2026-11-23）",
+      "url": "https://complexdiscovery.com/reid-hoffman-tells-slush-that-strategic-optimism-means-steering-ai-including-where-it-still-fails"
+    },
+    "mint": {
+      "title": "Mint · Siddhartha Mukherjee：AI 把早期抗癌药发现从约 8 年压到 3–4 个月，但不改变试验成本与监管时钟（2026-11-14）",
+      "url": "https://www.livemint.com/news/siddhartha-mukherjee-manas-ai-ai-drug-discovery-11794662166518.html"
+    },
+    "jayatunga": {
+      "title": "Jayatunga MKP, et al. Drug Discov Today 2024 · AI 发现分子的临床试验成功率（PMID 38692505）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38692505/"
+    },
+    "rentosertib": {
+      "title": "Xu Z, et al. Nat Med 2025 · AI 发现靶点 + AI 设计分子 rentosertib 治疗 IPF 的 2a 期随机试验（PMID 40461817）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40461817/"
+    },
+    "sun": {
+      "title": "Sun D, et al. Acta Pharm Sin B 2022 · 为什么 90% 的临床药物开发会失败（PMID 35865092）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35865092/"
+    },
+    "fda": {
+      "title": "FDA 新闻稿（2025-04-10）· 逐步取消单抗等药物的动物试验要求，鼓励 AI 计算毒理模型与类器官（NAMs）",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs"
+    },
+    "metr25": {
+      "title": "Becker J, Rush N, et al. METR 2025 · 早期 2025 年 AI 工具对资深开源开发者效率的随机试验（arXiv 2507.09089）",
+      "url": "https://arxiv.org/abs/2507.09089"
+    },
+    "metr26": {
+      "title": "METR（2026-02-24）· 开发者效率实验设计更新：2025 年末 AI 可能已带来加速，但选择偏倚使数据不可靠",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update"
+    },
+    "peng": {
+      "title": "Peng S, et al. 2023 · GitHub Copilot 对照实验：完成指定任务快 55.8%（arXiv 2302.06590）",
+      "url": "https://arxiv.org/abs/2302.06590"
+    },
+    "ulisten": {
+      "title": "uListen · 本期节目完整英文文稿（第三方转写，用于核对原声）",
+      "url": "https://ulisten.ai/channels/a16z/reid-hoffman-on-how-ai-will-reach-the-rest-of-the-economy_-UcrbIE1Mu0/transcript"
+    }
+  },
+  "further": [
+    {
+      "title": "Jayatunga 2024 · AI 发现分子的临床成功率",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38692505/",
+      "zh": "AI 新药走到哪一步"
+    },
+    {
+      "title": "Xu 2025 · rentosertib 2a 期随机试验",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40461817/",
+      "zh": "首个 AI 靶点 + AI 分子的 RCT"
+    },
+    {
+      "title": "a16z · 完整原节目（YouTube）",
+      "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "zh": "回到完整语境"
+    }
+  ],
+  "editor": {
+    "zh": "aiai 学院整理的双语文稿、事实核查与练习；视频由课程从 a16z 官方节目剪辑，仅作非商业学习预览。课程与讲者、节目方及 Manas AI 无隶属或背书关系；内容不构成医疗或投资建议。",
+    "en": ""
+  },
+  "revisions": [
+    {
+      "v": "1.0.0",
+      "date": "2026-12-16",
+      "note": {
+        "zh": "预览版：两段自托管 HLS 视频（内嵌中英字幕）、逐句中英同步文稿、9 条事实核查与医学视角。",
+        "en": ""
+      }
+    }
+  ],
+  "layout": "deck",
+  "cover": {
+    "series": {
+      "zh": "AI VOICES · AI 大师访谈与思想课",
+      "en": "Watch in English. Think in depth. Learn with AI."
+    },
+    "issue": {
+      "zh": "第 8 期",
+      "no": "AI VOICES 008"
+    },
+    "theme": {
+      "zh": "本期主题：AI 与新药研发"
+    },
+    "extra": {
+      "zh": "两段原声 · 中英逐句同步"
+    },
+    "titleLines": [
+      "AI 会取代",
+      "[医学科学家]",
+      "吗？"
+    ],
+    "who": {
+      "zh": "a16z 对谈 Reid Hoffman：为什么要做 AI 原生的新药公司，人还剩什么价值，以及为什么医学不会像软件那么快。"
+    },
+    "dateline": {
+      "zh": "访谈：2026-12-14 · The a16z Show｜课程整理：2026-12-16（预览版）"
+    },
+    "image": {
+      "src": "../assets/voices/voices008-coverv1.0.webp",
+      "fallback": "../assets/voices/voices008-coverv1.0.webp",
+      "alt": "Reid Hoffman 在 a16z 播客录制现场",
+      "credit": {
+        "zh": "视频截图 · 原节目 © a16z。"
+      }
+    },
+    "honesty": {
+      "zh": "这是 2026 年 12 月的播客观点，不是研究结论。讲者是 Manas AI 联合创始人和投资人，与话题有直接利益关系；本课不构成医疗或投资建议。"
+    },
+    "background": {
+      "zh": "先听两段原声，再在第 4 章把每个说法分成：证据支持 / 关联·部分成立 / 观点·推测。"
+    },
+    "facts": [
+      {
+        "n": "2 段",
+        "zh": "原声剪辑 · 共约 4 分钟"
+      },
+      {
+        "n": "36 句",
+        "zh": "中英逐句同步文稿"
+      },
+      {
+        "n": "9 条",
+        "zh": "事实核查，附来源与日期"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "no": 1,
+      "zh": "一个问题",
+      "en": "THE QUESTION"
+    },
+    {
+      "no": 2,
+      "zh": "原声与逐句文稿",
+      "en": "WATCH & LISTEN",
+      "h2": "两段原声：AI 原生新药，与“生物比软件慢”",
+      "dek": "左边看视频（画面已有内嵌中英字幕），右边看随原声高亮的逐句文稿。点任一句跳转回听，可切换中英显示。"
+    },
+    {
+      "no": 3,
+      "zh": "三个大想法",
+      "en": "THREE BIG IDEAS",
+      "h2": "把访谈变成可以检验的观点",
+      "dek": "翻开卡片：看他的原话、课程解读，以及一个可以落到科研或临床的例子。"
+    },
+    {
+      "no": 4,
+      "zh": "事实核查台",
+      "en": "THINK & VERIFY",
+      "h2": "说过什么，证据说到哪里",
+      "dek": "每个说法都标为：证据支持 / 关联·部分成立 / 观点·推测，并附可点开的 PubMed 或官方来源。"
+    },
+    {
+      "no": 5,
+      "zh": "课堂与医学视角",
+      "en": "REFLECT & PRACTICE",
+      "h2": "动手练：从听懂到会用",
+      "dek": "先改写三个“坏提示”，再做小测和英语练笔；最后读医学视角，看这对医生研究者意味着什么。"
+    }
+  ],
+  "glossary": {
+    "2": [
+      {
+        "t": "AI-native",
+        "d": "AI 原生"
+      },
+      {
+        "t": "target discovery",
+        "d": "靶点发现"
+      },
+      {
+        "t": "coding agent",
+        "d": "编程智能体"
+      }
+    ],
+    "4": [
+      {
+        "t": "Phase I / II",
+        "d": "I 期（安全性）/ II 期（初步疗效）临床试验"
+      },
+      {
+        "t": "RCT",
+        "d": "随机对照试验"
+      },
+      {
+        "t": "NAMs",
+        "d": "新方法学（替代动物试验的方法）"
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "zh": "回到完整节目",
+      "en": ""
+    },
+    "note": {
+      "zh": "这两段剪自 59 分钟的完整节目（片段 1 = 原节目 9:06–11:46，片段 2 = 6:09–7:19），本课按主题把“Manas”放在前、“生物比软件慢”放在后。完整语境（包括 AI 采用为何不均、对年轻人的建议等）请看 a16z 原节目。",
+      "en": ""
+    },
+    "items": [
+      {
+        "at": {
+          "sid": "A001",
+          "t": 0.0,
+          "label": "片段1 0:00"
+        },
+        "zh": "片段 1 · 为什么要做 Manas：AI 原生的新药研发"
+      },
+      {
+        "at": {
+          "sid": "A016",
+          "t": 112.05,
+          "label": "片段1 1:52"
+        },
+        "zh": "片段 1 · 主持人追问：做工具，还是自己做药？"
+      },
+      {
+        "at": {
+          "sid": "B001",
+          "t": 0.0,
+          "label": "片段2 0:00"
+        },
+        "zh": "片段 2 · 比特、生物比特、原子"
+      },
+      {
+        "at": {
+          "sid": "B008",
+          "t": 31.27,
+          "label": "片段2 0:31"
+        },
+        "zh": "片段 2 · “白血病不会三个月就治愈”"
+      }
+    ]
+  },
+  "ideaLabels": {
+    "speaker": {
+      "zh": "讲者观点",
+      "d": "对访谈内容的有来源概括，附原声时间点。"
+    },
+    "analysis": {
+      "zh": "课程分析",
+      "d": "结合文献的解读与应用，不是讲者原话。"
+    },
+    "open": {
+      "zh": "待检验",
+      "d": "超出现有共识，需要更多证据。"
+    }
+  },
+  "contrast": {
+    "title": {
+      "zh": "AI 新药，到底快在哪里？",
+      "en": ""
+    },
+    "left": {
+      "k": "他的说法",
+      "zh": "从靶点到试验，每一环都 AI 原生；人做判断，AI 让循环转得更快。"
+    },
+    "right": {
+      "k": "证据能说到哪",
+      "zh": "AI 分子 I 期成功率 80–90%，II 期约 40%、与历史持平；临床阶段约九成候选药失败。快的是前端，慢的仍是人体试验。"
+    },
+    "at": {
+      "sid": "A005",
+      "t": 29.39,
+      "label": "片段1 0:29"
+    },
+    "note": {
+      "zh": "左栏转述讲者观点，右栏为课程核对（Jayatunga 2024；Sun 2022）。",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/voices008-pipelinev1.0.svg",
+      "alt": "新药研发流程示意：AI 主要加速前端，临床试验仍是瓶颈",
+      "cap": {
+        "zh": "同一条流程，先问 AI 用在了哪一段。",
+        "en": ""
+      },
+      "credit": "课程原创示意图"
+    }
+  },
+  "factcheck": {
+    "stamp": {
+      "en": "THINK & VERIFY",
+      "zh": "来源与判断"
+    },
+    "filters": [
+      {
+        "id": "all",
+        "zh": "全部"
+      },
+      {
+        "id": "ok",
+        "zh": "证据支持"
+      },
+      {
+        "id": "open",
+        "zh": "关联·部分成立"
+      },
+      {
+        "id": "view",
+        "zh": "观点·推测"
+      }
+    ],
+    "items": [
+      {
+        "tag": "ok",
+        "sub": "",
+        "said": {
+          "zh": "他说自己“联合创办了 Manas AI”，团队里有生物化学家和 Sid Mukherjee。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "属实。Manas AI 于 2025 年 1 月由肿瘤学家、《众病之王》作者 Siddhartha Mukherjee 与 Reid Hoffman 联合创办，种子轮 2460 万美元，首批方向为三阴性乳腺癌、前列腺癌和淋巴瘤。2025 年 9 月 Ujjwal Singh 加入为第三位联合创始人。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "B005",
+            "t": 15.1,
+            "label": "片段2 0:15"
+          },
+          {
+            "sid": "A012",
+            "t": 82.95,
+            "label": "片段1 1:22"
+          }
+        ],
+        "src": "manas"
+      },
+      {
+        "tag": "open",
+        "sub": "个案可行 · 整体未证明",
+        "said": {
+          "zh": "AI 原生覆盖从靶点发现、提出分子、实验前评估，到分析与临床试验的每一环。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "前端由 AI 完成已有个案：rentosertib 的靶点（TNIK）和分子均由生成式 AI 得出，并完成 2a 期随机试验（71 例，12 周）。但“全流程 AI 原生能提高最终获批率”目前没有证据，样本量也很小。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A005",
+            "t": 29.39,
+            "label": "片段1 0:29"
+          }
+        ],
+        "src": "rentosertib"
+      },
+      {
+        "tag": "open",
+        "sub": "前端占优 · 疗效未见优势",
+        "said": {
+          "zh": "（隐含）AI 原生流程会做出更好的药。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "BCG 作者分析 AI 原生公司管线：AI 发现分子 I 期成功率 80–90%，高于历史均值约 40–65%；II 期约 40%，与历史相当，且样本有限。说明 AI 更擅长做出“像药”的分子，疗效优势尚未显现。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A006",
+            "t": 43.98,
+            "label": "片段1 0:43"
+          }
+        ],
+        "src": "jayatunga"
+      },
+      {
+        "tag": "view",
+        "sub": "个人经验 · 需实测",
+        "said": {
+          "zh": "编程智能体 10 分钟生成，人再用 30 分钟就能改到自己原本三周才能达到的水平。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是经验和类比，不是测量。对照证据方向不一：Copilot 实验中指定的简单任务快 55.8%；METR 2025 随机试验中，资深开发者在熟悉的大型项目上用 AI 反而慢 19%（他们自以为快了 20%）；METR 2026 认为 2025 年末的工具可能已带来加速，但数据受选择偏倚影响、不可靠。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A009",
+            "t": 60.75,
+            "label": "片段1 1:00"
+          },
+          {
+            "sid": "A010",
+            "t": 73.59,
+            "label": "片段1 1:13"
+          }
+        ],
+        "src": "metr25"
+      },
+      {
+        "tag": "view",
+        "sub": "观点 · 与公司宣言一致",
+        "said": {
+          "zh": "这不是取代人，而是转型：人的价值在品味、判断力和元认知。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是价值判断，无法用单一研究证伪。它与 Manas 创始博客的表述一致（“科学家不是被 AI 取代，而是被赋能”）。注意讲者是 AI 公司创始人和投资人，“不是取代”的说法也有沟通上的利益。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A012",
+            "t": 82.95,
+            "label": "片段1 1:22"
+          },
+          {
+            "sid": "A013",
+            "t": 91.51,
+            "label": "片段1 1:31"
+          }
+        ],
+        "src": "manas"
+      },
+      {
+        "tag": "view",
+        "sub": "商业判断",
+        "said": {
+          "zh": "药企拿到新工具往往照旧做事，所以要自己做分子、做出成果来示范。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是创业逻辑，不是可检验的事实陈述；本课未找到系统数据支持或反驳“药企忽视工具”。可作为思考题：你所在单位引进的新系统，是否也遇到过“装了没人用”？",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A020",
+            "t": 139.41,
+            "label": "片段1 2:19"
+          },
+          {
+            "sid": "A022",
+            "t": 147.41,
+            "label": "片段1 2:27"
+          }
+        ],
+        "src": "slush"
+      },
+      {
+        "tag": "ok",
+        "sub": "",
+        "said": {
+          "zh": "生物领域有临床试验，不能简单套用软件的速度。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "与证据一致：进入 I 期的候选药物约 90% 最终未获批，失败主因是缺乏疗效和不可接受的毒性（Sun 2022 综述）。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "B005",
+            "t": 15.1,
+            "label": "片段2 0:15"
+          }
+        ],
+        "src": "sun"
+      },
+      {
+        "tag": "ok",
+        "sub": "",
+        "said": {
+          "zh": "AI 不意味着“白血病的治愈方法三个月就来了”。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "与他本人及 Manas 联合创始人后续表态一致：Hoffman 在 Slush 2026（2026-11-18）说监管审查、生物学检测和临床试验仍须完成；Mukherjee 2026-11-14 说 AI 节省前端，但没有改变试验成本和监管时钟。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "B008",
+            "t": 31.27,
+            "label": "片段2 0:31"
+          }
+        ],
+        "src": "mint"
+      },
+      {
+        "tag": "open",
+        "sub": "监管在变 · 范围有限",
+        "said": {
+          "zh": "“在进入生物学实验之前就评估分子。”",
+          "en": ""
+        },
+        "orig": {
+          "zh": "FDA 2025-04-10 宣布逐步减少动物试验要求，鼓励 AI 计算毒理模型、类器官等新方法（NAMs），先从单克隆抗体开始，再扩展到其他分子。这支持“实验前计算评估”的方向，但不替代人体临床试验。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A005",
+            "t": 29.39,
+            "label": "片段1 0:29"
+          }
+        ],
+        "src": "fda"
+      }
+    ],
+    "evidenceTitle": {
+      "zh": "深读三组：数字从哪里来",
+      "en": ""
+    },
+    "takeaway": {
+      "zh": "“AI 新药”先问三件事：AI 用在哪一环？走到临床哪一期？有没有随机对照数据？讲者与话题的利益关系，也是判断的一部分。"
+    }
+  },
+  "practice": {
+    "pairs": [
+      {
+        "bad": "帮我用 AI 找一个新药靶点。",
+        "good": "我研究 [疾病]。请列出近 5 年 PubMed 中有人体数据支持的 5 个候选靶点，每个注明证据类型（基因关联/动物/临床）、PMID，并标出你不确定的地方。",
+        "why": "限定证据类型和来源，AI 的输出才能核对；让它标出不确定处，防止“自信的编造”。"
+      },
+      {
+        "bad": "这个 AI 设计的药效果好吗？",
+        "good": "请总结 rentosertib 2a 期试验的设计（样本量、疗程、主要终点）和结果，区分安全性与疗效，并列出作者自述的局限。",
+        "why": "把“好不好”拆成试验设计和终点，才能判断证据等级。"
+      },
+      {
+        "bad": "帮我写完这篇论文的统计分析。",
+        "good": "请先写出分析计划（变量定义、缺失值处理、模型选择理由），等我确认后再生成 R 代码，并给出一组可以手算核对的检查点。",
+        "why": "先定计划再写代码，是把“判断”留给自己、把“生成”交给 AI。"
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "zh": "如果 AI 让候选药物数量增加十倍，而临床试验的容量不变，最先受影响的是什么？医生和患者在其中扮演什么角色？"
+    },
+    {
+      "zh": "在你的科研或临床工作中，哪一步最适合“AI 先出草稿、人再改进”？你会用什么办法检验它真的更快、更准？"
+    }
+  ],
+  "closing": {
+    "line": {
+      "zh": "AI 让候选更多、草稿更快；判断哪个值得做、证明它对病人有用，仍然是人的事。",
+      "en": ""
+    },
+    "homework": {
+      "zh": "本周挑一项科研小任务（如文献初筛或一段分析代码），先自己计时完成一半，再用 AI 完成另一半，记录用时和需要修改的地方。",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/evidence-notes.svg",
+      "alt": "观察、推断、待核实三栏学习笔记",
+      "credit": "课程原创示意图"
+    }
+  },
+  "aiImageNote": {
+    "zh": "封面为视频截图；示意图为课程原创 SVG。",
+    "en": ""
+  },
+  "learningMode": "transcript",
+  "blindPrompt": "先不看文稿听片段 1 前一分钟：他说 AI 原生的新药流程包括哪几环？",
+  "syncedParaphrase": false,
+  "captionLanguage": "en"
+}

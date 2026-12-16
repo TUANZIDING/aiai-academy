@@ -209,6 +209,36 @@
         "Evidence",
         "Medicine"
       ]
+    },
+    {
+      "no": "AI VOICES 008",
+      "num": 8,
+      "speaker": "Reid Hoffman",
+      "speakerZh": "× a16z",
+      "title": "a16z · Reid Hoffman on How AI Will Reach the Rest of the Economy",
+      "question": {
+        "zh": "AI 会取代医学科学家吗？",
+        "en": "Will AI replace the scientist in drug discovery?"
+      },
+      "href": "voices/voices-008v1.0.html",
+      "data": "data/voices/voices-008v1.0.json",
+      "thumb": "assets/voices/voices008-coverv1.0.webp",
+      "thumbNote": "视频截图 · a16z",
+      "status": "preview",
+      "verifiedAt": "2026-12-16",
+      "minutes": {
+        "zh": "约 30 分钟",
+        "note": "两段原声与中英逐句同步"
+      },
+      "level": {
+        "zh": "进阶",
+        "en": "Intermediate"
+      },
+      "dims": [
+        "English",
+        "AI",
+        "Medicine"
+      ]
     }
   ],
   "also": []

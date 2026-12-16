@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" role="img" aria-label="新药研发流程示意：AI 主要加速前端（靶点、分子、计算评估），临床试验与审批仍是慢环节">
+<rect width="1200" height="670" fill="#fbfaf7"/>
+<text x="60" y="78" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="34" font-weight="800" fill="#14213d">AI 加速的是哪一段？</text>
+<text x="60" y="118" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="21" fill="#4a5568">Bits → Bio → Atoms：越接近人体和物理世界，越难提速</text>
+<g font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" text-anchor="middle">
+<rect x="60" y="190" width="200" height="150" rx="18" fill="#fff4ec" stroke="#e8641b" stroke-width="3"/>
+<text x="160" y="250" font-size="26" font-weight="800" fill="#c24f0f">靶点发现</text>
+<text x="160" y="288" font-size="18" fill="#7a4a2a">target discovery</text>
+<rect x="290" y="190" width="200" height="150" rx="18" fill="#fff4ec" stroke="#e8641b" stroke-width="3"/>
+<text x="390" y="250" font-size="26" font-weight="800" fill="#c24f0f">提出分子</text>
+<text x="390" y="288" font-size="18" fill="#7a4a2a">molecule proposal</text>
+<rect x="520" y="190" width="200" height="150" rx="18" fill="#fff4ec" stroke="#e8641b" stroke-width="3"/>
+<text x="620" y="250" font-size="26" font-weight="800" fill="#c24f0f">计算评估</text>
+<text x="620" y="288" font-size="18" fill="#7a4a2a">evaluate before biology</text>
+<rect x="750" y="190" width="170" height="150" rx="18" fill="#eef2f7" stroke="#14213d" stroke-width="3"/>
+<text x="835" y="250" font-size="26" font-weight="800" fill="#14213d">实验验证</text>
+<text x="835" y="288" font-size="18" fill="#4a5568">cells · animals</text>
+<rect x="950" y="190" width="190" height="150" rx="18" fill="#f9e8ea" stroke="#a3262f" stroke-width="3"/>
+<text x="1045" y="250" font-size="26" font-weight="800" fill="#a3262f">临床试验</text>
+<text x="1045" y="288" font-size="18" fill="#7a2a31">trials · approval</text>
+</g>
+<g stroke="#9aa5b1" stroke-width="3" fill="none"><path d="M262 265h24M492 265h24M722 265h24M922 265h24"/></g>
+<rect x="60" y="380" width="660" height="16" rx="8" fill="#e8641b"/>
+<rect x="750" y="380" width="170" height="16" rx="8" fill="#9aa5b1"/>
+<rect x="950" y="380" width="190" height="16" rx="8" fill="#a3262f" opacity=".35"/>
+<g font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="20">
+<text x="60" y="440" fill="#c24f0f" font-weight="700">AI 能大幅加速：候选更多、更快、更“像药”</text>
+<text x="750" y="440" fill="#4a5568" font-weight="700">部分可替代</text>
+<text x="950" y="440" fill="#a3262f" font-weight="700">仍是时间瓶颈</text>
+<text x="60" y="476" fill="#4a5568">证据：AI 分子 I 期成功率 80–90%（历史均值约 40–65%）</text>
+<text x="750" y="476" fill="#4a5568">FDA 2025 路线图</text>
+<text x="950" y="476" fill="#4a5568">II 期成功率约 40%，</text>
+<text x="750" y="504" fill="#4a5568">（先从单抗开始）</text>
+<text x="950" y="504" fill="#4a5568">与历史持平</text>
+</g>
+<text x="60" y="600" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" fill="#6b7280">课程原创示意图 · 数据：Jayatunga 2024（Drug Discov Today）；FDA 2025-04-10 公告。比例为示意，不代表实际耗时。</text>
+</svg>
