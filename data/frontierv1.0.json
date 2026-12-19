@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-19",
  "topics": [
   {
    "id": "onco",
@@ -27,6 +27,19 @@
   }
  ],
  "items": [
+  {
+   "t": [
+    "agent"
+   ],
+   "no": "11",
+   "kind": "AI×医学 前沿速递 · 第 6 期",
+   "title": "Harness 实战：给 AI 智能体装上七层“护具”",
+   "d": "接续第 5 期，导读 @Mr_Buzzoni 的 X 长文：终点线、规则地图、工具菜单、记忆、围栏、检查者、记分牌七层逐层拆开，每层写清什么时候先别做；原文数字逐条对照官方资料核对（一处过时、一处出处更正），附医学视角、速查卡与小测。",
+   "level": "X 长文导读 + 官方资料核对（效果多为自报）",
+   "date": "2026-12-19",
+   "img": "assets/frontier/harness-layers-thumbv1.0.webp",
+   "href": "frontier/harness-layers/harness-layersv1.0.html"
+  },
   {
    "t": [
     "agent"
