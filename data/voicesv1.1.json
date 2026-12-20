@@ -239,6 +239,36 @@
         "AI",
         "Medicine"
       ]
+    },
+    {
+      "no": "AI VOICES 009",
+      "num": 9,
+      "speaker": "Jascha Sohl-Dickstein",
+      "speakerZh": "贾沙·索尔-迪克斯坦",
+      "title": "Advice for a Young Investigator in the First and Last Days of the Anthropocene",
+      "question": {
+        "zh": "AI 越来越强，青年研究者该怎么选？",
+        "en": "As AI gets stronger, how should a young researcher choose?"
+      },
+      "href": "voices/voices-009v1.0.html",
+      "data": "data/voices/voices-009v1.0.json",
+      "thumb": "assets/voices/voices009-coverv1.0.webp",
+      "thumbNote": "视频截图 · Stanford HAI",
+      "status": "preview",
+      "verifiedAt": "2026-12-20",
+      "minutes": {
+        "zh": "约 30 分钟",
+        "note": "三段原声与中英逐句同步"
+      },
+      "level": {
+        "zh": "进阶",
+        "en": "Intermediate"
+      },
+      "dims": [
+        "English",
+        "AI",
+        "Medicine"
+      ]
     }
   ],
   "also": []

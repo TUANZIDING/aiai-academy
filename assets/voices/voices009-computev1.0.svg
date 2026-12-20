@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="对数坐标示意：最大模型训练算力与人脑一生计算量的几种估计">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="74" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="32" font-weight="800" fill="#14213d">“人脑一生的计算量”被突破了吗？</text>
+<text x="60" y="112" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" fill="#4a5568">横轴为训练总计算量（FLOP，对数刻度，每格 10 倍）。答案取决于你用哪个人脑估计。</text>
+<line x1="400" y1="150" x2="400" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="400" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^22</text>
+<line x1="492" y1="150" x2="492" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="492" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^23</text>
+<line x1="585" y1="150" x2="585" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="585" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^24</text>
+<line x1="678" y1="150" x2="678" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="678" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^25</text>
+<line x1="770" y1="150" x2="770" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="770" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^26</text>
+<line x1="862" y1="150" x2="862" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="862" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^27</text>
+<line x1="955" y1="150" x2="955" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="955" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^28</text>
+<line x1="1048" y1="150" x2="1048" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="1048" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^29</text>
+<line x1="1140" y1="150" x2="1140" y2="610" stroke="#e2ddd2" stroke-width="1"/>
+<text x="1140" y="640" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">10^30</text>
+<text x="60" y="187" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#14213d">GPT-4（2023）</text>
+<text x="60" y="211" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#6b7280">Epoch 估计 2.1e25</text>
+<circle cx="707" cy="191" r="11" fill="#2f6fb0"/>
+<text x="60" y="259" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#14213d">Grok 4（2025-07）</text>
+<text x="60" y="283" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#6b7280">Epoch 估计 5e26（Speculative）</text>
+<circle cx="835" cy="263" r="11" fill="#2f6fb0"/>
+<text x="60" y="331" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#14213d">GPT-6 Astra（2026-09）</text>
+<text x="60" y="355" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#6b7280">Epoch 估计 9.4e26（Likely）</text>
+<circle cx="860" cy="335" r="11" fill="#2f6fb0"/>
+<text x="60" y="403" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#14213d">人脑一生 · 讲者粗算</text>
+<text x="60" y="427" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#6b7280">每突触每毫秒 1 次运算 ≈ 1e27</text>
+<circle cx="862" cy="407" r="11" fill="#c24f0f"/>
+<text x="60" y="475" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#14213d">人脑一生 · Carlsmith 2020</text>
+<text x="60" y="499" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#6b7280">1e13–1e17 FLOP/s × 约 30 年（1e9 秒）</text>
+<rect x="400" y="469" width="370" height="20" rx="10" fill="#c24f0f" opacity=".35"/>
+<line x1="585" y1="465" x2="585" y2="493" stroke="#c24f0f" stroke-width="4"/>
+<text x="585" y="513" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="13" fill="#c24f0f" text-anchor="middle">中心约 1e24</text>
+<text x="60" y="547" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="19" font-weight="700" fill="#14213d">Epoch 2030 可行规模</text>
+<text x="60" y="571" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="14" fill="#6b7280">2e29（≈GPT-4 的 1 万倍，≈Grok 4 的 400 倍）</text>
+<circle cx="1075" cy="551" r="11" fill="#5b8c3a"/>
+<text x="60" y="680" font-family="system-ui,-apple-system,'PingFang SC','Noto Sans SC',sans-serif" font-size="15" fill="#6b7280">数据：Epoch AI 模型数据库（2026-12）；Carlsmith 2020（Open Philanthropy）；讲者演讲 2026-06-12。课程原创示意图。</text>
+</svg>

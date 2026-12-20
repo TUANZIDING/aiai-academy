@@ -1,0 +1,1695 @@
+{
+  "schema": "aiai-voices/1.0",
+  "no": "AI VOICES 009",
+  "num": 9,
+  "version": "1.0.0",
+  "status": "preview",
+  "verifiedAt": "2026-12-20",
+  "publishedAt": null,
+  "speaker": {
+    "name": "Jascha Sohl-Dickstein",
+    "zh": "贾沙·索尔-迪克斯坦",
+    "role": {
+      "zh": "Anthropic 研究员（技术团队成员），2015 年扩散模型论文第一作者；在斯坦福物理与 AI 大会（PAI26）面向青年研究者演讲",
+      "en": ""
+    }
+  },
+  "talk": {
+    "title": "Advice for a Young Investigator in the First and Last Days of the Anthropocene",
+    "event": "Stanford 2026 Conference on Physics and AI（PAI26）· Center for Decoding the Universe",
+    "deliveredOn": "2026-06-12",
+    "uploadedOn": "2026-06-30",
+    "duration": "3 段剪辑，共约 7 分 27 秒（原演讲 45 分 14 秒）"
+  },
+  "video": {
+    "provider": "hls",
+    "url": "https://www.youtube.com/watch?v=3LZN2UUxDos",
+    "channel": "Stanford HAI",
+    "channelUrl": "https://www.youtube.com/@StanfordHAI",
+    "official": false,
+    "hlsLib": "../assets/hlsv1.5.17.min.js",
+    "parts": [
+      {
+        "id": "p1",
+        "src": "../media/v/voices-009-p1/index.m3u8",
+        "poster": "../media/v/voices-009-p1/poster.webp",
+        "dur": 167.72
+      },
+      {
+        "id": "p2",
+        "src": "../media/v/voices-009-p2/index.m3u8",
+        "poster": "../media/v/voices-009-p2/poster.webp",
+        "dur": 131.03
+      },
+      {
+        "id": "p3",
+        "src": "../media/v/voices-009-p3/index.m3u8",
+        "poster": "../media/v/voices-009-p3/poster.webp",
+        "dur": 148.01
+      }
+    ],
+    "playNote": {
+      "zh": "画面底部已内嵌中英字幕（aiai 学院制作）。右侧文稿与原声逐句同步：点任一句即可跳转、可循环本句。片段 1、2 由原演讲中不相邻的几段拼接，拼接处有轻微淡入淡出。"
+    },
+    "credit": {
+      "zh": "视频 © Stanford HAI / 讲者。片段剪辑自 Stanford HAI 于 2026-06-30 发布的 PAI26 演讲录像（源文件取自 X 上转发的原始画面），画面字幕为 aiai 学院制作。教学节选，仅作非商业学习预览，版权归原权利人所有；完整演讲请看 YouTube 原视频。"
+    },
+    "thumb": "../assets/voices/voices009-coverv1.0.webp",
+    "thumbFallback": "../assets/voices/voices009-coverv1.0.webp"
+  },
+  "question": {
+    "zh": "AI 越来越强，青年研究者该怎样选题、用 AI、规划职业？",
+    "en": "As AI gets stronger, how should a young researcher choose projects, use AI and plan a career?"
+  },
+  "background": {
+    "zh": "扩散模型的提出者之一、Anthropic 研究员 Jascha Sohl-Dickstein 在斯坦福给青年研究者的一场演讲：先用“对数坐标上的直线”论证 AI 进展之快，再讲他每天怎样用 AI，最后给出职业建议。中文短视频常把他说成“Claude 首席科学家”，这不准确。我们逐句听原声，再把每个数字放回原始来源里核对。",
+    "en": ""
+  },
+  "goals": [],
+  "transcriptNote": {
+    "zh": "英文为原声逐句转写（faster-whisper 语音识别，对照 YouTube 自动字幕全文人工校对，并参考 lzhenn 双语文稿核对语义）；中文为 aiai 学院自译。时间轴按词级时间戳对齐，误差约 ±0.3 秒；口语中的“um”、重复和口误做了少量删减。语音识别把 METR 误作“Meter/Beta”，已按机构名更正。",
+    "en": "English: speech recognition checked against the YouTube auto-captions. Chinese: course translation."
+  },
+  "segments": [
+    {
+      "id": "A",
+      "short": "片段1",
+      "part": "p1",
+      "title": {
+        "zh": "片段 1 · 算力逼近人脑一生，任务长度指数增长（原演讲约 4:05–7:12）",
+        "en": ""
+      },
+      "start": 0,
+      "end": 167.7,
+      "sentences": [
+        {
+          "id": "A001",
+          "start": 0,
+          "end": 13.47,
+          "en": "Okay, so here's a plot of compute used to train notable AI models, starting at the very beginning of the Anthropocene, around 1950.",
+          "zh": "好，这张图画的是知名 AI 模型的训练算力，从人类世的开端——大约 1950 年——画起。"
+        },
+        {
+          "id": "A002",
+          "start": 13.47,
+          "end": 27.15,
+          "en": "You can see, by the way, a change in slope here, where AI models transitioned from being academically interesting to being commercially relevant.",
+          "zh": "顺便看一下，这里斜率变了：AI 模型从“学术上有意思”变成了“商业上有价值”。"
+        },
+        {
+          "id": "A003",
+          "start": 27.15,
+          "end": 34.71,
+          "en": "Each tick on the y-axis here is two orders of magnitude larger than the one below it.",
+          "zh": "纵轴每一格，都比下面一格大两个数量级。"
+        },
+        {
+          "id": "A004",
+          "start": 34.71,
+          "end": 44.11,
+          "en": "The compute used to train the biggest models has increased about 10-million-fold in the last decade.",
+          "zh": "训练最大模型所用的算力，过去十年增长了大约一千万倍。"
+        },
+        {
+          "id": "A005",
+          "start": 44.11,
+          "end": 53.1,
+          "en": "In the upper right, I've circled a very rough plausible range for the compute performed by a human brain in an entire lifetime.",
+          "zh": "右上角我圈出了一个非常粗略的合理范围：一个人脑一辈子所做的计算量。"
+        },
+        {
+          "id": "A006",
+          "start": 53.1,
+          "end": 66.13,
+          "en": "My own back-of-the-envelope estimate: if you imagine that every synapse does one flop per millisecond, then you get about one trillion petaflops of compute in the human brain over a lifetime,",
+          "zh": "我自己粗算：假设每个突触每毫秒做一次浮点运算，人脑一生大约是一万亿个 petaFLOP（约 10²⁷ 次运算），"
+        },
+        {
+          "id": "A007",
+          "start": 66.13,
+          "end": 74.48,
+          "en": "and that would put lifetime human compute a fraction of a grid division above the biggest model on this chart.",
+          "zh": "这样算，人脑一生的计算量只比图上最大的模型高出不到一格。"
+        },
+        {
+          "id": "A008",
+          "start": 74.48,
+          "end": 85.49,
+          "en": "So we are getting to scales of model training compute similar to those in a human brain across a lifetime.",
+          "zh": "所以，模型训练算力正在接近人脑一生的计算规模。"
+        },
+        {
+          "id": "A009",
+          "start": 85.49,
+          "end": 97.19,
+          "en": "This is not sufficient, and probably not even necessary, to approach human levels of intelligence, but it maybe makes the comparison somehow a little bit more plausible.",
+          "zh": "这不是达到人类智能水平的充分条件，可能连必要条件都不是；但它也许让这种比较显得更说得通一点。"
+        },
+        {
+          "id": "A010",
+          "start": 97.19,
+          "end": 102.85,
+          "en": "It's not just the scale of AI compute that has been increasing.",
+          "zh": "在增长的，不只是 AI 算力的规模。"
+        },
+        {
+          "id": "A011",
+          "start": 102.85,
+          "end": 117.65,
+          "en": "Here's a recent study from an organization called METR, looking at the time scale of diverse software tasks that AI models can perform unaided with 50% probability of success.",
+          "zh": "这是 METR 机构最近的一项研究：看 AI 模型在无人帮助、成功率 50% 的条件下，能完成多长“时间尺度”的各类软件任务。"
+        },
+        {
+          "id": "A012",
+          "start": 117.65,
+          "end": 120.93,
+          "en": "The time scale is not how long it takes the AI to do the task.",
+          "zh": "这个时间尺度，不是 AI 做完任务用了多久。"
+        },
+        {
+          "id": "A013",
+          "start": 120.93,
+          "end": 130.11,
+          "en": "The time scale is figured out by assigning the task to humans and seeing how long it takes human beings to perform the same task without AI.",
+          "zh": "而是把同样的任务交给人，看人在不用 AI 的情况下要花多久。"
+        },
+        {
+          "id": "A014",
+          "start": 130.11,
+          "end": 138.03,
+          "en": "And here on the x-axis, we have the year the model was released, and here on the y-axis, we have the time scale.",
+          "zh": "横轴是模型发布的年份，纵轴是这个时间尺度。"
+        },
+        {
+          "id": "A015",
+          "start": 138.03,
+          "end": 145.69,
+          "en": "And the key thing to observe is that it is increasing exponentially.",
+          "zh": "关键要看的是：它在指数式增长。"
+        },
+        {
+          "id": "A016",
+          "start": 145.69,
+          "end": 159.79,
+          "en": "I gave this talk first roughly less than a year ago, and at that time I would tell people that we expect models to be able to perform a full day's work in software in 2026 or 2027,",
+          "zh": "我第一次做这个演讲是不到一年前。当时我跟大家说：预计到 2026 或 2027 年，模型能完成软件领域一整天的工作量。"
+        },
+        {
+          "id": "A017",
+          "start": 159.79,
+          "end": 167.7,
+          "en": "and we are now, less than a year later, already increased by a factor of 10, and past that point.",
+          "zh": "而现在不到一年，这个数已经涨了 10 倍，越过了那个点。"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "short": "片段2",
+      "part": "p2",
+      "title": {
+        "zh": "片段 2 · 我每天怎样用 AI：像带研究生，写作就是思考（约 15:36、24:04、问答 40:38）",
+        "en": ""
+      },
+      "start": 0,
+      "end": 131.0,
+      "sentences": [
+        {
+          "id": "B001",
+          "start": 0,
+          "end": 4.43,
+          "en": "Personally, I work with Claude every day.",
+          "zh": "我个人每天都和 Claude 一起工作。"
+        },
+        {
+          "id": "B002",
+          "start": 4.43,
+          "end": 13.59,
+          "en": "It feels like working with an eager and utterly gifted-at-execution grad student.",
+          "zh": "感觉像在带一个干劲十足、执行力极强的研究生。"
+        },
+        {
+          "id": "B003",
+          "start": 13.59,
+          "end": 20.85,
+          "en": "Luckily, at the moment, a grad student who's brilliant but has surprisingly poor research taste, so I still feel like I'm doing something.",
+          "zh": "幸好，眼下这个研究生虽然聪明，研究品味却出奇地差，所以我还觉得自己有点用。"
+        },
+        {
+          "id": "B004",
+          "start": 20.85,
+          "end": 22.75,
+          "en": "But this wasn't true a year ago.",
+          "zh": "但一年前可不是这样。"
+        },
+        {
+          "id": "B005",
+          "start": 22.75,
+          "end": 30.13,
+          "en": "A year ago, I wouldn't be able to give Claude a high-level problem and then have it generate some plots, and then look at the plots.",
+          "zh": "一年前，我没法只给 Claude 一个高层次的问题，让它自己出图，我再看图。"
+        },
+        {
+          "id": "B006",
+          "start": 30.13,
+          "end": 32.91,
+          "en": "I would have had to be deep in every little bit of it.",
+          "zh": "我得亲自钻进每一个细节。"
+        },
+        {
+          "id": "B007",
+          "start": 32.91,
+          "end": 37.47,
+          "en": "And this isn't going to be true a year from now either. The models are going to be better.",
+          "zh": "一年以后也会不一样——模型会更好。"
+        },
+        {
+          "id": "B008",
+          "start": 37.47,
+          "end": 44.79,
+          "en": "AI models, the UX often still sucks. They're like a horseless carriage.",
+          "zh": "AI 模型的使用体验常常还很糟，就像早期的“无马马车”。"
+        },
+        {
+          "id": "B009",
+          "start": 44.79,
+          "end": 50.86,
+          "en": "It doesn't matter. They still provide a lot of benefit. You should use them.",
+          "zh": "没关系，它们仍然很有用。你应该用。"
+        },
+        {
+          "id": "B010",
+          "start": 50.86,
+          "end": 54.67,
+          "en": "You should use them to brainstorm and iterate on research ideas.",
+          "zh": "用它们头脑风暴，反复打磨研究想法。"
+        },
+        {
+          "id": "B011",
+          "start": 54.67,
+          "end": 57.0,
+          "en": "You should use them to get feedback on your writing.",
+          "zh": "用它们给你的写作提意见。"
+        },
+        {
+          "id": "B012",
+          "start": 57.0,
+          "end": 63.85,
+          "en": "Please don't use them to write the first draft, but please do use them to tell you all the ways you're wrong.",
+          "zh": "请不要让它们写初稿；但一定要让它们指出你错在哪里。"
+        },
+        {
+          "id": "B013",
+          "start": 63.85,
+          "end": 70.49,
+          "en": "I don't write any code at all anymore. I barely even look at code, even though I code every day.",
+          "zh": "我现在完全不写代码了，连代码都很少看，尽管我每天都在用代码做事。"
+        },
+        {
+          "id": "B014",
+          "start": 70.49,
+          "end": 75.89,
+          "en": "You should use them to iterate on whatever complex analysis your heart desires.",
+          "zh": "想做多复杂的分析，都可以用它们一轮轮迭代。"
+        },
+        {
+          "id": "B015",
+          "start": 75.89,
+          "end": 83.53,
+          "en": "I spin up a custom dashboard whenever I'm curious about something, and it makes pages of plots, and it's amazing.",
+          "zh": "我一好奇什么，就让它现做一个专用仪表盘，一下出好几页图，太棒了。"
+        },
+        {
+          "id": "B016",
+          "start": 83.53,
+          "end": 92.31,
+          "en": "This is also partially an answer to the previous slide: you can't fall behind the exponential if you are on the exponential, right?",
+          "zh": "这也部分回答了上一页：如果你本身就站在指数曲线上，就不会被它甩下，对吧？"
+        },
+        {
+          "id": "B017",
+          "start": 92.31,
+          "end": 98.95,
+          "en": "Working with LLMs is a lot like being a PI. They're both great practice for each other.",
+          "zh": "和大语言模型合作，很像当课题组长（PI）；两者互为很好的练习。"
+        },
+        {
+          "id": "B018",
+          "start": 98.95,
+          "end": 106.81,
+          "en": "They require clear scoping and communication of tasks and expectations.",
+          "zh": "两者都要求把任务范围和预期讲清楚。"
+        },
+        {
+          "id": "B019",
+          "start": 106.81,
+          "end": 114.53,
+          "en": "So if you want to be a PI, practice telling the models what to do. If you are a PI, you should have very targeted training, and you should be great at this.",
+          "zh": "所以想当 PI，就先练习给模型布置任务；已经是 PI 的，你受过很对口的训练，应该很擅长这件事。"
+        },
+        {
+          "id": "B020",
+          "start": 114.53,
+          "end": 122.09,
+          "en": "[Q&A] The advice about not having it write for you was for your benefit, not because AGI couldn't write.",
+          "zh": "［问答环节］我建议别让它替你写，是为了你好，不是因为 AI 写不了。"
+        },
+        {
+          "id": "B021",
+          "start": 122.09,
+          "end": 131.0,
+          "en": "It's because writing is thinking, and if you outsource your writing, then what you've actually done is you've outsourced your thinking, and you won't actually understand what's going on.",
+          "zh": "因为写作就是思考。把写作外包出去，其实是把思考外包了，你就不会真正明白发生了什么。"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "short": "片段3",
+      "part": "p3",
+      "title": {
+        "zh": "片段 3 · “稳妥”不再稳妥：选完成时仍有意义的项目（约 25:24–27:52）",
+        "en": ""
+      },
+      "start": 0,
+      "end": 148.0,
+      "sentences": [
+        {
+          "id": "C001",
+          "start": 0,
+          "end": 6.38,
+          "en": "This talk was motivated by a conversation I had with a very capable grad student,",
+          "zh": "这个演讲，源于我和一位非常能干的研究生的一次对话。"
+        },
+        {
+          "id": "C002",
+          "start": 6.38,
+          "end": 10.2,
+          "en": "and they were talking about how they thought we were going to have AGI in three years,",
+          "zh": "对方说，觉得三年内就会出现 AGI（通用人工智能）；"
+        },
+        {
+          "id": "C003",
+          "start": 10.2,
+          "end": 20.15,
+          "en": "and then a few minutes later they were like, “Oh yeah, I'm going to finish my PhD in a couple of years, and then I'm going to get a postdoc, and then after that I figure I'll apply to faculty jobs.”",
+          "zh": "过了几分钟又说：“对了，我打算两年后读完博士，然后做博士后，再申请教职。”"
+        },
+        {
+          "id": "C004",
+          "start": 20.15,
+          "end": 30.76,
+          "en": "If you believe in one part of your brain that this world-changing technology is coming, you should also believe it in other parts of your brain.",
+          "zh": "如果你大脑的一部分相信这项改变世界的技术就要来了，那大脑的其他部分也该相信。"
+        },
+        {
+          "id": "C005",
+          "start": 30.76,
+          "end": 36.56,
+          "en": "I don't know what an academic job is going to look like in 10 or 20 years.",
+          "zh": "我不知道 10 年、20 年后学术工作会是什么样。"
+        },
+        {
+          "id": "C006",
+          "start": 36.56,
+          "end": 45.22,
+          "en": "I don't know what any job is going to look like in 10 or 20 years, but I am very sure it is going to look very different than it does today.",
+          "zh": "我也不知道任何工作 10 年、20 年后会是什么样，但我非常确定，会和今天很不一样。"
+        },
+        {
+          "id": "C007",
+          "start": 45.22,
+          "end": 56.83,
+          "en": "So you should be planning with an assumption that your current career path is not a stable one.",
+          "zh": "所以做规划时，你应该假设：你现在的职业路径并不稳定。"
+        },
+        {
+          "id": "C008",
+          "start": 56.83,
+          "end": 62.51,
+          "en": "People often make life decisions balancing risk and reward, right?",
+          "zh": "人们做人生决定时，常在风险和回报之间权衡，对吧？"
+        },
+        {
+          "id": "C009",
+          "start": 62.51,
+          "end": 68.54,
+          "en": "You choose the safe option over the one where maybe the best possible outcome is better.",
+          "zh": "你会选稳妥的那条路，而不选“最好结果可能更好”的那条。"
+        },
+        {
+          "id": "C010",
+          "start": 68.54,
+          "end": 79.63,
+          "en": "If AI is going to cause large-scale disruption, then there's a high baseline level of unavoidable risk.",
+          "zh": "如果 AI 会带来大规模冲击，那就有一个很高的、躲不开的基础风险。"
+        },
+        {
+          "id": "C011",
+          "start": 79.63,
+          "end": 82.12,
+          "en": "The safe option is not actually the safe option.",
+          "zh": "所谓稳妥的选项，其实并不稳妥。"
+        },
+        {
+          "id": "C012",
+          "start": 82.12,
+          "end": 95.09,
+          "en": "So what you're actually doing is you're just sacrificing potential reward without actually buying more safety.",
+          "zh": "你实际上只是牺牲了潜在回报，却没换来更多安全。"
+        },
+        {
+          "id": "C013",
+          "start": 95.09,
+          "end": 106.4,
+          "en": "Totally separate from AI, people are way too risk-averse, but especially in this context, you should do the interesting thing instead of the safe thing.",
+          "zh": "就算不谈 AI，人们也太怕风险了；在当下这个背景下，更应该做有意思的事，而不是稳妥的事。"
+        },
+        {
+          "id": "C014",
+          "start": 106.4,
+          "end": 121.12,
+          "en": "If you have a limited time to contribute and the stakes are high, you should do something that you're going to be proud of.",
+          "zh": "如果你能做贡献的时间有限、赌注又很高，那就做一件你将来会为之骄傲的事。"
+        },
+        {
+          "id": "C015",
+          "start": 121.12,
+          "end": 131.21,
+          "en": "After you've retired to your villa in the Dyson swarm, you want to feel somehow that you helped us get to the good outcome.",
+          "zh": "等你退休、住进戴森云里的别墅时，你会希望觉得：是自己帮大家走到了好的结局。"
+        },
+        {
+          "id": "C016",
+          "start": 131.21,
+          "end": 135.6,
+          "en": "You should choose projects that, looking back, will have mattered.",
+          "zh": "要选那些回头看时真正有分量的项目。"
+        },
+        {
+          "id": "C017",
+          "start": 135.6,
+          "end": 148.0,
+          "en": "This means that you should prefer projects that will positively shift the trajectory post-AGI rather than induce a transient change in the near term.",
+          "zh": "也就是说，优先选能在 AGI 之后仍正向改变轨迹的项目，而不是只在短期内带来一时变化的项目。"
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "009-e0",
+      "phrase": "orders of magnitude",
+      "zh": "数量级：每差 10 倍算一个数量级",
+      "sid": "A003",
+      "at": {
+        "t": 27.15,
+        "label": "片段1 0:27"
+      },
+      "snippet": "Each tick on the y-axis here is two orders of magnitude larger than the one below it.",
+      "keys": [
+        "order of magnitude 数量级",
+        "10-million-fold 一千万倍"
+      ],
+      "collocations": [
+        "two orders of magnitude larger",
+        "increased about 10-million-fold"
+      ],
+      "context": {
+        "zh": "他用它解释对数坐标：纵轴每格差 100 倍。",
+        "en": ""
+      },
+      "example": {
+        "en": "The sensitivity of this assay is two orders of magnitude higher than culture.",
+        "zh": "这种检测的灵敏度比培养法高两个数量级。"
+      }
+    },
+    {
+      "id": "009-e1",
+      "phrase": "back-of-the-envelope estimate",
+      "zh": "粗略估算：用几个已知数快速算出量级",
+      "sid": "A006",
+      "at": {
+        "t": 53.1,
+        "label": "片段1 0:53"
+      },
+      "snippet": "My own back-of-the-envelope estimate: if you imagine that every synapse does one flop per millisecond, then you get about one trillion petaflops of compute in the human brain over a lifetime,",
+      "keys": [
+        "back-of-the-envelope 粗算的",
+        "estimate 估计"
+      ],
+      "collocations": [
+        "my own back-of-the-envelope estimate",
+        "a rough plausible range"
+      ],
+      "context": {
+        "zh": "他用“每个突触每毫秒一次运算”粗算人脑一生的计算量。",
+        "en": ""
+      },
+      "example": {
+        "en": "A back-of-the-envelope estimate suggests we need about 300 patients per arm.",
+        "zh": "粗算一下，每组大约需要 300 名患者。"
+      }
+    },
+    {
+      "id": "009-e2",
+      "phrase": "time horizon",
+      "zh": "时间尺度：AI 以 50% 成功率能完成的任务，人类要做多久",
+      "sid": "A011",
+      "at": {
+        "t": 102.85,
+        "label": "片段1 1:42"
+      },
+      "snippet": "Here's a recent study from an organization called METR, looking at the time scale of diverse software tasks that AI models can perform unaided with 50% probability of success.",
+      "keys": [
+        "unaided 无人帮助的",
+        "with 50% probability of success 成功率 50%"
+      ],
+      "collocations": [
+        "the time horizon of software tasks",
+        "perform unaided"
+      ],
+      "context": {
+        "zh": "METR 用“人做要多久”来度量 AI 能独立完成的任务长度。",
+        "en": ""
+      },
+      "example": {
+        "en": "The model can now handle tasks with a time horizon of several hours, but only in software.",
+        "zh": "模型现在能完成时间尺度为数小时的任务，但仅限软件领域。"
+      }
+    },
+    {
+      "id": "009-e3",
+      "phrase": "research taste",
+      "zh": "研究品味：判断什么问题值得做、什么结果可信",
+      "sid": "B003",
+      "at": {
+        "t": 13.59,
+        "label": "片段2 0:13"
+      },
+      "snippet": "Luckily, at the moment, a grad student who's brilliant but has surprisingly poor research taste, so I still feel like I'm doing something.",
+      "keys": [
+        "taste 品味",
+        "gifted at execution 执行力极强"
+      ],
+      "collocations": [
+        "surprisingly poor research taste",
+        "brilliant but…"
+      ],
+      "context": {
+        "zh": "他说 AI 执行力极强，但研究品味还差，所以人还有事做。",
+        "en": ""
+      },
+      "example": {
+        "en": "AI can run the analysis, but choosing the right clinical question still takes research taste.",
+        "zh": "AI 能跑分析，但选对临床问题仍需要研究品味。"
+      }
+    },
+    {
+      "id": "009-e4",
+      "phrase": "writing is thinking",
+      "zh": "写作就是思考；把写作外包，就是把思考外包",
+      "sid": "B021",
+      "at": {
+        "t": 122.09,
+        "label": "片段2 2:02"
+      },
+      "snippet": "It's because writing is thinking, and if you outsource your writing, then what you've actually done is you've outsourced your thinking, and you won't actually understand what's going on.",
+      "keys": [
+        "outsource 外包",
+        "writing 写作"
+      ],
+      "collocations": [
+        "outsource your thinking",
+        "use them to tell you all the ways you're wrong"
+      ],
+      "context": {
+        "zh": "这是问答环节里流传最广的一句。",
+        "en": ""
+      },
+      "example": {
+        "en": "I write the first draft myself, because writing is thinking; then I ask AI where I'm wrong.",
+        "zh": "初稿我自己写，因为写作就是思考；然后让 AI 指出我错在哪里。"
+      }
+    },
+    {
+      "id": "009-e5",
+      "phrase": "risk-averse",
+      "zh": "规避风险的、怕冒险的",
+      "sid": "C013",
+      "at": {
+        "t": 95.09,
+        "label": "片段3 1:35"
+      },
+      "snippet": "Totally separate from AI, people are way too risk-averse, but especially in this context, you should do the interesting thing instead of the safe thing.",
+      "keys": [
+        "risk-averse 怕风险的",
+        "the safe option 稳妥的选项"
+      ],
+      "collocations": [
+        "people are way too risk-averse",
+        "the safe option is not actually the safe option"
+      ],
+      "context": {
+        "zh": "他认为在大变局里，“稳妥”只牺牲回报、不换来安全。",
+        "en": ""
+      },
+      "example": {
+        "en": "Surgeons are trained to be risk-averse in the OR, but career choices may need a different calculus.",
+        "zh": "外科医生在手术室里被训练得规避风险，但职业选择也许要换一种算法。"
+      }
+    }
+  ],
+  "ideas": [
+    {
+      "id": "i1",
+      "front": {
+        "zh": "对数坐标上的直线：算力和任务长度都在指数增长",
+        "en": "Straight lines on log plots."
+      },
+      "label": "speaker",
+      "quoteLabel": "他说：",
+      "quote": {
+        "en": "And the key thing to observe is that it is increasing exponentially.",
+        "zh": "关键要看的是：它在指数式增长。"
+      },
+      "meaning": {
+        "zh": "他给了两条曲线：最大模型训练算力十年约一千万倍，正接近他粗算的“人脑一生计算量”；METR 测的 AI 可独立完成的软件任务长度也在指数增长。两条曲线的趋势有独立数据支持，但具体倍数有口径差异，而且“算力接近人脑”只是量级类比——他本人也说这既不充分、可能也不必要。",
+        "en": ""
+      },
+      "example": {
+        "zh": "看到“AI 已超越人脑”的标题时，先问：比的是算力还是能力？用的是哪个人脑估计？任务是软件还是临床？",
+        "en": ""
+      },
+      "at": {
+        "sid": "A015",
+        "t": 138.03,
+        "label": "片段1 2:18"
+      }
+    },
+    {
+      "id": "i2",
+      "front": {
+        "zh": "把 AI 当“执行力强、品味差的研究生”，你来当 PI",
+        "en": "Treat the model like an eager grad student; you are the PI."
+      },
+      "label": "speaker",
+      "quoteLabel": "他说：",
+      "quote": {
+        "en": "Please don't use them to write the first draft, but please do use them to tell you all the ways you're wrong.",
+        "zh": "请不要让它们写初稿；但一定要让它们指出你错在哪里。"
+      },
+      "meaning": {
+        "zh": "他的用法很具体：用 AI 头脑风暴、迭代分析、现做仪表盘出图、给写作挑错；他自己已不写代码。但初稿自己写，因为“写作就是思考”。这与 ICMJE 要求（AI 不能署名、须披露、人负全责）方向一致；也有学者反对把“写作”与“思考”画等号。",
+        "en": ""
+      },
+      "example": {
+        "zh": "写论文讨论部分：自己先写一版，再让 AI 扮演苛刻审稿人列出漏洞，最后自己决定改什么。",
+        "en": ""
+      },
+      "at": {
+        "sid": "B012",
+        "t": 57.0,
+        "label": "片段2 0:57"
+      }
+    },
+    {
+      "id": "i3",
+      "front": {
+        "zh": "“稳妥”不再稳妥：选完成时仍有意义的项目",
+        "en": "The safe option is not actually safe."
+      },
+      "label": "analysis",
+      "quoteLabel": "他说：",
+      "quote": {
+        "en": "The safe option is not actually the safe option.",
+        "zh": "所谓稳妥的选项，其实并不稳妥。"
+      },
+      "meaning": {
+        "zh": "他的逻辑是：如果 AI 带来大规模冲击，就存在一个躲不开的基础风险，选“稳妥路线”只是放弃回报。这是在他对 AGI 时间表（几年内）的判断之上推出的观点，不是可检验的事实；对医生而言，执照、床旁责任和患者关系让处境与物理/计算机博士生不同，需要打折理解。",
+        "en": ""
+      },
+      "example": {
+        "zh": "选课题时问自己：两年后做完，别人用一句提示词能不能做得更好？如果能，就换一个需要真实患者、真实判断的问题。",
+        "en": ""
+      },
+      "at": {
+        "sid": "C011",
+        "t": 79.63,
+        "label": "片段3 1:19"
+      }
+    }
+  ],
+  "labels": {
+    "speaker": {
+      "zh": "讲者原意",
+      "en": "Speaker’s view"
+    },
+    "analysis": {
+      "zh": "课程分析",
+      "en": "Our analysis"
+    },
+    "open": {
+      "zh": "尚无共识",
+      "en": "No consensus"
+    }
+  },
+  "claims": [
+    {
+      "said": {
+        "en": "The compute used to train the biggest models has increased about 10-million-fold in the last decade.",
+        "zh": "十年间最大模型训练算力增长约一千万倍"
+      },
+      "at": {
+        "sid": "A004",
+        "t": 34.71,
+        "label": "片段1 0:34"
+      },
+      "kind": {
+        "zh": "讲者引用的趋势数据，量级成立，取的是上限一端。"
+      },
+      "support": {
+        "zh": "Epoch AI：前沿模型训练算力每年增长 4–5 倍；他的幻灯片标注 2010–2025 年约 4.7 倍/年。"
+      },
+      "counter": {
+        "zh": "4 的 10 次方约 100 万、5 的 10 次方约 1000 万；台湾 Jim AI Notebook 查证认为“一百万倍以上”更稳当。"
+      },
+      "judge": {
+        "zh": "读作“十年 100 万–1000 万倍”，方向与量级都对。"
+      },
+      "evidence": [
+        {
+          "zh": "Epoch 2024：4–5 倍/年。",
+          "src": "epochtrend"
+        },
+        {
+          "zh": "Jim AI Notebook：一千万是上缘。",
+          "src": "jim"
+        }
+      ]
+    },
+    {
+      "said": {
+        "en": "and that would put lifetime human compute a fraction of a grid division above the biggest model on this chart.",
+        "zh": "人脑一生计算量只比图上最大模型高不到一格"
+      },
+      "at": {
+        "sid": "A007",
+        "t": 66.13,
+        "label": "片段1 1:06"
+      },
+      "kind": {
+        "zh": "讲者自己的粗算，关键取决于人脑估计。"
+      },
+      "support": {
+        "zh": "按他“每突触每毫秒 1 次运算”的假设约 1e27 FLOP；Epoch 估计最大训练（GPT-6 Astra，2026-09）约 9.4e26，仍略低。"
+      },
+      "counter": {
+        "zh": "Carlsmith 2020 估计人脑约 1e13–1e17 FLOP/s（最可能 1e15），一生约 1e22–1e26，中心约 1e24——按这个口径，模型早已超过。"
+      },
+      "judge": {
+        "zh": "“被突破”与否取决于估计口径；而且算力相当不等于智能相当，他本人也这样说。"
+      },
+      "evidence": [
+        {
+          "zh": "Carlsmith 2020：1e13–1e17 FLOP/s。",
+          "src": "carlsmith"
+        },
+        {
+          "zh": "Epoch：Grok 4 约 5e26。",
+          "src": "epochgrok"
+        }
+      ]
+    },
+    {
+      "said": {
+        "en": "and we are now, less than a year later, already increased by a factor of 10, and past that point.",
+        "zh": "不到一年，AI 能完成的任务长度涨了 10 倍，越过“一整天工作量”"
+      },
+      "at": {
+        "sid": "A017",
+        "t": 159.79,
+        "label": "片段1 2:39"
+      },
+      "kind": {
+        "zh": "与 METR 数据大致吻合，但限定很多。"
+      },
+      "support": {
+        "zh": "METR 2026-11：合并任务集上 50% 时间尺度约每 3.6 个月翻倍；最强公开模型达数十小时量级（置信区间极宽）。"
+      },
+      "counter": {
+        "zh": "只测软件任务、50% 成功率；要求 80% 成功率时尺度短得多；METR 自己说任务集接近饱和、越来越难测。"
+      },
+      "judge": {
+        "zh": "趋势可信，但不能直接换算成“能独立处理一整天临床工作”。"
+      },
+      "evidence": [
+        {
+          "zh": "METR 2026-11-20：约 3.6 个月翻倍。",
+          "src": "metr26"
+        },
+        {
+          "zh": "METR Time Horizons 数据页。",
+          "src": "metrth"
+        }
+      ]
+    }
+  ],
+  "debate": {
+    "q": {
+      "zh": "医学博士生该不该按“几年内出现 AGI”来规划职业？",
+      "en": ""
+    },
+    "pro": {
+      "zh": "该认真对待：选能被算力放大、完成时仍有意义的课题，现在就把 AI 用进日常科研。",
+      "en": "Take it seriously: pick projects that scale with compute and use AI daily."
+    },
+    "con": {
+      "zh": "不必全盘照搬：时间表是讲者圈子的判断，医学有执照、临床责任和监管，变化节奏不同；先做可逆的小调整。",
+      "en": "Don't over-update: timelines are contested and medicine moves differently."
+    }
+  },
+  "reflect": {
+    "english": {
+      "prompt": {
+        "zh": "用两三句英语说明：在你的科研或临床工作里，哪件事你会交给 AI，哪件事你坚持自己写或自己判断？",
+        "en": "Which task would you give to AI, and which would you insist on writing or judging yourself?"
+      },
+      "starters": [
+        "I would let AI handle … because …",
+        "But I will write … myself, because writing is thinking.",
+        "I will ask AI to tell me all the ways I'm wrong about …"
+      ]
+    },
+    "prompt": {
+      "title": {
+        "zh": "继续和 AI 练英语",
+        "en": ""
+      },
+      "text": "Act as my English tutor. I studied a June 2026 Stanford talk by Anthropic researcher Jascha Sohl-Dickstein, \"Advice for a Young Investigator in the First and Last Days of the Anthropocene\". He argues that AI training compute and task length are growing exponentially, that researchers should use AI daily but not let it write their first drafts (\"writing is thinking\"), and that the safe career option may not be safe. Ask me one question at a time about how these ideas apply to a clinician-researcher in [your context]. Help me separate fact, association and speculation. Correct my English after each answer. Do not invent quotations, numbers or studies. End with a short Chinese summary."
+    },
+    "quiz": [
+      {
+        "q": {
+          "zh": "讲者说“到 2030 年算力可能是 2025 年的 1 万倍”，最准确的理解是？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "Epoch 预测 2030 年一定会训练出 2025 年 1 万倍的模型"
+          },
+          {
+            "zh": "Epoch 的 1 万倍是相对 GPT-4（2023）的“可行”规模；相对 2025 年最大训练约 400 倍"
+          },
+          {
+            "zh": "这个数字来自 METR 的任务长度研究"
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "Epoch 2024 报告的基准线是 GPT-4（约 2e25 FLOP），2e29 是“很可能可行”，取决于投资意愿；Grok 4（2025）约 5e26，故约 400 倍。",
+          "en": ""
+        }
+      },
+      {
+        "q": {
+          "zh": "METR 的“时间尺度”指的是？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "AI 完成任务实际花了多长时间"
+          },
+          {
+            "zh": "AI 以 50% 成功率能完成的任务，人类不用 AI 要做多久"
+          },
+          {
+            "zh": "AI 连续工作不出错的时长"
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "他在片段 1 特别解释：不是 AI 做了多久，而是同一任务人做要多久。",
+          "en": ""
+        }
+      },
+      {
+        "q": {
+          "zh": "关于“不要让 AI 写初稿”，下列哪项最符合本期内容？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "因为 AI 写不出像样的初稿"
+          },
+          {
+            "zh": "因为写作就是思考，外包写作等于外包思考；但可以让 AI 挑错"
+          },
+          {
+            "zh": "因为期刊禁止任何 AI 使用"
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "他在问答中说这是“为了你好，不是因为 AI 写不了”。ICMJE 允许使用 AI，但要求披露、AI 不能署名。",
+          "en": ""
+        }
+      }
+    ]
+  },
+  "medical": {
+    "title": {
+      "zh": "医学视角 · 写给临床医生与医学博士生",
+      "en": ""
+    },
+    "author": {
+      "zh": "aiai 学院 · AI 辅助整理，仅作学习讨论，不构成职业或诊疗建议。每条标注【事实】【关联】【推测】。",
+      "en": ""
+    },
+    "points": [
+      {
+        "zh": "【事实】“医生手边有 AI”不等于“医生+AI 更好”。一项 50 名医生参加的随机试验（JAMA Netw Open 2024）中，可用 GPT-4 的医生诊断推理得分中位数 76%，只用常规资源的 74%，差异不显著；而 GPT-4 单独作答比常规组高 16 个百分点。这正对应他说的“和模型合作像当 PI”：怎样布置任务、怎样核对，本身是一门要练的技能。",
+        "en": ""
+      },
+      {
+        "zh": "【事实】医学期刊对 AI 写作已有明确规则。ICMJE 要求作者在投稿时披露是否及如何使用 AI；聊天机器人不能署名，因为它无法为准确性和原创性负责；人对所有内容负全责，且不能把 AI 生成内容当作原始文献引用。他“初稿自己写、让 AI 挑错”的做法，与这些规则方向一致。",
+        "en": ""
+      },
+      {
+        "zh": "【关联】METR 的任务长度曲线只覆盖软件任务、50% 成功率。临床决策的容错率远低于 50%，他自己也说，要求 80% 或 90% 成功率要把时间表往后推一两年；而且医疗场景还要过真实世界验证和监管。所以“AI 能独立做 40 小时的软件活”不能直接翻译成“AI 能独立管一个急诊班”。",
+        "en": ""
+      },
+      {
+        "zh": "【关联】“算力逼近人脑一生”是量级类比，不是能力证据。人脑计算量的估计本身跨越好几个数量级（Carlsmith 2020：1e13–1e17 FLOP/s），选不同口径，结论可以从“早已超过”变成“还差一点”。读这类图时，像读替代终点一样问：它和我们真正关心的结局（这里是“能做好医学工作”）之间，有多少证据相连？",
+        "en": ""
+      },
+      {
+        "zh": "【推测】把他的选题建议翻译到医学：两年后才完成、且主要靠公开数据和常规分析的课题，最容易被下一代模型“一句提示词”追上；需要真实患者、前瞻性数据、临床判断、伦理审查和团队执行的问题，更可能在完成时仍有意义。对医生来说，“稳妥不再稳妥”要打折理解——执照、床旁责任和医患关系是他面对的物理/计算机博士生所没有的缓冲。",
+        "en": ""
+      }
+    ]
+  },
+  "sources": [
+    "video",
+    "xsrc",
+    "conf",
+    "transcript",
+    "xbio",
+    "diffusion",
+    "epochtrend",
+    "epochgrok",
+    "epoch2030",
+    "carlsmith",
+    "metr26",
+    "metrth",
+    "taowiki",
+    "tao",
+    "quanta",
+    "jim",
+    "atlas",
+    "goh",
+    "icmje",
+    "writing",
+    "notwriting",
+    "metr25"
+  ],
+  "sourceMap": {
+    "video": {
+      "title": "Stanford HAI · 2026 Conference on Physics and AI: Jascha Sohl-Dickstein（2026-06-12 录制，2026-06-30 上传，YouTube 官方完整演讲，45:14）",
+      "url": "https://www.youtube.com/watch?v=3LZN2UUxDos",
+      "note": {
+        "zh": "本课三段视频由 aiai 学院从该演讲原始画面剪辑（片段 1 ≈ 原演讲 4:05–5:42 + 6:01–7:12；片段 2 ≈ 15:36–16:13 + 24:04–25:22 + 问答 40:38–40:53；片段 3 ≈ 25:24–27:52），画面中英字幕为课程制作。完整语境请看原演讲。"
+      }
+    },
+    "xsrc": {
+      "title": "本课视频源文件：X 上转发的完整演讲录像（原始画面、无字幕叠加，约 44:35，片头约 38 秒介绍被裁去）",
+      "url": "https://x.com/udmrzn/status/2112569724379033923"
+    },
+    "conf": {
+      "title": "Stanford · 2026 Conference on Physics and AI（PAI26）会议页",
+      "url": "https://events.stanford.edu/event/2026-conference-on-physics-and-ai-pai26"
+    },
+    "transcript": {
+      "title": "ViewRank · 本演讲 YouTube 自动字幕全文（带时间戳，第三方整理，用于核对原声）",
+      "url": "https://viewrankai.com/tools/youtube-transcript/3LZN2UUxDos"
+    },
+    "xbio": {
+      "title": "Jascha Sohl-Dickstein 的 X 主页（自述：Member of the technical staff @ Anthropic；扩散模型提出者之一）",
+      "url": "https://x.com/jaschasd"
+    },
+    "diffusion": {
+      "title": "Sohl-Dickstein J, et al. ICML 2015 · Deep Unsupervised Learning using Nonequilibrium Thermodynamics（扩散模型原始论文，arXiv 1503.03585）",
+      "url": "https://arxiv.org/abs/1503.03585"
+    },
+    "epochtrend": {
+      "title": "Epoch AI（2024-05-28）· 前沿模型训练算力每年增长 4–5 倍",
+      "url": "https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year"
+    },
+    "epochgrok": {
+      "title": "Epoch AI 模型页 · Grok 4（2025-07）训练算力估计 5.0e26 FLOP",
+      "url": "https://epoch.ai/models/grok-4"
+    },
+    "epoch2030": {
+      "title": "Epoch AI（2024-08-20）· Can AI scaling continue through 2030?（2030 年 2e29 FLOP 训练“可行”，约为 GPT-4 的 1 万倍）",
+      "url": "https://epoch.ai/publications/can-ai-scaling-continue-through-2030"
+    },
+    "carlsmith": {
+      "title": "Carlsmith J. Open Philanthropy 2020 · 匹配人脑需要多少算力？（1e13–1e17 FLOP/s，最可能约 1e15）",
+      "url": "https://www.openphilanthropy.org/research/how-much-computational-power-does-it-take-to-match-the-human-brain/"
+    },
+    "metr26": {
+      "title": "METR（2026-11-20）· 能力更新：TH1.1+TH2 合并任务集上，50% 时间尺度约每 3.6 个月翻倍",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    "metrth": {
+      "title": "METR · 前沿模型任务时间尺度（Time Horizons）数据页（2026-09-08 后不再主动更新）",
+      "url": "https://metr.org/time-horizons/"
+    },
+    "taowiki": {
+      "title": "Terence Tao 等维护 · AI contributions to Erdős problems（自述“不是基准测试”，有选择偏倚）",
+      "url": "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems"
+    },
+    "tao": {
+      "title": "Terence Tao（Mastodon，2025-12-26）· AI 先摘下的是“最低垂的果实”，几题事后发现早有人解过",
+      "url": "https://mathstodon.xyz/@tao/115788262274999408"
+    },
+    "quanta": {
+      "title": "Quanta Magazine（2026-08-03）· 为什么传奇的 Erdős 问题正在被 AI 攻破",
+      "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803"
+    },
+    "jim": {
+      "title": "台湾 Jim AI Notebook（2026-10-22）· 本演讲中文解读视频，说明栏逐条查证（“十年一千万倍是上缘”“2030 年对 2025 年约四百倍”）；其 11:19 章节即“每天用 AI 工具，可是写作就是思考”",
+      "url": "https://www.youtube.com/watch?v=6ymCbelGu-U"
+    },
+    "atlas": {
+      "title": "Atlasnote（2026-10-21）· 本演讲整理，指出 Epoch 报告的比较基准是 GPT-4 而非 2025 年",
+      "url": "https://atlasnote.ai/zh-CN/articles/jascha-sohl-dickstein-ai-research-career"
+    },
+    "goh": {
+      "title": "Goh E, et al. JAMA Netw Open 2024 · 大语言模型对医生诊断推理的影响：随机临床试验（50 名医生）",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395"
+    },
+    "icmje": {
+      "title": "ICMJE 推荐规范 · 作者使用 AI：须披露、AI 不能署名、人对内容负全责",
+      "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html"
+    },
+    "writing": {
+      "title": "Nature Reviews Bioengineering 社论（2025-06-16）· Writing is thinking",
+      "url": "https://www.nature.com/articles/s44222-025-00323-4"
+    },
+    "notwriting": {
+      "title": "Nature Reviews Bioengineering 评论（2026-05-13）· Thinking is not only writing（反方观点）",
+      "url": "https://www.nature.com/articles/s44222-026-00447-1"
+    },
+    "metr25": {
+      "title": "Becker J, Rush N, et al. METR 2025 · 早期 2025 年 AI 工具对资深开源开发者效率的随机试验（arXiv 2507.09089）",
+      "url": "https://arxiv.org/abs/2507.09089"
+    }
+  },
+  "further": [
+    {
+      "title": "Stanford HAI · 完整演讲（YouTube）",
+      "url": "https://www.youtube.com/watch?v=3LZN2UUxDos",
+      "zh": "回到完整语境（含问答）"
+    },
+    {
+      "title": "METR 2026-11 能力更新",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "zh": "任务长度曲线的最新数据与局限"
+    },
+    {
+      "title": "Writing is thinking（Nat Rev Bioeng 2025）",
+      "url": "https://www.nature.com/articles/s44222-025-00323-4",
+      "zh": "“写作就是思考”的期刊社论"
+    }
+  ],
+  "editor": {
+    "zh": "aiai 学院整理的双语文稿、事实核查与练习；视频由课程从 Stanford HAI 发布的演讲原始画面剪辑，仅作非商业学习预览。课程与讲者、Stanford HAI 及 Anthropic 无隶属或背书关系；内容不构成职业、医疗或投资建议。",
+    "en": ""
+  },
+  "revisions": [
+    {
+      "v": "1.0.0",
+      "date": "2026-12-20",
+      "note": {
+        "zh": "预览版：三段自托管 HLS 视频（内嵌中英字幕）、55 句中英逐句同步文稿、事实核查与医学视角。",
+        "en": ""
+      }
+    }
+  ],
+  "layout": "deck",
+  "cover": {
+    "series": {
+      "zh": "AI VOICES · AI 大师访谈与思想课",
+      "en": "Watch in English. Think in depth. Learn with AI."
+    },
+    "issue": {
+      "zh": "第 9 期（预览版）",
+      "no": "AI VOICES 009"
+    },
+    "theme": {
+      "zh": "本期主题：AI 时代的青年研究者"
+    },
+    "extra": {
+      "zh": "三段原声 · 中英逐句同步"
+    },
+    "titleLines": [
+      "AI 越来越强，",
+      "[青年研究者]",
+      "该怎么选？"
+    ],
+    "who": {
+      "zh": "扩散模型提出者之一、Anthropic 研究员 Jascha Sohl-Dickstein 在斯坦福物理与 AI 大会上的演讲：算力与任务长度的指数曲线、他每天怎样用 AI，以及“稳妥不再稳妥”。"
+    },
+    "dateline": {
+      "zh": "演讲：2026-06-12 · Stanford PAI26｜课程整理：2026-12-20（预览版，未正式发布）"
+    },
+    "image": {
+      "src": "../assets/voices/voices009-coverv1.0.webp",
+      "fallback": "../assets/voices/voices009-coverv1.0.webp",
+      "alt": "Jascha Sohl-Dickstein 在斯坦福 PAI26 会场演讲",
+      "credit": {
+        "zh": "视频截图 · 原视频 © Stanford HAI / 讲者。"
+      }
+    },
+    "honesty": {
+      "zh": "更正：中文社交平台的剪辑常称他为“Claude 首席科学家”，不准确——他是 Anthropic 的研究员（技术团队成员）。这是 2026 年 6 月的个人观点演讲，不是研究结论；讲者任职于 Anthropic，他提到的 Claude 是该公司产品。本课不构成职业建议。"
+    },
+    "background": {
+      "zh": "先听三段原声，再在第 4 章把每个数字分成：证据支持 / 关联·部分成立 / 观点·推测。"
+    },
+    "facts": [
+      {
+        "n": "3 段",
+        "zh": "原声剪辑 · 共约 7.5 分钟"
+      },
+      {
+        "n": "55 句",
+        "zh": "中英逐句同步文稿"
+      },
+      {
+        "n": "10 条",
+        "zh": "事实核查，附来源与日期"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "no": 1,
+      "zh": "一个问题",
+      "en": "THE QUESTION"
+    },
+    {
+      "no": 2,
+      "zh": "原声与逐句文稿",
+      "en": "WATCH & LISTEN",
+      "h2": "三段原声：指数曲线、每天用 AI、稳妥不再稳妥",
+      "dek": "左边看视频（画面已有内嵌中英字幕），右边看随原声高亮的逐句文稿。点任一句跳转回听，可切换中英显示。"
+    },
+    {
+      "no": 3,
+      "zh": "三个大想法",
+      "en": "THREE BIG IDEAS",
+      "h2": "把演讲变成可以检验的观点",
+      "dek": "翻开卡片：看他的原话、课程解读，以及一个可以落到科研或临床的例子。"
+    },
+    {
+      "no": 4,
+      "zh": "事实核查台",
+      "en": "THINK & VERIFY",
+      "h2": "他说了什么，证据说到哪里",
+      "dek": "每个说法都标为：证据支持 / 关联·部分成立 / 观点·推测，并附可点开的原始来源。"
+    },
+    {
+      "no": 5,
+      "zh": "课堂与医学视角",
+      "en": "REFLECT & PRACTICE",
+      "h2": "动手练：从听懂到会用",
+      "dek": "先改写三个“坏提示”，再做小测和英语练笔；最后读医学视角，看这对临床医生和医学博士生意味着什么。"
+    }
+  ],
+  "glossary": {
+    "2": [
+      {
+        "t": "FLOP",
+        "d": "浮点运算次数（训练总计算量）"
+      },
+      {
+        "t": "time horizon",
+        "d": "时间尺度（METR 指标）"
+      },
+      {
+        "t": "PI",
+        "d": "课题组长 / 项目负责人"
+      }
+    ],
+    "4": [
+      {
+        "t": "AGI",
+        "d": "通用人工智能"
+      },
+      {
+        "t": "Epoch AI",
+        "d": "AI 趋势研究机构"
+      },
+      {
+        "t": "METR",
+        "d": "AI 能力评测机构"
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "zh": "回到完整演讲",
+      "en": ""
+    },
+    "note": {
+      "zh": "这三段剪自 45 分钟的完整演讲：片段 1 ≈ 原演讲 4:05–5:42 + 6:01–7:12（中间删去约 20 秒“欢迎提问”的插话）；片段 2 ≈ 15:36–16:13 + 24:04–25:22 + 问答 40:38–40:53；片段 3 ≈ 25:24–27:52。未收入的部分包括：Erdős 数学问题（约 7:36）、AGI 时间表与“奥弗顿之窗”（约 9:49）、Epoch 2030 外推与“早期小决定的大杠杆”（约 28:17）、推荐的研究方向（约 33:28）和现场问答。原视频时间点按 YouTube 版换算，误差约 ±2 秒。",
+      "en": ""
+    },
+    "items": [
+      {
+        "at": {
+          "sid": "A001",
+          "t": 0,
+          "label": "片段1 0:00"
+        },
+        "zh": "片段 1 · 训练算力与“人脑一生”的圈"
+      },
+      {
+        "at": {
+          "sid": "A010",
+          "t": 97.19,
+          "label": "片段1 1:37"
+        },
+        "zh": "片段 1 · METR：AI 能独立完成的任务长度"
+      },
+      {
+        "at": {
+          "sid": "B001",
+          "t": 0,
+          "label": "片段2 0:00"
+        },
+        "zh": "片段 2 · 我每天和 Claude 一起工作"
+      },
+      {
+        "at": {
+          "sid": "B020",
+          "t": 114.53,
+          "label": "片段2 1:54"
+        },
+        "zh": "片段 2 · 问答：写作就是思考"
+      },
+      {
+        "at": {
+          "sid": "C001",
+          "t": 0,
+          "label": "片段3 0:00"
+        },
+        "zh": "片段 3 · 那个研究生的故事"
+      },
+      {
+        "at": {
+          "sid": "C011",
+          "t": 79.63,
+          "label": "片段3 1:19"
+        },
+        "zh": "片段 3 · 稳妥的选项并不稳妥"
+      }
+    ]
+  },
+  "ideaLabels": {
+    "speaker": {
+      "zh": "讲者观点",
+      "d": "对演讲内容的有来源概括，附原声时间点。"
+    },
+    "analysis": {
+      "zh": "课程分析",
+      "d": "结合文献的解读与应用，不是讲者原话。"
+    },
+    "open": {
+      "zh": "待检验",
+      "d": "超出现有共识，需要更多证据。"
+    }
+  },
+  "contrast": {
+    "title": {
+      "zh": "“人脑一生的计算量”被突破了吗？",
+      "en": ""
+    },
+    "left": {
+      "k": "他的说法",
+      "zh": "按“每个突触每毫秒一次运算”粗算，人脑一生约 1e27 FLOP，只比图上最大模型高不到一格——模型正在接近人脑。"
+    },
+    "right": {
+      "k": "证据能说到哪",
+      "zh": "Epoch 估计最大训练约 9.4e26（2026-09），按他的口径仍略低；按 Carlsmith 2020 的中心估计（约 1e24）早已超过。算力相当也不等于智能相当。"
+    },
+    "at": {
+      "sid": "A006",
+      "t": 53.1,
+      "label": "片段1 0:53"
+    },
+    "note": {
+      "zh": "左栏转述讲者观点，右栏为课程核对（Epoch AI；Carlsmith 2020）。",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/voices009-computev1.0.svg",
+      "alt": "对数坐标示意：最大模型训练算力与几种人脑一生计算量估计",
+      "cap": {
+        "zh": "同一张图，换一个人脑估计，结论就变了。",
+        "en": ""
+      },
+      "credit": "课程原创示意图"
+    }
+  },
+  "factcheck": {
+    "stamp": {
+      "en": "THINK & VERIFY",
+      "zh": "来源与判断"
+    },
+    "filters": [
+      {
+        "id": "all",
+        "zh": "全部"
+      },
+      {
+        "id": "ok",
+        "zh": "证据支持"
+      },
+      {
+        "id": "open",
+        "zh": "关联·部分成立"
+      },
+      {
+        "id": "view",
+        "zh": "观点·推测"
+      }
+    ],
+    "items": [
+      {
+        "tag": "ok",
+        "sub": "身份更正",
+        "said": {
+          "zh": "（中文短视频）“Claude 首席科学家斯坦福爆料”。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "不准确。他在 X 上自述为 Anthropic 的技术团队成员（Member of the technical staff），Stanford HAI 的视频说明写作“Jascha Sohl-Dickstein (Anthropic)”。他最知名的工作是 2015 年 ICML 扩散模型论文（第一作者）。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "B001",
+            "t": 0,
+            "label": "片段2 0:00"
+          }
+        ],
+        "src": "xbio"
+      },
+      {
+        "tag": "open",
+        "sub": "量级对 · 取上限",
+        "said": {
+          "zh": "过去十年，训练最大模型的算力增长了约一千万倍。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "Epoch AI 估计前沿训练算力每年增长 4–5 倍，十年约 100 万–1000 万倍；他的幻灯片标注 2010–2025 年约 4.7 倍/年。台湾 Jim AI Notebook 查证认为“一千万是上缘，一百万倍以上较稳当”。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A004",
+            "t": 34.71,
+            "label": "片段1 0:34"
+          }
+        ],
+        "src": "epochtrend"
+      },
+      {
+        "tag": "view",
+        "sub": "粗算 · 依赖口径",
+        "said": {
+          "zh": "（中文短视频）模型训练算力已“突破”人脑一生的计算量。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "他本人说的是“正在接近”，并强调这既不充分、可能也不必要。按他的假设人脑一生约 1e27 FLOP；Epoch 估计目前最大训练约 9.4e26（GPT-6 Astra，2026-09，Likely）。按 Carlsmith 2020 的人脑估计（1e13–1e17 FLOP/s，最可能 1e15）则一生约 1e22–1e26，模型早已超过。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A005",
+            "t": 44.11,
+            "label": "片段1 0:44"
+          },
+          {
+            "sid": "A007",
+            "t": 66.13,
+            "label": "片段1 1:06"
+          },
+          {
+            "sid": "A009",
+            "t": 85.49,
+            "label": "片段1 1:25"
+          }
+        ],
+        "src": "carlsmith"
+      },
+      {
+        "tag": "ok",
+        "sub": "趋势成立 · 限定多",
+        "said": {
+          "zh": "AI 能独立完成的任务长度在指数增长；不到一年涨了 10 倍，越过一整天的工作量。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "METR 2026-11 更新：合并任务集上 50% 时间尺度约每 3.6 个月翻倍（95% CI 2.1–4.9 个月），最强公开模型达数十小时量级但置信区间极宽。限定：只测软件任务、50% 成功率；METR 自述任务集接近饱和、越来越难测。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A011",
+            "t": 102.85,
+            "label": "片段1 1:42"
+          },
+          {
+            "sid": "A015",
+            "t": 138.03,
+            "label": "片段1 2:18"
+          },
+          {
+            "sid": "A017",
+            "t": 159.79,
+            "label": "片段1 2:39"
+          }
+        ],
+        "src": "metr26"
+      },
+      {
+        "tag": "open",
+        "sub": "属实 · 看口径",
+        "said": {
+          "zh": "（原演讲约 8:39，未收入剪辑）最近约 7 个月，AI 开始解决 Erdős 留下的公开数学问题。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "他的幻灯片统计（引 Tao 维护的 wiki，2026-06-09）：有 AI 参与的首个完整解答从 0 到 56 题，其中约 27 题基本为 AI 自主。但 Tao 指出 AI 先摘的是“最低垂的果实”，多题事后发现早有文献解过；DeepMind 论文也说这些题“未解”更多因为冷门而非困难。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "A010",
+            "t": 97.19,
+            "label": "片段1 1:37"
+          }
+        ],
+        "src": "taowiki"
+      },
+      {
+        "tag": "view",
+        "sub": "口径错位",
+        "said": {
+          "zh": "（原演讲约 28:44，未收入剪辑）Epoch AI 外推：2030 年算力可能是 2025 年的 1 万倍。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "Epoch 2024-08 报告的基准是 GPT-4（约 2e25 FLOP），结论是 2030 年 2e29 FLOP 的训练“很可能可行”（取决于投资意愿），他的幻灯片上标的也是相对 GPT-4。相对 2025 年最大训练（Grok 4 约 5e26）约为 400 倍，与台湾 Jim AI Notebook 的查证一致。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "C017",
+            "t": 135.6,
+            "label": "片段3 2:15"
+          }
+        ],
+        "src": "epoch2030"
+      },
+      {
+        "tag": "view",
+        "sub": "个人经验",
+        "said": {
+          "zh": "他每天和 Claude 一起工作，像带一个执行力极强、研究品味很差的研究生；他已完全不写代码。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是个人经验，无法独立验证；讲者任职于 Anthropic，Claude 是该公司产品。对照证据方向不一：METR 2025 随机试验中，资深开发者在熟悉的大型项目上用 AI 反而慢 19%。中文短视频把这段概括成“24 小时项目经理”，原话是“研究生”，而且他说人该当 PI。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "B002",
+            "t": 4.43,
+            "label": "片段2 0:04"
+          },
+          {
+            "sid": "B003",
+            "t": 13.59,
+            "label": "片段2 0:13"
+          },
+          {
+            "sid": "B013",
+            "t": 63.85,
+            "label": "片段2 1:03"
+          }
+        ],
+        "src": "metr25"
+      },
+      {
+        "tag": "open",
+        "sub": "有共识 · 也有反方",
+        "said": {
+          "zh": "不要让 AI 写初稿，因为写作就是思考；但要让它指出你错在哪里。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "与 Nature Reviews Bioengineering 社论《Writing is thinking》（2025）观点一致；ICMJE 允许使用 AI 但要求披露、AI 不能署名。反方：同刊 2026 年评论《Thinking is not only writing》认为一概排斥 AI 起草会混淆写作与思考，并加剧不平等。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "B012",
+            "t": 57.0,
+            "label": "片段2 0:57"
+          },
+          {
+            "sid": "B021",
+            "t": 122.09,
+            "label": "片段2 2:02"
+          }
+        ],
+        "src": "writing"
+      },
+      {
+        "tag": "view",
+        "sub": "观点 · 前提是 AGI 时间表",
+        "said": {
+          "zh": "如果 AI 带来大规模冲击，所谓稳妥的选项其实并不稳妥。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是建立在他“几年内出现 AGI”判断上的推理，不是可检验的事实。时间表本身有争议：他说的“旧金山 AI 圈共识”是身边观察，AI Impacts 2023 研究者调查的中位数要晚得多（Jim AI Notebook 引用为 2047 年）。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "C010",
+            "t": 68.54,
+            "label": "片段3 1:08"
+          },
+          {
+            "sid": "C011",
+            "t": 79.63,
+            "label": "片段3 1:19"
+          }
+        ],
+        "src": "jim"
+      },
+      {
+        "tag": "view",
+        "sub": "价值判断",
+        "said": {
+          "zh": "选那些回头看时真正有分量、能在 AGI 之后仍正向改变轨迹的项目。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "无法用单一研究证伪。可作为思考题：你正在做的课题，两年后完成时，是否会被一句提示词复现？",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "C016",
+            "t": 131.21,
+            "label": "片段3 2:11"
+          },
+          {
+            "sid": "C017",
+            "t": 135.6,
+            "label": "片段3 2:15"
+          }
+        ],
+        "src": "video"
+      }
+    ],
+    "evidenceTitle": {
+      "zh": "深读三组：数字从哪里来",
+      "en": ""
+    },
+    "takeaway": {
+      "zh": "读 AI 演讲里的数字，先问三件事：比的基准是谁？测的是什么任务、多高成功率？这是讲者的估算，还是独立数据？讲者与话题的利益关系，也是判断的一部分。"
+    }
+  },
+  "practice": {
+    "pairs": [
+      {
+        "bad": "帮我写这篇论文的讨论部分。",
+        "good": "这是我自己写的讨论初稿。请扮演苛刻的审稿人：列出 5 个最可能被质疑的论证漏洞，每个说明理由，并指出哪些句子过度推断了因果。不要替我重写。",
+        "why": "初稿自己写，让 AI 当挑错的人——这正是他说的“让它告诉你错在哪里”。"
+      },
+      {
+        "bad": "AI 是不是已经超过人脑了？",
+        "good": "请分别列出：①目前最大模型训练算力的估计值及来源；②人脑计算量的几种主流估计（FLOP/s）及来源；③这两者比较时的主要局限。标出你不确定的数字。",
+        "why": "把“超过人脑”拆成可核对的数字和口径，才能判断标题党。"
+      },
+      {
+        "bad": "帮我分析这批数据。",
+        "good": "请先写分析计划（变量定义、缺失值处理、模型与理由），等我确认后再生成代码，并做一个单页仪表盘：主要结果图 + 3 个可以手算核对的检查点。",
+        "why": "像 PI 一样先界定任务和预期，再让 AI 执行；仪表盘是他自己的用法。"
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "zh": "如果你相信“几年内 AI 会大幅改变科研”，你现在的博士课题里，哪一部分最可能被下一代模型直接做掉？哪一部分只有你能做？"
+    },
+    {
+      "zh": "“写作就是思考”和“AI 起草能减少语言不平等”，两种观点你更认同哪一个？在你写论文的流程里怎样兼顾？"
+    }
+  ],
+  "closing": {
+    "line": {
+      "zh": "曲线在变陡，但选什么问题、写下自己的思考、为结果负责，仍是研究者的事。",
+      "en": ""
+    },
+    "homework": {
+      "zh": "本周写一段 300 字的研究想法初稿，全程不用 AI；写完后再让 AI 扮演审稿人挑错，记录它指出了哪些你没想到的问题。",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/evidence-notes.svg",
+      "alt": "观察、推断、待核实三栏学习笔记",
+      "credit": "课程原创示意图"
+    }
+  },
+  "aiImageNote": {
+    "zh": "封面为视频截图；示意图为课程原创 SVG。",
+    "en": ""
+  },
+  "learningMode": "transcript",
+  "blindPrompt": "先不看文稿听片段 1 前一分钟：纵轴每一格相差多少倍？十年里最大模型训练算力涨了多少倍？",
+  "syncedParaphrase": false,
+  "captionLanguage": "en"
+}
