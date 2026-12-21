@@ -1132,7 +1132,7 @@
       "v": "1.0.0",
       "date": "2026-12-20",
       "note": {
-        "zh": "预览版：三段自托管 HLS 视频（内嵌中英字幕）、55 句中英逐句同步文稿、事实核查与医学视角。",
+        "zh": "三段自托管 HLS 视频（内嵌中英字幕）、55 句中英逐句同步文稿、事实核查与医学视角。",
         "en": ""
       }
     }
@@ -1144,7 +1144,7 @@
       "en": "Watch in English. Think in depth. Learn with AI."
     },
     "issue": {
-      "zh": "第 9 期（预览版）",
+      "zh": "第 9 期",
       "no": "AI VOICES 009"
     },
     "theme": {
@@ -1162,7 +1162,7 @@
       "zh": "扩散模型提出者之一、Anthropic 研究员 Jascha Sohl-Dickstein 在斯坦福物理与 AI 大会上的演讲：算力与任务长度的指数曲线、他每天怎样用 AI，以及“稳妥不再稳妥”。"
     },
     "dateline": {
-      "zh": "演讲：2026-06-12 · Stanford PAI26｜课程整理：2026-12-20（预览版，未正式发布）"
+      "zh": "演讲：2026-06-12 · Stanford PAI26｜课程整理：2026-12-20"
     },
     "image": {
       "src": "../assets/voices/voices009-coverv1.0.webp",
