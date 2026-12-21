@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="自绘示意：指数上升的能力曲线、线性的传播与扩散直线，以及 10× 与 2027">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f1fe"/><stop offset="1" stop-color="#f0f8f8"/>
+    </linearGradient>
+    <linearGradient id="exp" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6c5ce7" stop-opacity=".35"/><stop offset="1" stop-color="#6c5ce7"/>
+    </linearGradient>
+    <linearGradient id="gap1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6c5ce7" stop-opacity=".16"/><stop offset="1" stop-color="#6c5ce7" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="gap2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0795a" stop-opacity=".16"/><stop offset="1" stop-color="#f0795a" stop-opacity=".02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g stroke="#11111812" stroke-width="1">
+    <path d="M520 780H1150M520 640H1150M520 500H1150M520 360H1150M520 220H1150"/>
+    <path d="M620 120V780M760 120V780M900 120V780M1040 120V780"/>
+  </g>
+  <path d="M540 780 C 760 770, 900 740, 990 600 S 1100 260, 1140 110 L 1140 470 L 540 760 Z" fill="url(#gap1)"/>
+  <path d="M540 760 L1140 470 L1140 640 L540 775 Z" fill="url(#gap2)"/>
+  <path d="M540 780 C 760 770, 900 740, 990 600 S 1100 260, 1140 110" fill="none" stroke="url(#exp)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M540 760 L1140 470" fill="none" stroke="#f0795a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M540 775 L1140 640" fill="none" stroke="#14b8a6" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1140" cy="110" r="14" fill="#6c5ce7"/>
+  <circle cx="1140" cy="110" r="30" fill="none" stroke="#6c5ce7" stroke-opacity=".3" stroke-width="3"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" paint-order="stroke">
+    <text x="1120" y="175" text-anchor="end" font-size="26" fill="#5b4bd6" font-weight="600">能力 · 指数</text>
+    <text x="1120" y="455" text-anchor="end" font-size="24" fill="#c2512f">传播 · 线性</text>
+    <text x="1120" y="690" text-anchor="end" font-size="24" fill="#0f766e">扩散 · 更慢</text>
+    <text x="1000" y="380" text-anchor="end" font-size="20" fill="#5b4bd6" opacity=".8">理解鸿沟</text>
+    <text x="1000" y="610" text-anchor="end" font-size="20" fill="#c2512f" opacity=".85">部署鸿沟</text>
+    <text x="620" y="300" font-size="210" font-weight="700" fill="#6c5ce7" fill-opacity=".14" letter-spacing="-6">10×</text>
+    <text x="628" y="370" font-size="56" font-weight="600" fill="#111111" fill-opacity=".18">2027</text>
+  </g>
+</svg>
