@@ -1,0 +1,155 @@
+{
+ "candidates": [
+  "人骨骼肌调控性细胞死亡转录谱研究发表，焦亡与铜死亡信号反相关，属探索性生信分析：https://www.mdpi.com/1422-0067/27/24/11630",
+  "Respiree 可穿戴血氧监测获 FDA 510(k) 许可，厂商称按 2026 年新版脉搏血氧标准验证：https://www.globenewswire.com/news-release/2026/12/21/3425098/0/en/respiree-receives-fda-510-k-clearance-adding-spo-to-its-rs001-wearable-solution-validated-to-the-revised-2026-pulse-oximetry-performance-requirements.html",
+  "mlHealth 360 胸片 AI 分诊软件获 FDA 510(k) 许可，定位是排队分诊而非诊断，厂商自述：https://www.passionateinmarketing.com/mlhealth-360-secures-second-fda-clearance-for-ai/",
+  "Prime Intellect 开源 INTELLECT-4 大模型权重与训练栈，跑分为厂商自报且对比条件不一致：https://tsnmedia.org/prime-intellect-intellect-4-recursive-model/",
+  "NVIDIA 开源电脑操控智能体工具包 NOCA，Apache-2.0 许可，定位为研究用实验工具：https://github.com/NVIDIA/NOCA",
+  "Grady 发布常开型 AI Solaira，把手指指向与语音合成一条指令，价格未公布、厂商自述：https://startup.versaroc.co.jp/en/articles/grady-solaira-always-on-ai-launch-20261222"
+ ],
+ "date": "2026-12-22",
+ "lede": "Claude 5.6 发布，智能体开始互联，眼筛 AI 走进基层。",
+ "matrix": [
+  {
+   "action": "拿一篇待读论文的摘要，用新模型做结构化提取，和旧结果对照一次。",
+   "kind": "机会",
+   "strength": "强",
+   "text": "Claude 5.6 同价发布，Sonnet 5.6 成为免费版默认模型，日常文献与写作可直接换新。"
+  },
+  {
+   "action": "重要任务保留第二模型通道；开源智能体只在无敏感数据的机器上试。",
+   "kind": "风险",
+   "strength": "中",
+   "text": "新模型护栏收紧，个别无害请求初期可能被拦截；开源平台 Pi Roam 还没有沙盒隔离。"
+  },
+  {
+   "action": "做组学课题的读者先读其摘要，记下跨图谱整合的思路，不急着换流程。",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "FuseMap 把空间转录组（测基因在组织里位置的技术）多图谱整合做成基础模型加智能体注释。"
+  },
+  {
+   "action": "内分泌与全科读者可对照本院眼底筛查转诊流程，看哪一步最容易漏检。",
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "糖尿病视网膜病变 AI 筛查在美国基层门诊落地，每眼一张图、约 1 分钟出结果。"
+  }
+ ],
+ "risk_note": "本期多条为厂商发布或新闻稿，数字均为厂商自述、未独立验证；医疗条目不构成诊疗建议，国内可用性与获批状态须另行核实。",
+ "signals": [
+  {
+   "date": "2026-12-21",
+   "headline": "Claude Opus 5.6 与 Sonnet 5.6 同价发布",
+   "limits": "厂商称初期个别无害请求可能被护栏误拦，之后会逐步放宽。医疗相关排名是厂商口径，不能当作临床能力证明，更不能替代临床判断。",
+   "no": 1,
+   "org": "Anthropic",
+   "region": "美国",
+   "source_name": "Reuters",
+   "source_type": "媒体",
+   "source_url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+   "try_it": "免费版用户打开 Claude 即可用到 Sonnet 5.6。建议先用一条真实任务（如论文要点提取）对比新旧模型，再决定是否切换默认。",
+   "what": "12 月 21 日 Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同：Opus 每百万 token（模型计费的文本单位）输入 4 美元、输出 20 美元，Sonnet 为 2 美元和 10 美元。Sonnet 5.6 成为 Claude 免费版的默认模型。同时新护栏收紧，针对密码分析等滥用场景，Opus 还限制先进 AI 研发类请求。",
+   "why_doctors": "这是很多医生日常用的文献阅读、写作和数据分析工具的换代。厂商称 Opus 5.6 在医疗等专业工作排名靠前，但这是厂商自述、未独立验证。对科研和教学的实际意义，要用自己的真实任务测。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Muse Network 让两个人的 AI 智能体互联协调",
+   "limits": "这是消费级产品报道，医疗场景尚未验证。涉及患者信息、排班隐私时不能照搬，须等机构级合规方案。WhatsApp 版据报道还在路上。",
+   "no": 2,
+   "org": "Meta",
+   "region": "美国",
+   "source_name": "9to5Mac",
+   "source_type": "媒体",
+   "source_url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+   "try_it": "在 Muse 应用侧边菜单点 Network，或让 Muse 给朋友发邀请。需要双方是 Facebook 好友或互相关注 Instagram，并共同批准连接。",
+   "what": "12 月 21 日 Meta 推出 Muse Network 和共享 Spaces。经双方批准后，你的个人智能体 Muse 可以和亲友的 Muse 沟通，比如各自查日历约一顿饭，对方不需要知道你某天为什么忙。你可以逐个联系人设定能分享什么，也能实时围观对话。",
+   "why_doctors": "推测：这类「智能体之间先协调、人只做决定」的模式，未来可能用于科室排班、会诊时间和多中心协作的初步对齐。对医生今天的价值主要是看懂权限设计：分享范围逐连接设定，而不是一开全开。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "糖尿病眼筛 AI 在美国基层门诊扩大部署",
+   "limits": "以下均为厂商新闻稿自述、未独立验证：称其为唯一获 FDA 许可的便携式自主糖尿病眼筛 AI，有两项 FDA 批准和三项共 1200 多例的前瞻性试验支持。美国许可不等于国内获批，效果也不能直接外推到国内人群。",
+   "no": 3,
+   "org": "AEYE Health / Tanner Health",
+   "region": "美国",
+   "source_name": "PR Newswire（Morningstar 转载）",
+   "source_type": "媒体",
+   "source_url": "https://www.morningstar.com/news/pr-newswire/20261221ny24847/aeye-health-partners-with-tanner-health-and-healthliant-ventures",
+   "try_it": "暂不可用（国内无此产品部署信息）。可借鉴的是流程：把筛查嵌入常规就诊，并当场闭环转诊。",
+   "what": "12 月 21 日 AEYE Health 宣布与 Tanner Health 合作，把其糖尿病视网膜病变筛查 AI AEYE-DS 扩大到该医疗系统的基层门诊。做法是每只眼拍一张图、不用散瞳、约 1 分钟出结果，不需要专科医生先读片。该系统自 2026 年 9 月起已在 Tanner 临床网络上线。",
+   "why_doctors": "这是医疗 AI 真正进流程的例子：筛查放在患者本来就会去的基层门诊，当场出结果、当场谈转诊，减少「开了转诊单却没去查」的漏检。对全科、内分泌和眼科的转诊设计都有参考价值。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "OpenAI Voyager 计划：GPT-Ada 只对受邀伙伴开放",
+   "limits": "公告中的能力展示为 OpenAI 自述，未独立验证。受邀预览不等于将来会原样向公众发布，时间和价格都未公布。",
+   "no": 4,
+   "org": "OpenAI",
+   "region": "美国",
+   "source_name": "OpenAI 开发者社区官方公告",
+   "source_type": "官方发布",
+   "source_url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+   "try_it": "暂不可用。机构可通过官方公告登记意向，个人用户目前没有入口。",
+   "what": "12 月 21 日 OpenAI 推出 Voyager 计划，让少数受邀企业和研究机构提前用上前沿能力，首个模型叫 GPT-Ada。官方列出的方向包括芯片设计、软件工程、机器人和物理工程等。公告没有公布价格，也没有说何时向公众开放。",
+   "why_doctors": "信号在于分层准入：最强模型先给少数伙伴，普通用户要等。做科研规划时不要假设能拿到最强模型，流水线应按自己能稳定用到的模型设计，保证可复现。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "FuseMap：空间分子基础模型整合多张脑图谱",
+   "limits": "这是小鼠脑的基础研究，未经临床验证。模型整合效果在其他组织、其他疾病上是否成立，论文之外尚无证据。",
+   "no": 5,
+   "org": "FuseMap 研究团队",
+   "region": "国际",
+   "source_name": "Nature Methods",
+   "source_type": "论文",
+   "source_url": "https://www.nature.com/articles/s41592-026-03322-4",
+   "try_it": "先读论文摘要和方法框架，评估与自己数据的平台是否匹配。现阶段注释仍应人工核对，不要直接用模型注释下结论。",
+   "what": "12 月 21 日 Nature Methods 发表 FuseMap。它把空间转录组（同时测基因表达和其在组织中位置的技术）的多张小鼠脑图谱整合起来，训练成一个基础模型（在大规模数据上预训练、可迁移到多种任务的模型），并配智能体系统辅助图谱探索与注释。论文指出，单个图谱覆盖和基因通量有限、跨平台难整合，这是它要解决的问题。",
+   "why_doctors": "对做肿瘤微环境、神经病理和组织图谱的读者，这是方法储备：不同平台、不同基因面板的数据如何放到同一坐标系里比较。推测：这套整合思路将来可迁移到其他组织的空间组学。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "开源智能体平台 Pi Roam 公开测试，可多人共享",
+   "limits": "测试版尚无沙盒（把程序关在隔离区里运行的机制），智能体对所在机器有完全访问权，官方已明示。多人共享时风险更高，不适合直接用于含患者或未发表数据的环境。",
+   "no": 6,
+   "org": "Earendil",
+   "region": "开源",
+   "source_name": "AI In Context",
+   "source_type": "媒体",
+   "source_url": "https://aiincontext.com/articles/earendil-ships-open-source-pi-roam-alpha-for-multiplayer-ai-apps",
+   "try_it": "有技术基础的读者可在隔离的测试机上试装。临床和科研的敏感数据不要放进去，先用假数据练流程。",
+   "what": "12 月 21 日 Earendil 发布 Pi Roam 公开测试版，这是一个开源（代码公开、可自由使用修改）的智能体平台，跑在用户自己的机器上。多个人可以加入同一会话，看智能体现场搭建应用，连编程应用本身也只是一个插件。发布同时宣布完成 2500 万美元种子轮融资。",
+   "why_doctors": "对想给课题组搭小工具的医生，这是低成本试验田：数据留在自己机器上，智能体能现场做日历、追踪表这类小应用。开源也意味着可以检查代码，而不是只能信任厂商。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Acenta 给每个智能体配一台可接管的云电脑",
+   "limits": "价格和功能为厂商自述，未独立验证。涉及医院系统、患者数据前，必须先核隔离与数据留存条款；教育版智能体不含云电脑。",
+   "no": 7,
+   "org": "Acenta",
+   "region": "国际",
+   "source_name": "Acenta 官方博客",
+   "source_type": "官方发布",
+   "source_url": "https://acenta.ai/blog/2026-12-21-agent-computers",
+   "try_it": "已有 Standard 或 Smart 方案的用户，让智能体做一次网页任务，再打开 Computers 页面观看。没有方案的先看定价页，勿急于绑定工作账号。",
+   "what": "12 月 21 日 Acenta 宣布，其 Standard、Smart 和自带智能体方案都包含一台云电脑，有真实 Chrome 浏览器、终端和文件。用户可以实时观看智能体操作，遇到登录等步骤可人工接管，做完再交还。给自有 Claude Code 或 Codex 加一台电脑为每月 5 美元。",
+   "why_doctors": "很多实际工作卡在网页操作：查系统、填表、下载报告。可观看、可接管的设计，让医生能在关键步骤把关，其余交给智能体。这也是评估同类产品时该问的清单：隔离怎么做、数据留多久、谁能接管。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "综述提醒：p16/p21 阳性不等于衰老细胞",
+   "limits": "这是叙述性综述，证据主要来自动物模型，未经临床验证。不能据此推断任何清除衰老细胞的疗法对人有效或安全。",
+   "no": 8,
+   "org": "Cells 综述团队",
+   "region": "中国",
+   "source_name": "Cells（MDPI）",
+   "source_type": "论文",
+   "source_url": "https://www.mdpi.com/2073-4409/15/24/2319",
+   "try_it": "读相关论文时先查三件事：细胞类型、阳性判定标准、观察时点。教学中可用这篇综述讲标志物与功能的区别。",
+   "what": "12 月 21 日 Cells 发表综述，梳理皮肤伤口和肝损伤中靶向 p16 或 p21 阳性细胞的研究。p16、p21 是让细胞暂停分裂的刹车蛋白。结果两极：清除这类细胞有的改善修复、有的反而损害修复；同一肝损伤模型里，清除 p16 阳性巨噬细胞减轻纤维化，清除 p16 阳性内皮细胞却加重纤维化。",
+   "why_doctors": "这是给临床和科研读者的判读护栏：一个标志物阳性，不等于细胞已衰老，更不等于应该清除。看「抗衰老、清衰老细胞」类新闻和论文时，要追问测的是 RNA、蛋白还是报告基因，以及有没有功能证据。"
+  }
+ ],
+ "title": "模型换代，智能体互联",
+ "verdict": "今天的主线是两条：主力模型换代但价格不变，最强能力却开始分层准入；智能体（能自己操作软件完成多步任务的 AI）从单人工具走向互联协作。医疗 AI 与开源条目本期齐全，前者是已获美国 FDA 许可的眼筛 AI 扩大基层部署，后者是开源智能体平台 Pi Roam 公开测试。厂商跑分均为厂商自述、未独立验证，先小步试用再下结论。"
+}
