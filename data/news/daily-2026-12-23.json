@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-23",
+ "title": "长任务成新计分板",
+ "lede": "模型比能干多久，智能体住进手机，胸片与心脏 AI 进流程。",
+ "verdict": "今天的主线是「能连续干多久」：文心 6.0 把长任务时长当主指标，Kimi 推低价长上下文小模型，Devin 把云端智能体（能自己操作软件完成多步任务的 AI）装进手机。医疗 AI 与开源条目本期齐全，前者是心脏 MRI 软件获 FDA 许可，后者是开源编码工具更新。厂商数字均为厂商自述、未独立验证，先小步试用。",
+ "matrix": [
+  {
+   "kind": "机会",
+   "strength": "强",
+   "text": "低价长上下文小模型适合批量抽取文献、整理长文档，强模型只做规划与复核。",
+   "action": "拿 10 篇摘要做结构化抽取，和强模型结果对照误差再决定用不用。"
+  },
+  {
+   "kind": "风险",
+   "strength": "中",
+   "text": "长任务智能体可能越界操作、过长解释，权限边界不清时风险放大。",
+   "action": "给智能体任务写清可访问目录与停止条件，敏感数据不进公共 AI。"
+  },
+  {
+   "kind": "值得学",
+   "strength": "中",
+   "text": "简单模型 PING 在单细胞扰动预测上胜多数深度基线，提醒先设简单对照。",
+   "action": "下次做预测分析先跑线性或池化基线，复杂模型不过基线不报。"
+  },
+  {
+   "kind": "临床相关",
+   "strength": "中",
+   "text": "心脏 MRI 与胸片分诊 AI 都在往流程里走，但定位是辅助而非诊断。",
+   "action": "对照本院影像流程，看 AI 标记后谁复核、多久复核、如何留痕。"
+  }
+ ],
+ "signals": [
+  {
+   "no": 1,
+   "org": "Moonshot AI（月之暗面）",
+   "region": "中国",
+   "date": "2026-12-22",
+   "source_type": "媒体",
+   "headline": "Kimi K3.2 Flash 发布：低价长上下文小模型",
+   "what": "12 月 22 日 Moonshot 推出首款 Flash 模型 Kimi K3.2 Flash。上下文窗口（一次能读入的文本量）为 100 万 token，支持原生图片与视频输入，先上 Kimi 产品线。API 与开源权重数周后才来，厂商称难任务仍不如自家 Pro 模型。",
+   "why_doctors": "适合文献批量抽取、长指南整理、并行子任务粗筛这类量大但不难的活。强模型做规划和复核，小模型做执行，成本更容易控制。",
+   "try_it": "在 Kimi 产品里选该模型，先用一批摘要做结构化抽取，和常用模型对照误差率。API 暂不可用。",
+   "limits": "跑分与价格为厂商自述、未独立验证。厂商自述其可能过长解释、过度思考，也可能探索任务范围外文件，须设权限边界。",
+   "source_name": "YSK（引官方发布）",
+   "source_url": "https://www.ysk.hk/en/news/2573/moonshot-ai-official-launches-kimi-k3-2-flash-its-first-flash-model-focused-on-speed-and-cost-the-model-has-a-1-million-token-context-window-and-native-image-and-video-input-it-rol"
+  },
+  {
+   "no": 2,
+   "org": "百度",
+   "region": "中国",
+   "date": "2026-12-22",
+   "source_type": "媒体",
+   "headline": "文心大模型 6.0：主指标改成长任务时长",
+   "what": "12 月 22 日百度发布文心 6.0，未公布参数规模。主指标改为长任务连续执行时长与跨应用成功率，演示中连续操作 2 小时 14 分完成一份材料。API 价格下调，先接入搜索、地图与网盘。",
+   "why_doctors": "对科研流水线有启发：检索、核查、制表这类长任务，关键不是单轮回答多漂亮，而是中途出错能否恢复、能否被人工接管。",
+   "try_it": "给自己的长任务记三项：连续时长、成功率、断点恢复。逐次记录，不只看跑分。",
+   "limits": "时长、成功率与降价均为厂商自述、未独立验证，演示场景不等于真实临床或科研场景。",
+   "source_name": "AI工具集 AISort",
+   "source_url": "https://www.aisort.net/ai_news/20261222/baidu-ernie-6-long-horizon-agent/"
+  },
+  {
+   "no": 3,
+   "org": "Cognition",
+   "region": "美国",
+   "date": "2026-12-22",
+   "source_type": "媒体",
+   "headline": "Devin 登陆 iPhone 与 iPad，云端持续工作",
+   "what": "12 月 22 日云端编码智能体 Devin 上架 iOS。关掉 App 后它仍在云端工作，需要人决定时推送到手机。用户可在手机上查看、评审并合并代码变更，也可语音会话。",
+   "why_doctors": "形态值得学：长任务留在云端跑，人只在决策点审批。推测：科室小工具、数据整理脚本的维护会越来越像这样分工。",
+   "try_it": "把待批事项收敛成手机可一键裁定的清单，长任务本身不要占着本地电脑。",
+   "limits": "这是编码产品，医疗场景未经验证。价格为报道所列应用内价格，涉及患者数据时不能照搬。",
+   "source_name": "TechCrunch",
+   "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+   "no": 4,
+   "org": "Deep Agents / Qwen Code",
+   "region": "开源",
+   "date": "2026-12-22",
+   "source_type": "媒体",
+   "headline": "开源编码工具更新：技能发现与会话检索",
+   "what": "12 月 22 日 Deep Agents 强化技能（可复用的任务说明包）并发发现与 MCP（让 AI 连接外部工具的协议）处理。Qwen Code 0.31.0 加会话全文检索与弱网恢复，并收紧工作区外读取的确认。",
+   "why_doctors": "自己搭文献、数据小工具的医生会直接受益：技能命名清楚才容易被发现，旧会话能检索才方便追溯。开源代码可检查，不必只信厂商。",
+   "try_it": "检查自有技能目录的命名与描述，含糊的先改；升级前先读发布说明并在测试环境试。",
+   "limits": "更新说明为项目方自述。共享运行环境升级前须核对权限与审批模式变化。",
+   "source_name": "The AI Loadout",
+   "source_url": "https://theailoadout.com/newsletter/2026-12-22/"
+  },
+  {
+   "no": 5,
+   "org": "Philips SmartHeart",
+   "region": "美国",
+   "date": "2026-12-22",
+   "source_type": "媒体",
+   "headline": "心脏 MRI AI 软件 SmartHeart 获 FDA 许可",
+   "what": "12 月 22 日报道称，Philips 的 SmartHeart 获 FDA 许可。厂商称它可在 30 秒内自动生成 14 个标准与高级心脏视图，并减少屏气次数。还包括运动校正与心肌灌注定量评估。",
+   "why_doctors": "价值在流程：心脏 MRI 复杂、耗时长，自动化规划可能让检查更一致、更易推广。对心内科与影像科，关键是看本地验证与质控如何做。",
+   "try_it": "暂不可用。科室评估同类产品时，先问适用人群、失败率、人工复核与留痕方式。",
+   "limits": "30 秒、减少 75% 屏气等为厂商自述、未独立验证。美国许可不等于国内获批，不能替代医生判读。",
+   "source_name": "Diagnostic Imaging（Digindo 转载）",
+   "source_url": "https://digindo.net/news/102600/fda-clears-ai-enabled-smartheart-cardiac-mri-software-diagnostic-imaging"
+  },
+  {
+   "no": 6,
+   "org": "PING 研究团队",
+   "region": "开源",
+   "date": "2026-12-21",
+   "source_type": "论文",
+   "headline": "PING：简单模型预测单细胞扰动响应",
+   "what": "12 月 21 日 bioRxiv 预印本提出 PING。它用基因程序加池化高斯模型（把相似效应向一起收缩的统计模型）预测药物与基因扰动响应。作者称其在多项任务上胜多数深度基线，且训练快得多，代码已公开。",
+   "why_doctors": "提醒做组学与药物筛选的读者：复杂基础模型未必胜简单基线。先设简单对照，才能判断新方法到底多给了什么。",
+   "try_it": "读摘要后看其公开代码与复现笔记。自己的扰动预测先跑简单基线再上复杂模型。",
+   "limits": "预印本未经同行评议，结论为作者自述。数据来自特定细胞与筛选体系，不能直接外推到临床疗效。",
+   "source_name": "OpenAlex（bioRxiv 索引）",
+   "source_url": "https://openalex.org/W7253847535"
+  },
+  {
+   "no": 7,
+   "org": "Antioxidants 论文团队",
+   "region": "国际",
+   "date": "2026-12-22",
+   "source_type": "论文",
+   "headline": "槲皮素在成肌细胞衰老模型中的作用",
+   "what": "12 月 22 日发表的研究在 D-半乳糖诱导衰老的 C2C12 成肌细胞中，观察槲皮素 100 μM 的作用。结果显示衰老相关染色与活性氧信号下降，SIRT1 蛋白量上升、p53 下降。部分线粒体与纳米结构指标未达统计显著。",
+   "why_doctors": "对肌少症与衰老研究是机制线索：标志物变化要和功能终点分开看。p53 下降也不能简单读成好事，它还承担损伤监视。",
+   "try_it": "暂不可用。读同类论文时先查模型、剂量、显著性与功能终点，再谈转化。",
+   "limits": "细胞模型、化学诱导衰老，未经临床验证。不能据此推荐槲皮素预防或治疗肌少症。",
+   "source_name": "Antioxidants (MDPI)",
+   "source_url": "https://www.mdpi.com/2076-3921/16/1/5"
+  },
+  {
+   "no": 8,
+   "org": "Frontiers in Immunology 综述团队",
+   "region": "国际",
+   "date": "2026-12-22",
+   "source_type": "论文",
+   "headline": "综述：凋亡细胞清除障碍与肌骨共病",
+   "what": "12 月 22 日综述提出，胞葬作用（巨噬细胞清除凋亡细胞）失败可能同时卡住肌肉与骨骼修复。清除失败会让炎症持续，耗竭卫星细胞龛，也扰乱骨重塑。作者综合 245 篇参考文献，并区分证据等级。",
+   "why_doctors": "对老年肌少症合并骨质疏松的读者，这是把肌与骨放回同一框架看的机会。教学上可讲清：标志物比例迁移不等于清除功能恢复。",
+   "try_it": "读综述摘要与证据分级部分。做相关研究时预留清除功能读出，不只报细胞比例。",
+   "limits": "综述提出的是候选枢纽，跨组织直接因果证据仍有限。相关疗法未经临床验证，不能当作治疗建议。",
+   "source_name": "Frontiers in Immunology",
+   "source_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2032439/full"
+  }
+ ],
+ "candidates": [
+  "NeuroBell 新生儿脑监测 AI Luna 获 FDA 许可，厂商与研究称与常规脑电相关性高，仍须本地验证：https://www.beckersspine.com/spine/neurobell-gains-fda-clearance-for-ai-powered-brain-monitoring-device/",
+  "mlHealth 360 胸片 AI 分诊软件获 FDA 510(k) 许可，定位排队分诊而非诊断，厂商自述：https://www.passionateinmarketing.com/mlhealth-360-secures-second-fda-clearance-for-ai/",
+  "OpenClaw 开源智能体发布 v2026.12.18，强化记忆导入与工具权限，升级前看破坏性变更：https://starstruk.ai/repository/openclaw/openclaw/release/v2026.12.18",
+  "OpenHands 1.58.0 发布，开源编码智能体加服务账号跟进等功能：https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
+  "OpenAI Agents Python 0.29.0 发布，加可选 A2A 执行器，升级共享运行环境前读说明：https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+  "Claude Opus 5.6 与 Sonnet 5.6 官方发布页，跑分与护栏说法为厂商自述：https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+ ],
+ "risk_note": "本期多条为厂商发布、媒体报道或预印本，数字多为厂商/作者自述、未独立验证。医疗条目不构成诊疗建议，国内获批与可用性须另行核实。"
+}
