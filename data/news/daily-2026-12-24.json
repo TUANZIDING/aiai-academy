@@ -1,0 +1,169 @@
+{
+ "candidates": [
+  "COMP360 合成裸盖菇素治疗难治性抑郁的上市申请获 FDA 受理并优先审评，目标日期 2027 年 7 月 4 日，上市还须 DEA 重新分级，未获批：https://www.hcplive.com/view/fda-accepts-comp360-psilocybin-nda-treatment-resistant-depression",
+  "口服美洛昔康新剂型 Kladglo 获 FDA 批准治中重度急性痛，带 NSAID 黑框警告，预计 2027 年一季度初在美上市：https://www.pharmtech.com/view/meloxicam-psilocybin-fda-actions-put-formulation-and-supply-first",
+  "bitopertin 携三期 APOLLO 数据重新向 FDA 提交卟啉症申请，公司预计 2027 年年中决定，尚未获批：https://www.dermatologytimes.com/view/bitopertin-returns-to-fda-with-phase-3-data-in-epp-and-xlp",
+  "JAMA 报道 FDA 批准 giredestrant 用于术后高复发风险早期乳腺癌，三期约 4200 人，总生存数据仍在成熟：https://jamanetwork.com/journals/jama/fullarticle/2858621",
+  "MediciNova 的 MN-166 三期 ALS 试验未达主要终点，亚组信号未达统计显著，开放标签部分继续：https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/",
+  "GLM-5.4 开放权重细节补充：vLLM 同日宣布支持，参数与许可须回 Hugging Face 模型卡核对：https://agipulse.org/e/1264?lang=en"
+ ],
+ "date": "2026-12-24",
+ "lede": "生信大模型、全双工智能体与两项新药进展同日出现。",
+ "matrix": [
+  {
+   "action": "拿一个已完成的小分析盲测，核对代码、数值与引用再决定用不用。",
+   "kind": "机会",
+   "strength": "强",
+   "text": "生信专用模型加可复查工作台，可能把组学分析从拼工具变成交任务。"
+  },
+  {
+   "action": "试用前先定全员同意、逐字稿留存与可访问数据范围。",
+   "kind": "风险",
+   "strength": "中",
+   "text": "常驻智能体跟听会议与持续音视频交互，同意与留存规则不清时风险放大。"
+  },
+  {
+   "action": "给模型提示列验证对照表，不把重要性分数写成因果。",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "NetworkVI 把生物学先验写进模型结构，关联分数只作可证伪假设。"
+  },
+  {
+   "action": "对照本院转诊与影像流程，看谁复核、多久复核、如何留痕。",
+   "kind": "临床相关",
+   "strength": "中",
+   "text": "CAR-T 加速批准与胸片分诊 AI 都在往流程走，定位与适用人群须看清。"
+  }
+ ],
+ "risk_note": "本期多条为厂商发布、媒体报道或公司新闻稿，数字多为厂商自述、未独立验证。医疗与新药条目不构成诊疗建议，国内获批与可用性须另行核实。",
+ "signals": [
+  {
+   "date": "2026-12-23",
+   "headline": "FX-Bio-1215 生信大模型发布并接入科研工作台",
+   "limits": "分数与案例为厂商自述、未独立验证。不能替代统计审计与人工复核，临床数据使用须走伦理与数据治理。",
+   "no": 1,
+   "org": "无界前沿",
+   "region": "中国",
+   "source_name": "量子位（AI 快讯转述）",
+   "source_type": "媒体",
+   "source_url": "https://hot.foxnan.com/items/p9z7v7va4obnjfer73ta01erc",
+   "try_it": "API 暂未开放。开放后先用已完成的小任务盲测，核对引用、数值与代码可复现性。",
+   "what": "12 月 23 日无界前沿发布 FX-Bio-1215，总参数 125B、每 token 激活约 6B，接入深势科技玻尔 BioMaster 工作台。覆盖单细胞、空间组学等 20 余方向，厂商称其在 Biomni-DA 均值 84.93 分。模型 API 近期开放，权重开放、支持本地部署。",
+   "why_doctors": "对做组学与临床队列分析的医生，价值在写代码、调工具、改报错并交付可复查底稿。数据不出域的私有部署，也更贴合医院与课题组的数据边界。"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "MiniCPM-o 5.5：边听边看边说，还能调用工具",
+   "limits": "权重未开放，完整内部结构未公开，跑分为厂商自述、未独立验证。持续音视频须先解决同意与留存。",
+   "no": 2,
+   "org": "面壁智能",
+   "region": "中国",
+   "source_name": "掘金技术拆解",
+   "source_type": "媒体",
+   "source_url": "https://juejin.cn/post/7722284439955701802",
+   "try_it": "通过 API 做小范围试用，先测打断、工具调用稳定性与隐私授权流程。本地部署暂不可用。",
+   "what": "12 月 23 日面壁智能发布 MiniCPM-o 5.5，原生全双工全模态智能体（能自己操作软件完成多步任务的 AI）。总参数约 35B、每次激活约 3B，API 已开放，权重与部署文档仍待发布。官方评测分数为厂商自述。",
+   "why_doctors": "推测：查房、实验收样、远程协助这类双手被占用的场景，持续语音加工具调用比一问一答更顺手。原始记录仍须落表核对，不能只靠语音转写。"
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "ChatGPT dot 开始跟听会议并推进行动项",
+   "limits": "仅限符合条件的付费层级与 macOS，涉及患者信息时不能照搬。转写与行动项须人工核对。",
+   "no": 3,
+   "org": "OpenAI",
+   "region": "美国",
+   "source_name": "Neowin",
+   "source_type": "媒体",
+   "source_url": "https://www.neowin.net/news/chatgpts-always-on-ai-agents-can-now-follow-your-meetings-and-act-on-them/",
+   "try_it": "符合条件者先定同意与逐字稿留存规则，再在非敏感会议试用纪要功能。",
+   "what": "12 月 22 日 OpenAI 宣布，常驻智能体 dot 可在全员同意后经 Mac 音频跟听会议、转写并生成纪要。它不必作为参会者加入，会中可私下提问，承诺事项可先起草待审。面向符合条件的 Business 与 Enterprise 用户。",
+   "why_doctors": "组会、病例讨论与教学会议的行动项更容易沉淀，不必会后再靠记忆补。推测：常驻智能体的竞争点正从答题转向跟进承诺。"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "GLM-5.4 开放权重：754B 旗舰可私有部署",
+   "limits": "体量与许可限制须先核清，性能说法为厂商自述、未独立验证。开放权重不等于无条件商用。",
+   "no": 4,
+   "org": "Z.ai",
+   "region": "开源",
+   "source_name": "AI Explorers Hub",
+   "source_type": "媒体",
+   "source_url": "https://aiexplorershub.com/2026-12-23/",
+   "try_it": "先读许可与硬件要求，机构有算力者用自有任务小规模评测。个人暂不可用完整版。",
+   "what": "12 月 23 日 Z.ai 在 Hugging Face 放出 GLM-5.4 的 MXFP8 与 BF16 权重，约 754B 参数。采用自定义许可，大型模型服务商须过安全审查。支持 SGLang、vLLM 等部署框架。",
+   "why_doctors": "开放权重利好机构私有部署与数据不出域，代码与智能体任务可自查。现实门槛在算力，个人设备难以承载完整权重。"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "NetworkVI：把生物学先验写进单细胞模型",
+   "limits": "本条为二手转述，指标为作者自述。关联分数不建立因果，不能据此宣称机制成立。",
+   "no": 5,
+   "org": "NetworkVI 研究团队",
+   "region": "国际",
+   "source_name": "IKANGAI AI News（转述 Nature Machine Intelligence）",
+   "source_type": "媒体",
+   "source_url": "https://ai-news.ikangai.com/story/arnoldt-et-al-present-networkvi-a-model-that-builds-biology-into-single-cell-ana/",
+   "try_it": "读原文摘要与方法，先在自有小数据集上与常用整合方法对照。",
+   "what": "12 月 23 日 Nature Machine Intelligence 发表 NetworkVI，将 TAD 共调控与 Gene Ontology 结构嵌入变分推断。用于单细胞多组学整合与可解释表型，作者报告其整合指标优于对照方法。重要性分数只表示关联。",
+   "why_doctors": "对组学研究者，这是把黑箱解释前置到模型结构的一次尝试。通路提示可转成可证伪假设，再用实验验证，而不是直接当结论。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Zenddmya CAR-T 获 FDA 加速批准治多发性骨髓瘤",
+   "limits": "加速批准不等于长期获益已确证，持续批准取决于确证试验。CRS、神经毒性等风险须按黑框警告管理。",
+   "no": 6,
+   "org": "Kite / Gilead",
+   "region": "美国",
+   "source_name": "FDA CBER",
+   "source_type": "官方发布",
+   "source_url": "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
+   "try_it": "暂不可用（国内获批与可及性须另行核实）。血液科可先梳理转诊与毒性管理流程。",
+   "what": "FDA 于 12 月 21 日加速批准 Zenddmya（anitocabtagene autoleucel），用于至少三线治疗后的复发或难治多发性骨髓瘤成人。113 人试验中客观缓解率 95%，中位缓解持续 25.6 个月。带黑框警告，须在认证机构给药。",
+   "why_doctors": "为重度预治疗患者多一个 BCMA 靶向 CAR-T 选项，转诊时机与认证中心衔接更重要。加速批准基于缓解率，确证试验仍在进行。"
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "口服 NLRP3 抑制剂 BGE-102 二期炎症读数公布",
+   "limits": "二期、公司新闻稿顶线数据，未经同行评议，厂商自述未独立验证。不能外推为预防或治疗推荐。",
+   "no": 7,
+   "org": "BioAge Labs",
+   "region": "美国",
+   "source_name": "GlobeNewswire（公司新闻稿）",
+   "source_type": "官方发布",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/22/3425842/0/en/bioage-reports-positive-topline-phase-2-quell-cv-results-for-bge-102-demonstrating-deep-and-sustained-reductions-in-inflammation-and-supporting-best-in-class-potential.html",
+   "try_it": "暂不可用。读新闻稿时先分清标志物终点与临床终点，再看后续适应证数据。",
+   "what": "12 月 22 日 BioAge 公布 BGE-102 二期 QUELL-CV 顶线结果。156 名肥胖合并高炎症成人用药 12 周，hsCRP 中位降 71%–78%，安慰剂降 10%。公司称无严重不良事件。",
+   "why_doctors": "NLRP3 是炎症衰老的关键节点，人体药效信号值得跟踪。终点是炎症标志物，不是心血管事件或功能获益。"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "胸片 AI 分诊软件 Orion 获 FDA 510(k) 许可",
+   "limits": "美国许可不等于国内获批，定位是分诊辅助而非诊断。性能细节为厂商与媒体自述、未独立验证。",
+   "no": 8,
+   "org": "mlHealth 360",
+   "region": "印度",
+   "source_name": "BioSpectrum India",
+   "source_type": "媒体",
+   "source_url": "https://biospectrumindia.com/news/16/29079/mlhealth-360-secures-second-us-fda-clearance-for-ai-powered-radiology-solution.html",
+   "try_it": "暂不可用。科室评估时先问适用人群、失败率与人工复核方式。",
+   "what": "12 月 23 日报道称，mlHealth 360 的 Orion CXR PleuraScan Triage 获 FDA 510(k) 许可。软件标记疑似气胸与胸腔积液，帮助放射科排队分诊，适用于 22 岁及以上成人。它不改变原图，也不是诊断设备。",
+   "why_doctors": "价值在流程：急症胸片先被顶到队列前面，医生仍作最终判读。评估同类产品时要看漏检、复核时限与留痕。"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "综述串联炎症与 ICU 获得性肌无力机制",
+   "limits": "综述综合既有研究，多条机制在人体中尚未确立。动物结果不能写成患者疗效。",
+   "no": 9,
+   "org": "Frontiers in Physiology 综述团队",
+   "region": "国际",
+   "source_name": "Scienmag（转述 Frontiers in Physiology）",
+   "source_type": "媒体",
+   "source_url": "https://scienmag.com/review-connects-inflammation-and-muscle-loss-in-icu-acquired-weakness/",
+   "try_it": "读综述框架部分，对照本院 ICU 肌力评估与早期康复流程找缺口。",
+   "what": "12 月 23 日 Frontiers in Physiology 发表综述，串联炎症、胰岛素信号、蛋白质量控制与线粒体功能。指出卫星细胞数量与增殖能力可以分离，肌量下降不等于功能全貌。目前无确证治愈疗法。",
+   "why_doctors": "对重症与康复医生，提醒评估肌无力要同时看肌量、收缩功能与再生能力。早期康复有潜力，但证据仍不一致。"
+  }
+ ],
+ "title": "生信模型进工作台",
+ "verdict": "今天 AI 的看点是进入真实工作流：生信大模型接入科研工作台，全双工智能体边听边调工具，常驻智能体开始跟听会议。生物医药有 CAR-T 加速批准与口服抗炎药二期读数，医疗 AI 与开源条目本期齐全。厂商分数均为厂商自述、未独立验证，先小步试用。"
+}
