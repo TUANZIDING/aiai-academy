@@ -1,0 +1,169 @@
+{
+ "candidates": [
+  "CRISPR 疗法 exa-cel 三期最终结果：46 名重型镰状细胞病患者年重度疼痛危象率降 93.1%，但 8 人后来复发，样本小：https://scibeat.com/articles/crispr-therapy-cut-annual-severe-sickle-cell-pain-crises-93-1",
+  "CellScientist 单细胞自主研究智能体 arXiv 预印本，强调推断单位与伪重复护栏，未同行评议：https://arxiv.org/abs/2612.39806v1",
+  "Anthropic 12 月 21 日发布 Claude Opus/Sonnet 5.6，生物等领域带保守护栏，性能说法为厂商自述：https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+  "MIT 脂质纳米粒递送 RNA 至病变肌肉，PNAS 12 月 22 日，小鼠阶段，未经临床验证：https://progressradar.net/news/nanoparticles-deliver-rna-to-diseased-muscles-in-mice",
+  "MediciNova ALS 药 MN-166 三期未达主要终点，234 人，亚组信号不显著：https://theclinicaltimes.com/story/2026-12-23-medicinovas-als-drug-mn-166-fails-to-beat-placebo-in-phase-3",
+  "COMP360 合成裸盖菇素治难治性抑郁上市申请获 FDA 受理并优先审评，未获批，上市还须 DEA 重新分级：https://www.businesswire.com/news/home/20261223456848/en/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression"
+ ],
+ "date": "2026-12-26",
+ "lede": "诊断 AI 省一半时间却没提高准确率；鼻咽癌六年随访与 CAR-T 获批推进。",
+ "matrix": [
+  {
+   "action": "选一个非临床任务试点，先量失败率再扩大。",
+   "kind": "机会",
+   "strength": "中",
+   "text": "开源智能体工具密集发布，科室可用低成本试文献与文书流水线。"
+  },
+  {
+   "action": "用 AI 辅助诊断时强制写下自己的首选诊断再看 AI 答案。",
+   "kind": "风险",
+   "strength": "强",
+   "text": "诊断 AI 更快更自信，却没更准，过度依赖已被量化。"
+  },
+  {
+   "action": "给现有 AI 工具列只读白名单，并要求完成声明附运行记录。",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "逐智能体分权、完成声明查证据，是智能体落地的基本功。"
+  },
+  {
+   "action": "头颈肿瘤相关科室可登记 EBV DNA 清除这一探索性指标。",
+   "kind": "临床相关",
+   "strength": "中",
+   "text": "特瑞普利单抗一线治鼻咽癌六年随访，中位生存近翻倍。"
+  }
+ ],
+ "risk_note": "本期多条为媒体转述、公司公告或预印本，数字多为厂商自述、未独立验证。新药条目不构成诊疗建议，国内获批与可用性须另行核实。",
+ "signals": [
+  {
+   "date": "2026-12-25",
+   "headline": "诊断 AI 省一半时间，准确率却没提高",
+   "limits": "病例为模拟 vignette，不是真实门诊结局。不能据此否定所有诊断 AI，但临床有效性与安全性仍需真实场景研究。",
+   "no": 1,
+   "org": "RMD Open 研究团队",
+   "region": "欧洲",
+   "source_name": "RMD Open 论文摘要（Draconitic Research 转录）",
+   "source_type": "论文",
+   "source_url": "https://research.draconitic.com/paper/cfspnqnd642rb",
+   "try_it": "教学可复刻：同一病例先独立作答、再看 AI，比较改答方向与对错。",
+   "what": "82 名医生、7 家医院的随机对照试验：加用认证大模型诊断支持后，病例处理时间从 206 秒降到 94 秒。但首选诊断准确率改善与对照组无显著差异，研究还发现持续的过度自信与 AI 过度依赖。",
+   "why_doctors": "这是少见的阴性随机试验。它提醒我们：提速和主观好感不等于诊断变准，采购与上线评估要把准确率设为硬终点。"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "特瑞普利单抗治鼻咽癌，六年随访生存近翻倍",
+   "limits": "EBV DNA 分析为探索性，生活质量分析为描述性且问卷完成率下降。数字来自公司公告转述论文，未独立核全文。",
+   "no": 2,
+   "org": "君实生物",
+   "region": "中国",
+   "source_name": "GlobeNewswire 公司公告（Morningstar 转载）",
+   "source_type": "官方发布",
+   "source_url": "https://www.morningstar.com/news/globe-newswire/9902067/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology",
+   "try_it": "暂不可直接套用。头颈肿瘤团队可对照现行一线方案与医保适应证核对。",
+   "what": "三期 JUPITER-02 六年随访 12 月 21 日在线发表于《临床肿瘤学杂志》，公司 12 月 25 日公告。特瑞普利单抗加化疗一线治疗复发/转移鼻咽癌，中位总生存 64.8 对 33.7 个月，5 年生存率 52.3% 对 33.9%。",
+   "why_doctors": "鼻咽癌在中国高发。长期随访把早期无进展生存获益坐实为生存获益，EBV DNA 早期清除与更长生存相关，值得登记观察。"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "骨髓瘤 CAR-T Zenddmya 获 FDA 加速批准",
+   "limits": "加速批准基于二期缓解率，持续批准取决于确证性研究验证临床获益。长期安全性随访长达 15 年，国内未获批信息未核。",
+   "no": 3,
+   "org": "吉利德 / Kite",
+   "region": "美国",
+   "source_name": "Stockmark.IT",
+   "source_type": "媒体",
+   "source_url": "https://stockmark.it/gileads-car-t-cell-therapy-zenddmya-secures-fda-approval-in-blood-canc/",
+   "try_it": "暂不可用。血液科可先登记其适应证与转诊路径，国内可用性另行核实。",
+   "what": "FDA 加速批准 BCMA 靶向 CAR-T 疗法 Zenddmya（anito-cel），用于至少三线治疗后复发/难治多发性骨髓瘤成人。依据二期 iMMagine-1 的缓解率，单次输注，计划经约 200 家美国授权中心提供。",
+   "why_doctors": "重度经治骨髓瘤又多一个细胞治疗选项。CAR-T 是改造患者自身 T 细胞去攻击肿瘤，疗效与毒性管理都要在专科中心完成。"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Dify 1.21.1：每个智能体单独授权只读或读写",
+   "limits": "自托管升级有破坏性变更，滚动部署须先升工作流恢复组件。来源为发布说明转述站，未独立部署验证。",
+   "no": 4,
+   "org": "Dify",
+   "region": "开源",
+   "source_name": "What's New（转述 Dify 发布说明）",
+   "source_type": "媒体",
+   "source_url": "https://whatsnew.fyi/product/dify/releases/1.21.1",
+   "try_it": "给自有 AI 工具列三档：只读、写草稿、涉密须单独批准。",
+   "what": "Dify 12 月 25 日发布 1.21.1。MCP 是让 AI 调用外部工具的统一接口；新版 MCP 客户端统一 OAuth 登录，可按工作区授予只读或读写，涉密操作必须读写，并可审查、断开已连智能体。",
+   "why_doctors": "医院与科室自建 AI 应用时，这套逐连接器、最小权限、可撤销的模板可直接借用。权限设计先于功能扩张。"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "Ling-Harness 开源：长任务纪律写进代码",
+   "limits": "明示无内置权限系统，以启动用户权限运行。项目刚发布一天，星标与提交都很少，不能当成熟工具放行敏感数据。",
+   "no": 5,
+   "org": "蚂蚁 inclusionAI",
+   "region": "开源",
+   "source_name": "Poixe AI Blog",
+   "source_type": "媒体",
+   "source_url": "https://poixeai.github.io/blog/posts/zh/ling-harness-lingcode/",
+   "try_it": "借其清单自查自有流程；试用先放沙箱或容器。",
+   "what": "蚂蚁 inclusionAI 12 月 24 日发布 Ling-Harness v1.0.0，MIT 协议的终端编程智能体，面向数小时长任务。恢复、上下文压缩与验证纪律写进 harness 确定性逻辑，而非靠提示词。",
+   "why_doctors": "科研长流水线同理：压缩保字段、工具超时与退出码、验证循环默认开，这些纪律靠代码比靠提醒可靠。"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Alma 全开源，多智能体会话统一入口",
+   "limits": "服务端仍在迁移期，需 Node 进程协调。尚无正式版，文件与密钥授权风险须自行评估，报道为二手快讯。",
+   "no": 6,
+   "org": "Alma（yetone）",
+   "region": "开源",
+   "source_name": "BlockBeats 英文快讯",
+   "source_type": "媒体",
+   "source_url": "https://en.theblockbeats.news/flash/384678",
+   "try_it": "只登记其会话聚合思路，不迁移主力工作流；试用前先审代码与授权。",
+   "what": "独立开发者 yetone 将跨平台智能体工具 Alma 以 MIT 全开源，桌面、iOS、Android 与加密中继服务端代码全部公开。它把 Claude Code、Codex 等会话统一成可读聊天，任务卡住时推送手机接管。",
+   "why_doctors": "多智能体并行做科研时，会话治理与待处理优先排序是真痛点。这类工具给出一种可审计的组织方式。"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "agenticdone 审计 AI 的「已完成」声明",
+   "limits": "个人开源小工具，覆盖的日志格式有限。来源为聚合转述，效果未独立验证。",
+   "no": 7,
+   "org": "agenticdone",
+   "region": "开源",
+   "source_name": "AI Hotspot（聚合转述）",
+   "source_type": "媒体",
+   "source_url": "https://www.haiai123.com/en/hot/16007",
+   "try_it": "把规则写进交付清单：无命令或文件证据的完成声明一律降级为待核。",
+   "what": "开发者开源 agenticdone，读取本机 Claude Code 与 Codex 会话日志，核查「已完成/测试通过」声明在最后改动后是否有相应命令证据。判断不了时标「无法核查」，数据不出本机。",
+   "why_doctors": "AI 交付审计的通用规则：结论须回溯到运行记录。写论文、做分析、跑流水线都适用。"
+  },
+  {
+   "date": "2026-12-24",
+   "headline": "老年居家运动加蛋白，去脂体重多 0.8 公斤",
+   "limits": "样本仅 30 人，无安慰剂对照，临床重要性未定。不能据此向患者推荐该补充剂方案。",
+   "no": 8,
+   "org": "Suzuki 等",
+   "region": "日本",
+   "source_name": "Journal of Functional Morphology and Kinesiology 摘要（Longevity Progress 转录）",
+   "source_type": "论文",
+   "source_url": "https://longevityprogress.com/studies/13836",
+   "try_it": "借其写法做科室小研究：主终点预设一个，次要终点标探索性。",
+   "what": "30 名社区老年人探索性随机试验：12 周远程监测居家运动加每日 16.5 克大豆蛋白，去脂体重组间差 0.812 公斤。作者明示大豆蛋白特异效应与临床重要性未定。",
+   "why_doctors": "肌少症与康复营养的报告护栏样本：小样本、探索性、效应量与不确定性并列。功能与肌量终点要分开报。"
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "肌管蛋白合成有昼夜时窗，收样钟点别乱",
+   "limits": "预印本未同行评议，体外肌管结果不能外推人体。来源为摘要转述，未核全文方法细节。",
+   "no": 9,
+   "org": "bioRxiv 预印本团队",
+   "region": "英国",
+   "source_name": "bioRxiv 摘要（Bluesky 转述）",
+   "source_type": "论文",
+   "source_url": "https://bsky.app/profile/kkmurray.bsky.social/post/3n5hmkh6qa22t",
+   "try_it": "实验记录表加操作钟点一列，并固定每日操作时段。",
+   "what": "bioRxiv 预印本用动态蛋白质组测分化 C2C12 肌管：昼夜同步后，40–44 小时窗结构/收缩蛋白合成速率升高，24–28 小时窗则无此效应。同步与时窗交互接近显著。",
+   "why_doctors": "做细胞与动物实验的通用提醒：照射、给药、收样钟点不固定，读出可能混入昼夜相位噪声。临床采样时间同理值得记录。"
+  }
+ ],
+ "title": "AI 更快，没更准",
+ "verdict": "今天最值得医生记住的是：认证大模型让诊断更快、感觉更好，但准确率没有显著提高，还伴随过度依赖。开源智能体继续降门槛，权限与完成证据成了新焦点。生物医药里，鼻咽癌六年生存数据与骨髓瘤 CAR-T 加速批准是真进展，但都要分清证据等级。"
+}
