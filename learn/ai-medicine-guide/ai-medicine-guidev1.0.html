@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>闯进 AI × 医学，别白耗一年 · 跨界入门指南 | aiai 人工智能学院</title>
+<meta name="description" content="写给临床医生、生物博士和计算机研究者的 AI × 医学入门：两条入口、五类数据、验证陷阱、报告规范、可复制提示词、开源工具箱与 90 天路线。改写自 Andy, PhD 十页指南，逐条核查。">
+<meta name="aiai:status" content="published">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://aiai-academy.com/learn/ai-medicine-guide/ai-medicine-guidev1.0.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="aiai 人工智能学院">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="闯进 AI × 医学，别白耗一年 · 跨界入门指南">
+<meta property="og:description" content="两条入口、五类数据、验证陷阱、报告规范、可复制提示词、8 个开源仓库与 90 天路线。改写自 Andy, PhD 十页指南，44 条逐一核查。">
+<meta property="og:url" content="https://aiai-academy.com/learn/ai-medicine-guide/ai-medicine-guidev1.0.html">
+<meta property="og:image" content="https://aiai-academy.com/assets/learn/ai-medicine-guide-sharev1.0.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="闯进 AI × 医学，别白耗一年 · 跨界入门指南">
+<meta name="twitter:description" content="两条入口、五类数据、验证陷阱、报告规范、可复制提示词、开源工具箱与 90 天路线。">
+<meta name="twitter:image" content="https://aiai-academy.com/assets/learn/ai-medicine-guide-sharev1.0.jpg">
+<link rel="icon" href="../../assets/aiai-wordmarkv1.0.webp">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#14213d;--ink2:#4a5568;--line:#e6e0d4;--turf:#1d5a3a;--turf2:#174a30;--orange:#e8641b;--gold:#f2b134;--soft:#f3efe6;
+--varsity:"Arial Black","Helvetica Neue",Impact,"PingFang SC","Microsoft YaHei",sans-serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);overflow-x:hidden}
+a{color:var(--turf)}
+img{max-width:100%}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* top bar */
+.tb{position:sticky;top:0;z-index:30;background:rgba(251,250,247,.92);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.tb .wrap{display:flex;align-items:center;gap:14px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;white-space:nowrap}
+.brand img{height:30px;width:auto;display:block}
+.brand small{display:block;font-size:.58rem;letter-spacing:.2em;font-weight:500;opacity:.7;line-height:1.1}
+.brand span{line-height:1.15;font-size:.9rem}
+.tb nav{margin-left:auto;display:flex;gap:6px;align-items:center}
+.tb nav a{font-size:.86rem;text-decoration:none;color:var(--ink);padding:6px 10px;border-radius:999px}
+.tb nav a:hover{background:var(--soft)}
+.badge{font:700 .66rem/1 var(--sans);letter-spacing:.14em;color:#fff;background:var(--orange);padding:5px 8px;border-radius:6px}
+@media(max-width:600px){.brand span{display:none}.tb nav a.hide-s{display:none}}
+/* hero */
+.hero{padding:34px 0 26px;background:
+ repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 8%,transparent 8% 16%),linear-gradient(180deg,var(--turf),var(--turf2));color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;opacity:.55;background:repeating-linear-gradient(90deg,rgba(255,255,255,.8) 0 2px,transparent 2px 24px);pointer-events:none}
+.crumb{font-size:.8rem;opacity:.85;margin:0 0 14px}.crumb a{color:#fff}
+.kicker{font:800 .74rem/1 var(--sans);letter-spacing:.22em;color:var(--gold);margin:0 0 10px}
+.hero h1{font:900 clamp(1.9rem,5.4vw,3.2rem)/1.15 var(--sans);margin:0 0 14px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lede{max-width:760px;font-size:1.02rem;opacity:.95;margin:0 0 22px}
+.stats{display:inline-flex;flex-wrap:wrap;gap:0;background:#111;border-radius:16px;padding:8px;box-shadow:0 14px 34px rgba(0,0,0,.25),inset 0 0 0 2px #2b2b2b;list-style:none;margin:0 0 6px}
+.stats li{padding:6px 16px;color:#c9c2b4;font-size:.7rem;letter-spacing:.12em;text-align:center;border-right:1px solid #2c2c2c}
+.stats li:last-child{border-right:0}
+.stats b{font:700 1.5rem/1.2 "SFMono-Regular",Menlo,Consolas,monospace;color:var(--gold);text-shadow:0 0 12px rgba(242,177,52,.55);background:#000;border-radius:6px;padding:2px 10px;margin-bottom:4px;display:block}
+@media(max-width:600px){.stats li{padding:6px 9px}.stats b{font-size:1.15rem;padding:2px 6px}}
+/* sections */
+.section{padding:42px 0 10px;position:relative}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 8px}
+.jn{font-family:var(--varsity);font-size:2.6rem;line-height:.9;color:transparent;-webkit-text-stroke:2px var(--orange);text-shadow:3px 3px 0 rgba(232,100,27,.18);font-weight:900}
+.ek{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;letter-spacing:.22em;color:var(--ink);font-weight:800}
+.ek::before{content:"";width:22px;height:13px;border-radius:50%;background:#8a4b22;box-shadow:inset 0 0 0 1.5px #5d2f12;background-image:linear-gradient(90deg,transparent 45%,#fff 45% 55%,transparent 55%)}
+h2{font:900 clamp(1.35rem,3.4vw,1.9rem)/1.3 var(--sans);margin:0 0 12px}
+.sub{color:var(--ink2);margin:0 0 16px;max-width:820px}
+.yard{height:14px;opacity:.5;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 24px);margin-bottom:6px}
+/* pills */
+.pills{position:sticky;top:58px;z-index:20;background:rgba(251,250,247,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:26px}
+.pills .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.pills .wrap::-webkit-scrollbar{display:none}
+.pill{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font:600 .85rem/1.2 var(--sans);cursor:pointer;white-space:nowrap}
+.pill[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pill i{font-style:normal;opacity:.6;margin-right:4px}
+.note{background:#fff8e6;border-left:4px solid #b9800f;border-radius:8px;padding:12px 16px;font-size:.9rem;margin:14px 0 0}
+/* credit + footer */
+.credit ul{padding-left:1.1em;font-size:.88rem;color:var(--ink2)}
+.credit li{margin:4px 0;overflow-wrap:anywhere}
+.foot{margin-top:46px;background:repeating-linear-gradient(135deg,var(--ink) 0 26px,#18284a 26px 52px);color:#dfe5f2;padding:28px 0 36px;font-size:.88rem}
+.foot a{color:#fff}
+.foot .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 12px}
+.foot p{margin:6px 0}
+.foot .muted{opacity:.75}
+/* ai-medicine-guide */
+.pills a.pill{text-decoration:none}
+.sec{scroll-margin-top:116px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h3{margin:0 0 8px;font-size:1.04rem;line-height:1.45}
+.card p{margin:0 0 10px}.card p:last-child{margin-bottom:0}
+.tbl{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tbl th{background:var(--ink);color:#fff;text-align:left;font-size:.76rem;letter-spacing:.12em;padding:9px 12px;font-weight:700}
+.tbl td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;line-height:1.55}
+.tbl td:first-child{font-weight:700;width:42%}
+.tbl small{color:var(--ink2)}
+.tblw{overflow-x:auto;border-radius:14px}
+.rule{background:var(--soft);border-left:5px solid var(--turf);border-radius:10px;padding:12px 16px;margin:16px 0 0;font-weight:600}
+.rule::before{content:"教练口诀";display:block;font:800 .7rem/1 var(--sans);letter-spacing:.2em;color:var(--turf);margin-bottom:6px}
+.er{background:#fff4ec;border:1px solid #f4c9a8;border-left:5px solid var(--orange);border-radius:10px;padding:12px 16px;margin:16px 0 0;font-size:.94rem}
+.er b.k{display:block;font:800 .72rem/1 var(--sans);letter-spacing:.18em;color:var(--orange);margin-bottom:6px}
+.er p{margin:0 0 6px}.er p:last-child{margin:0}
+.bars{display:grid;gap:12px;margin:10px 0 6px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;font-size:.9rem}
+.bar-row .tr{height:14px;background:var(--soft);border-radius:8px;overflow:hidden}
+.bar-row .tr i{display:block;height:100%;background:var(--turf);border-radius:8px}
+.bar-row.bad .tr i{background:#b4322a}.bar-row.mid .tr i{background:#3f7d5a}
+.bar-row b{font:700 .95rem/1 "SFMono-Regular",Menlo,Consolas,monospace;text-align:right}
+.bar-row.bad b{color:#b4322a}
+@media(max-width:600px){.bar-row{grid-template-columns:1fr 56px}.bar-row .tr{grid-column:1/-1;grid-row:2}}
+.cap{font-size:.82rem;color:var(--ink2);margin:6px 0 0}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px;margin:6px 0}
+.pyr div{color:#fff;font-weight:700;font-size:.86rem;text-align:center;padding:9px 10px;border-radius:8px}
+.pyr .h{background:var(--turf)}.pyr .a{background:#c9c2b4;color:var(--ink)}
+.pyr .lab{background:none;color:var(--ink2);font:800 .72rem/1 var(--sans);letter-spacing:.2em;padding:4px}
+.pyr .line{width:100%;height:2px;background:var(--ink);padding:0;border-radius:0}
+.mods{list-style:none;margin:0;padding:0;counter-reset:m}
+.mods li{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.mods li::before{counter-increment:m;content:"0" counter(m);font:900 1.7rem/1 var(--varsity);color:transparent;-webkit-text-stroke:1.5px var(--orange)}
+.mods b{display:block}.mods span{color:var(--ink2);font-size:.9rem}
+.traps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.traps{grid-template-columns:1fr}}
+.trap{background:var(--card);border:1px solid var(--line);border-top:5px solid #b4322a;border-radius:14px;padding:14px 16px}
+.trap .k{font:800 .7rem/1 var(--sans);letter-spacing:.2em;color:#b4322a}
+.trap b{display:block;margin:6px 0 4px;font-size:1rem}
+.trap p{margin:0;color:var(--ink2);font-size:.9rem}
+.prompt{background:#10192e;color:#e9eef8;border-radius:14px;padding:14px 16px 16px;position:relative;margin:0}
+.prompt .k{font:800 .72rem/1 var(--sans);letter-spacing:.18em;color:var(--gold);margin:0 0 8px;padding-right:80px}
+.prompt pre{margin:0;white-space:pre-wrap;word-break:break-word;font:14px/1.7 var(--sans)}
+.prompt .cp{position:absolute;top:10px;right:10px;border:1px solid #42507a;background:#1c2a4d;color:#fff;border-radius:999px;padding:5px 12px;font:600 .78rem/1.2 var(--sans);cursor:pointer}
+.prompt .cp.ok{background:var(--turf);border-color:var(--turf)}
+.prompts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.prompts{grid-template-columns:1fr}}
+.repos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.repos{grid-template-columns:1fr}}
+.repo{display:block;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--turf);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.repo:hover{border-color:var(--orange)}
+.repo .k{font:800 .7rem/1 var(--sans);letter-spacing:.18em;color:var(--orange)}
+.repo code{display:block;font:600 .86rem/1.4 "SFMono-Regular",Menlo,Consolas,monospace;margin:6px 0;overflow-wrap:anywhere;color:var(--turf)}
+.repo span{display:block;color:var(--ink2);font-size:.88rem;line-height:1.55}
+.repo em{font-style:normal;color:#9a5b00;font-size:.82rem;display:block;margin-top:6px}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.road{grid-template-columns:1fr}}
+.phase{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative}
+.phase .d{font:900 1.3rem/1 var(--varsity);color:var(--orange)}
+.phase b{display:block;margin:6px 0 6px}
+.phase p{margin:0;color:var(--ink2);font-size:.9rem}
+.loop{list-style:none;margin:0;padding:0;counter-reset:l;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.loop li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px 10px 52px;position:relative;font-size:.92rem;min-height:52px;display:flex;align-items:center}
+.loop li::before{counter-increment:l;content:counter(l);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--turf);color:#fff;font:800 .9rem/28px var(--sans);text-align:center}
+.flag{display:inline-block;font:700 .7rem/1.2 var(--sans);padding:2px 7px;border-radius:999px;background:#fff1d6;color:#8a5a00;margin-left:4px;vertical-align:1px}
+.flag.ok{background:#e3f1e8;color:var(--turf)}
+.fc{font-size:.86rem}
+.fc td:first-child{width:auto;font-weight:600}
+.fc a{overflow-wrap:anywhere}
+details.more{margin-top:12px}
+details.more summary{cursor:pointer;font-weight:700;color:var(--turf)}
+.author{font-size:.86rem;margin:0 0 18px;opacity:.95;line-height:1.7}.author span{display:inline-block;margin-left:10px;opacity:.85}@media(max-width:600px){.author span{display:block;margin-left:0}}
+.hero h1 em{white-space:nowrap}
+.author a{color:#fff;font-weight:700}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="tb"><div class="wrap">
+  <a class="brand" href="../../" aria-label="aiai 人工智能学院 首页"><img src="../../assets/aiai-wordmarkv1.0.webp" alt="aiai"><span>人工智能学院<small>AI × ART ACADEMY</small></span></a>
+  <nav aria-label="主导航"><a href="../../playbook" class="hide-s">学习路线</a><a href="../../watch" class="hide-s">放映厅</a><a href="#prompts">提示词</a><a href="#check">核查</a></nav>
+</div></header>
+<main id="main">
+<div class="hero" id="top"><div class="wrap">
+  <p class="crumb"><a href="../../">aiai 人工智能学院</a> / <a href="../../playbook">学习路线</a> / AI × 医学入门</p>
+  <p class="kicker">学习路线 · 跨界入门</p>
+  <h1>闯进 AI × 医学，<em>别白耗一年</em></h1>
+  <p class="lede">一份写给临床医生、生物博士和计算机研究者的“上场手册”：从哪条路进、数据长什么样、验证在哪儿翻车、审稿人拿什么尺子量、怎么让 AI 当陪练，以及一个 90 天跑完一项真实研究的节奏。内容用中文重新讲了一遍，并逐条核对过数字、规范和仓库。</p>
+  <p class="author">原作 <a href="https://x.com/andygirlbest/status/2136667264665505835" target="_blank" rel="noopener">Andy, PhD（@Andygirlbest）· 十页英文指南 ↗</a><span>2026-12-26 发布 · 本页 2026-12-27 核查</span></p>
+  <ul class="stats" aria-label="本页概况"><li><b>11</b>节</li><li><b>4</b>条提示词</li><li><b>8</b>个仓库</li><li><b>44</b>条核查</li></ul>
+</div></div>
+<nav class="pills" aria-label="本页目录"><div class="wrap">
+  <a class="pill" href="#s1"><i>01</i>为何卡住</a><a class="pill" href="#s2"><i>02</i>两条入口</a><a class="pill" href="#s3"><i>03</i>分工金字塔</a><a class="pill" href="#s4"><i>04</i>数据与练手场</a><a class="pill" href="#s5"><i>05</i>别迷信 AUC</a><a class="pill" href="#s6"><i>06</i>四个坑</a><a class="pill" href="#s7"><i>07</i>报告规范</a><a class="pill" href="#prompts"><i>08</i>提示词</a><a class="pill" href="#s9"><i>09</i>工具箱</a><a class="pill" href="#s10"><i>10</i>90 天</a><a class="pill" href="#check"><i>✓</i>核查说明</a>
+</div></nav>
+<div class="wrap">
+
+<section id="s1" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">01</span><span class="ek">KICKOFF</span></p>
+  <h2>为什么多数跨界者会卡住</h2>
+  <div class="grid2">
+    <div class="card">
+      <p>常见的两种开局都走错了门：医生一上来啃深度学习框架教程，被公式劝退；计算机背景的人抓一个公开 CT 数据集，把指标刷到接近满分，换一家医院就不灵了。</p>
+      <p>作者的判断是：医学 AI 的瓶颈很少是“模型不够大”，而是没弄明白<b>医院数据是怎么产生的</b>、<b>错误会怎样伤到病人</b>、<b>证据要经过怎样的审查才会被信任</b>。</p>
+      <p>所以这份指南给的不是又一套模型教程，而是一张地图：按出身选起点、认清会让论文翻车的坑、提前对齐审稿规范、用 90 天做完一个能拿得出手的项目。</p>
+    </div>
+    <div class="card">
+      <h3>一个真实的“落差”：同一个脾脏分割模型</h3>
+      <p class="cap" style="margin:0 0 4px">在 MSD 数据上训练，再拿到外部 AMOS 数据测试（Dice 中位数，越接近 1 越好）</p>
+      <div class="bars" role="img" aria-label="内部测试 0.96，外部 CT 0.89，外部 MRI 0.015">
+        <div class="bar-row"><span>内部 MSD 测试</span><span class="tr"><i style="width:95.95%"></i></span><b>0.960</b></div>
+        <div class="bar-row mid"><span>外部 AMOS CT</span><span class="tr"><i style="width:89.32%"></i></span><b>0.893</b></div>
+        <div class="bar-row bad"><span>外部 AMOS MRI</span><span class="tr"><i style="width:1.52%"></i></span><b>0.015</b></div>
+      </div>
+      <p class="cap">数据来自开源项目 Aperivue/medsci-skills 的公开演示（<a href="https://github.com/Aperivue/medsci-skills/blob/main/demo/05_msd_amos_spleen/CASE_STUDY.md" target="_blank" rel="noopener">CASE_STUDY ↗</a>）：内部 0.9595（仅 9 例）、外部 CT 0.8932（298 例）、外部 MRI 0.0152（59 例）。原图把内部值写作 0.959，这里按原始数据四舍五入为 0.960。</p>
+    </div>
+  </div>
+  <p class="rule">先选对临床问题，比换一个更新的网络结构重要得多。</p>
+  <div class="er"><b class="k">对急诊/临床医生意味着什么</b><p>CT 训练的模型拿去读 MRI，几乎等于从零开始——换设备、换序列、换医院，都可能是一次“换场地比赛”。看到厂商或论文报的高分，第一句该问：<b>在谁的数据上测的？有没有外院、外设备的结果？</b></p></div>
+</section>
+
+<section id="s2" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">02</span><span class="ek">TWO ENTRANCES</span></p>
+  <h2>按出身选起点：两条入口</h2>
+  <div class="grid2">
+    <div>
+      <h3 style="margin:0 0 6px">从医学 / 生物进来</h3>
+      <p class="sub">你的王牌是知道哪些问题真正重要、哪些边缘病例会让教科书失灵。别为了“变成工程师”把这张牌扔了。</p>
+      <div class="tblw"><table class="tbl"><thead><tr><th>先学</th><th>暂时别碰</th></tr></thead><tbody>
+        <tr><td>Python、pandas、Jupyter 基本功</td><td>从零手写 GPU 算子</td></tr>
+        <tr><td>验证方法与数据泄漏检查</td><td>推导 Transformer 反向传播</td></tr>
+        <tr><td>校准、灵敏度、特异度</td><td>为 0.3% 的榜单提升死磕</td></tr>
+        <tr><td>现成框架：MONAI（影像）、scvi-tools（单细胞）</td><td>一个人训练基础大模型</td></tr>
+      </tbody></table></div>
+      <p class="cap">第一个项目建议：选一个干净的公开队列（如 NHANES、MedMNIST 或 TCGA），定一个清楚的临床问题，跑一个简单基线，然后严格审计它。</p>
+    </div>
+    <div>
+      <h3 style="margin:0 0 6px">从计算机 / 工程进来</h3>
+      <p class="sub">最大的盲区，是以为临床数据像网上的干净图片。很多稿件被拒，问题出在方法和研究设计，而不是损失函数（作者经验）。</p>
+      <div class="tblw"><table class="tbl"><thead><tr><th>先补</th><th>别再默认</th></tr></thead><tbody>
+        <tr><td>医院数据是怎么产生的</td><td>标签就是客观金标准</td></tr>
+        <tr><td>按病人划分 vs 按图像划分</td><td>随机 80/20 切分就安全</td></tr>
+        <tr><td>临床报告规范（TRIPOD+AI、STARD）</td><td>AUC 高就等于临床有用</td></tr>
+        <tr><td>跟着医生走一遍真实工作流</td><td>医生想要一个黑箱分数</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+  <p class="rule">跨学科快，靠的是借对方的判断力，而不是把对方的本科课程背一遍。</p>
+  <div class="er"><b class="k">对急诊/临床医生意味着什么</b><p>你每天见到的“教科书外”病例——不典型表现、检查时机不规范、记录缺漏——正是计算机同行最缺的知识。和他们合作时，把这些“数据是怎么来的”讲清楚，价值往往高过你多学一门编程课。</p></div>
+</section>
+
+<section id="s3" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">03</span><span class="ek">DIVISION OF LABOR</span></p>
+  <h2>临床 AI 分工金字塔：哪些交给 AI，哪些自己守</h2>
+  <div class="grid2">
+    <div class="card">
+      <p style="margin:0 0 8px">高信任度的医学工作可以切成两层：重复执行的活儿交给 AI；科学判断和临床判断留给自己。</p>
+      <div class="pyr" aria-label="分工金字塔">
+        <div class="lab">人来守 · KEEP</div>
+        <div class="h" style="width:46%">6 · 临床签字把关</div>
+        <div class="h" style="width:60%">5 · 研究设计与伦理</div>
+        <div class="h" style="width:74%">4 · 证据评价</div>
+        <div class="line"></div>
+        <div class="lab">交给 AI · OFFLOAD</div>
+        <div class="a" style="width:80%">3 · 写代码与作图</div>
+        <div class="a" style="width:88%">2 · 信息提取与摘要</div>
+        <div class="a" style="width:96%">1 · 检索与数据清洗</div>
+      </div>
+    </div>
+    <div>
+      <p class="sub">把 AI 想成“自动化实验员 + 手快的文献助理”：它加快准备工作，但不替你担责任。</p>
+      <div class="tblw"><table class="tbl"><thead><tr><th>可以交给 AI</th><th>必须自己先做</th></tr></thead><tbody>
+        <tr><td>写 PubMed 检索式、初筛文献</td><td>选定临床假设</td></tr>
+        <tr><td>从 PDF 里抽表格和公式</td><td>回到原文核对每个数字</td></tr>
+        <tr><td>起草作图和统计脚本</td><td>决定混杂因素和数据划分</td></tr>
+        <tr><td>对照 STROBE / TRIPOD 清单查漏</td><td>判断生物学上说不说得通</td></tr>
+        <tr><td>初稿语法和结构</td><td>署名责任与患者安全</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+  <p class="rule">把速度交给 AI；责任、研究设计和临床签字，必须是人。</p>
+</section>
+
+<section id="s4" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">04</span><span class="ek">DATA LANDSCAPE</span></p>
+  <h2>五类医学数据，以及不碰患者隐私的练手场</h2>
+  <div class="grid2">
+    <div>
+      <p class="sub">选算法之前，先弄懂你手里数据的“物理”和它会怎么出错。每类数据坏的方式都不一样：</p>
+      <ol class="mods">
+        <li><div><b>影像（CT / MRI / X 光）</b><span>DICOM 头信息、窗宽窗位、层厚，不同医院扫描仪带来的偏移。</span></div></li>
+        <li><div><b>数字病理（全切片 WSI）</b><span>十亿像素级大图、染色色差、切块策略、标注稀疏。</span></div></li>
+        <li><div><b>电子病历与临床表格</b><span>“缺失”本身带信息、编码偏倚、时间泄漏、采样不规律。</span></div></li>
+        <li><div><b>组学与单细胞</b><span>批次效应、特征远多于样本（p ≫ n）、dropout、多重检验校正。</span></div></li>
+        <li><div><b>文献与指南</b><span>研究结论互相矛盾、撤稿论文、引用张冠李戴。</span></div></li>
+      </ol>
+    </div>
+    <div>
+      <p class="sub">别拿真实医院导出的数据来学。先在去标识化的公开数据上把整套流程跑通：</p>
+      <div class="tblw"><table class="tbl"><thead><tr><th>数据类型</th><th>入门数据集</th></tr></thead><tbody>
+        <tr><td>影像</td><td><a href="https://medmnist.com/" target="_blank" rel="noopener">MedMNIST</a>、<a href="https://stanfordmlgroup.github.io/competitions/chexpert/" target="_blank" rel="noopener">CheXpert</a>、<a href="http://medicaldecathlon.com/" target="_blank" rel="noopener">MSD</a> / <a href="https://amos22.grand-challenge.org/" target="_blank" rel="noopener">AMOS</a></td></tr>
+        <tr><td>病理</td><td><a href="https://portal.gdc.cancer.gov/" target="_blank" rel="noopener">TCGA（GDC）</a>、<a href="https://camelyon16.grand-challenge.org/" target="_blank" rel="noopener">Camelyon16</a></td></tr>
+        <tr><td>临床 / 病历</td><td><a href="https://physionet.org/content/mimiciv/" target="_blank" rel="noopener">MIMIC-IV</a>、<a href="https://wwwn.cdc.gov/nchs/nhanes/Default.aspx" target="_blank" rel="noopener">NHANES</a></td></tr>
+        <tr><td>基因组</td><td><a href="https://www.ncbi.nlm.nih.gov/clinvar/" target="_blank" rel="noopener">ClinVar</a>、<a href="https://www.uniprot.org/" target="_blank" rel="noopener">UniProt</a>、TCGA</td></tr>
+        <tr><td>药物发现</td><td><a href="https://www.ebi.ac.uk/chembl/" target="_blank" rel="noopener">ChEMBL</a>、<a href="https://platform.opentargets.org/" target="_blank" rel="noopener">Open Targets</a>、<a href="https://pubchem.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubChem</a></td></tr>
+      </tbody></table></div>
+      <p class="note"><b>补充提醒：</b>“公开”不等于“随便拿”。MIMIC-IV 需完成培训、申请资质并签数据使用协议，PhysioNet 明确禁止把数据通过 API 或在线平台发给第三方（包括在线大模型）；CheXpert 需注册同意使用条款；TCGA 部分数据为受控访问。</p>
+    </div>
+  </div>
+  <p class="rule">可识别的患者信息，永远不要粘贴进公共云端 AI 工具。先在公开数据上练熟流程。</p>
+  <div class="er"><b class="k">对急诊/临床医生意味着什么</b><p>急诊数据是“电子病历坑”的重灾区：化验和影像的<b>时间戳</b>决定了模型能不能用——如果预测“入院时脓毒症风险”却用了 6 小时后才出的乳酸，就是时间泄漏。练手可以从 MIMIC-IV 的急诊相关数据起步，但要先走完它的资质申请。</p></div>
+</section>
+
+<section id="s5" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">05</span><span class="ek">EVALUATION</span></p>
+  <h2>AUC 0.99 单独拿出来，几乎说明不了什么</h2>
+  <div class="grid2">
+    <div class="card">
+      <p>一个模型可以在干净的内部划分上拿到 0.99 的 AUC，下周一在另一家医院照样全面失灵。作者用一张示意图说明：内部交叉验证时曲线几乎是平的，换年份、换医院、换设备后一路往下掉（原图注明为示意，没有具体数值）。</p>
+      <p><b>罕见病的准确率陷阱：</b>假设患病率 1%，模型把所有人都判为“健康”，准确率就是 99%——而真正的病人一个都没找出来（灵敏度 0）。</p>
+    </div>
+    <div>
+      <p class="sub">相信一个指标之前，先问五个问题：</p>
+      <div class="tblw"><table class="tbl"><thead><tr><th>检查</th><th>为什么重要</th></tr></thead><tbody>
+        <tr><td>区分度</td><td>AUROC 之外还要看 AUPRC，类别越罕见越关键</td></tr>
+        <tr><td>校准度</td><td>模型说 80% 风险，真实发生率是不是接近 80%？</td></tr>
+        <tr><td>错误不对称</td><td>漏诊癌症远比一次误报严重</td></tr>
+        <tr><td>外部队列</td><td>换医院、换设备、换时间段再测</td></tr>
+        <tr><td>亚组审计</td><td>按年龄、性别、种族/族群、病情严重度拆开看</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+  <p class="rule">内部划分上漂亮的曲线，只证明代码能跑通；外部验证和校准，才证明它是科学。</p>
+  <div class="er"><b class="k">对急诊/临床医生意味着什么</b><p>预警类模型（脓毒症、病情恶化、分诊）上线后最常见的抱怨是“报警太多”。这往往是<b>校准</b>和<b>阈值</b>的问题，而不是 AUC 的问题。评估一个预警工具，问清楚：在你科室的患病率下，每报 10 次警，有几次是真的？漏掉的那几个是谁？</p></div>
+</section>
+
+<section id="s6" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">06</span><span class="ek">COMMON TRAPS</span></p>
+  <h2>四个让医学 AI 论文翻车的坑</h2>
+  <div class="traps">
+    <div class="trap"><span class="k">坑 01</span><b>病人级泄漏</b><p>按切片或就诊记录随机划分，同一个病人同时出现在训练集和测试集。审稿人一眼就能看出来。</p></div>
+    <div class="trap"><span class="k">坑 02</span><b>预处理泄漏</b><p>在全数据上先做标准化、插补或特征筛选，再做交叉验证——每个指标都被悄悄抬高。</p></div>
+    <div class="trap"><span class="k">坑 03</span><b>没有简单基线</b><p>只和更弱的深度模型比，看不出逻辑回归是不是已经打平甚至更好。</p></div>
+    <div class="trap"><span class="k">坑 04</span><b>没核对的参考文献</b><p>让大模型凭记忆写参考文献，会编出像模像样的 DOI，还会把第一作者张冠李戴。</p></div>
+  </div>
+  <h3 style="margin:22px 0 6px">读着顺 ≠ 没错：脚本能抓到什么</h3>
+  <p class="sub">下面是 medsci-skills 项目在一段<b>人为植入错误的合成示例</b>上跑检查脚本的结果（不是真实论文），作者用它说明：重新计算算术、去登记库查询，能抓出大模型自查漏掉的错误。</p>
+  <div class="tblw"><table class="tbl"><thead><tr><th>草稿里写的</th><th>脚本核查结果</th></tr></thead><tbody>
+    <tr><td>4,252 − 583 = 3,667</td><td>不通过：实际是 3,669</td></tr>
+    <tr><td>148 例事件 / 21,480 人年 = 8.6‰</td><td>不通过：实际约 6.89 / 1000 人年</td></tr>
+    <tr><td>1988 年比较 ROC 曲线的论文，作者写成 Hanley</td><td>不匹配：该文第一作者是 DeLong（Biometrics 1988）；Hanley &amp; McNeil 是 1982 年 Radiology 那篇</td></tr>
+    <tr><td>一篇看似真实的 Radiology 参考文献</td><td>编造：DOI 在任何登记库都查不到</td></tr>
+  </tbody></table></div>
+  <p class="cap">固定做法：按病人 ID 划分；标准化等步骤放在每一折内部拟合；每个 DOI 都去 PubMed、Crossref 或 OpenAlex 查一遍。</p>
+  <p class="rule">别指望一份流畅的草稿能自己审自己。计数、划分、引用，交给确定性的脚本去核。</p>
+</section>
+
+<section id="s7" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">07</span><span class="ek">EVIDENCE STANDARDS</span></p>
+  <h2>说审稿人的语言：报告规范对照表</h2>
+  <div class="grid2">
+    <div>
+      <p class="sub">期刊不是凭感觉评医学 AI 论文的。几乎每种研究类型都对应一份编辑默认你会照着写的报告清单。</p>
+      <div class="tblw"><table class="tbl"><thead><tr><th>规范</th><th>适用研究</th></tr></thead><tbody>
+        <tr><td>TRIPOD+AI <span class="flag ok">2024</span></td><td>临床预测模型（回归或机器学习）</td></tr>
+        <tr><td>STARD 2015 / STARD-AI <span class="flag ok">2025</span></td><td>诊断准确性研究；AI 诊断用 STARD-AI</td></tr>
+        <tr><td>STROBE</td><td>观察性研究（队列、病例对照、横断面）</td></tr>
+        <tr><td>PRISMA 2020</td><td>系统综述与 Meta 分析</td></tr>
+        <tr><td>CONSORT 2025 / CONSORT-AI</td><td>随机对照试验；干预含 AI 时加 CONSORT-AI</td></tr>
+        <tr><td>CLAIM 2024 <span class="flag">补充</span></td><td>医学影像 AI 研究</td></tr>
+        <tr><td>DECIDE-AI <span class="flag">补充</span></td><td>AI 决策支持系统的早期临床评估</td></tr>
+      </tbody></table></div>
+      <p class="cap">原图只列了前五项。STARD-AI、CONSORT-AI、CLAIM、DECIDE-AI 为本页补充；CONSORT 已于 2025 年更新，取代 2010 版。出处见文末核查说明。</p>
+    </div>
+    <div class="card">
+      <h3>投稿前三查（养成习惯）</h3>
+      <ol style="margin:0;padding-left:1.2em">
+        <li style="margin-bottom:10px"><b>对上研究设计。</b>先确定用哪份规范（比如 TRIPOD+AI），开写方法部分之前就把清单放进项目文件夹。</li>
+        <li style="margin-bottom:10px"><b>做好流程图。</b>每一步排除多少人都用代码算出来，从原始队列到最终样本，数字能一路加减对上。</li>
+        <li><b>核对每条参考文献。</b>先用 PubMed / Crossref / OpenAlex 自动查一遍，再亲手打开最核心的 10 篇原文。</li>
+      </ol>
+      <p class="cap" style="margin-top:12px">作者建议在<b>收集数据前</b>就读对应清单，而不是投稿前一晚；并提醒漏掉必需条目可能招来直接拒稿（这是作者经验，各期刊政策不同）。</p>
+    </div>
+  </div>
+  <p class="rule">报告清单不是官僚流程，它就是二号审稿人手边那张评分表。</p>
+</section>
+
+<section id="prompts" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">08</span><span class="ek">ACTIVE LEARNING</span></p>
+  <h2>四个真正能“教会你”的提示词角色</h2>
+  <p class="sub">别再让 AI 帮你总结论文、自己在一旁点头。给它严格的角色，让它逼你尽早发现盲区。下面是按中文使用习惯改写的版本，方括号里换成你的内容，点右上角即可复制。</p>
+  <div class="prompts">
+    <div class="prompt"><p class="k">学习阶段 · 临床访谈官</p><button type="button" class="cp">复制</button><pre>我准备做一项基于【数据类型，如胸片/急诊电子病历】的 AI 研究，研究对象是【疾病或临床场景】。
+在推荐任何模型之前，请你先当一名严格的临床研究导师，问我 5 个尖锐的问题，分别覆盖：数据从哪里来、标签有多少噪声、临床上到底能帮到谁。
+一次只问一个问题，等我回答后再问下一个。</pre></div>
+    <div class="prompt"><p class="k">写代码阶段 · 泄漏审计员</p><button type="button" class="cp">复制</button><pre>请你扮演一位多疑的生物统计学家，审查下面这段数据划分和预处理代码。
+逐条指出：是否存在病人级泄漏（同一病人跨训练/测试集）、目标泄漏（用到了预测时刻之后才有的信息）、预处理泄漏（在全数据上先标准化/插补/选特征），以及是否缺少简单基线（如逻辑回归）的对比。
+每个问题请给出代码行号和修改建议。
+
+【粘贴代码】</pre></div>
+    <div class="prompt"><p class="k">投稿前 · 二号审稿人</p><button type="button" class="cp">复制</button><pre>请按照【TRIPOD+AI / STARD-AI / 其他对应规范】的要求，阅读我下面的摘要和方法部分。
+列出期刊编辑最可能提出的 5 条主要意见（Major comments），每条说明对应规范里的哪个条目。
+先不要帮我改写，只提问题。
+
+【粘贴摘要和方法】</pre></div>
+    <div class="prompt"><p class="k">投稿前 · 论断核查员</p><button type="button" class="cp">复制</button><pre>请把下面这份草稿里所有的数字论断和参考文献逐条提取到一张表里，列为：原文句子 / 数字或引用 / 在我附上的表格或 PDF 中的出处。
+凡是不能被我附上的材料直接支持的，一律标记为“未核实”，不要替我补全或猜测。
+
+【粘贴草稿，并附上结果表或原文 PDF】</pre></div>
+  </div>
+  <p class="rule">把 AI 当成下手狠的陪练，而不是一个什么都说好的代笔。</p>
+  <div class="er"><b class="k">对急诊/临床医生意味着什么</b><p>用这些提示词时，粘贴的只能是<b>代码、公开数据或已去标识化的内容</b>。真实病历、带姓名或住院号的截图，哪怕只是“让 AI 看一眼”，也不要发到公共在线工具里。</p></div>
+</section>
+
+<section id="s9" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">09</span><span class="ek">TOOLKIT</span></p>
+  <h2>开源工具箱：挑一两个就够</h2>
+  <p class="sub">不需要装 50 个插件。按你所处的阶段挑一两个开源技能库即可。以下 8 个仓库来自作者在原帖下的回复，链接均已打开确认存在（2026-12-27）。</p>
+  <h3 style="margin:8px 0 8px">按研究阶段</h3>
+  <div class="repos">
+    <a class="repo" href="https://github.com/NVIDIA-Medtech/medical-AI-skills" target="_blank" rel="noopener"><span class="k">医学影像 AI</span><code>NVIDIA-Medtech/medical-AI-skills</code><span>CT、MRI 分割与合成，胸片和病理切片推理；带 DICOM 预检、HU 窗与 PHI 标签检查。</span><em>核查：原图提到的超声、手术视频，仓库中未找到。</em></a>
+    <a class="repo" href="https://github.com/Aperivue/medsci-skills" target="_blank" rel="noopener"><span class="k">临床审计与统计</span><code>Aperivue/medsci-skills</code><span>54 个技能；可对照 49 项报告规范与偏倚风险工具审稿，PubMed / Crossref / OpenAlex 查引用，自动复算数字。</span></a>
+    <a class="repo" href="https://github.com/Woyekun-cell/BioFigure" target="_blank" rel="noopener"><span class="k">多组学作图</span><code>Woyekun-cell/BioFigure</code><span>输出可编辑的 R / Python 作图代码，有热图、火山图、生存曲线等示例。</span></a>
+    <a class="repo" href="https://github.com/wilbert-MD-PhD/medical-illustration" target="_blank" rel="noopener"><span class="k">解剖与示意图</span><code>wilbert-MD-PhD/medical-illustration</code><span>基于可信证据画医学插画和科研示意图，标注对照 Gray's Anatomy 图谱与 BodyParts3D 几何，附审核记录。</span></a>
+  </div>
+  <h3 style="margin:18px 0 8px">技能目录与工具</h3>
+  <div class="repos">
+    <a class="repo" href="https://github.com/K-Dense-AI/scientific-agent-skills" target="_blank" rel="noopener"><span class="k">通用科研 / 生物</span><code>K-Dense-AI/scientific-agent-skills</code><span>面向科研的大型技能库（README 写 177 个技能），覆盖生物、化学、医学等。</span></a>
+    <a class="repo" href="https://github.com/BioTender-max/awesome-bio-agent-skills" target="_blank" rel="noopener"><span class="k">生物技能目录</span><code>BioTender-max/awesome-bio-agent-skills</code><span>收录 1,690 个本地技能文件夹；用配套 bioskill 安装时可加 --dry-run 先预览。</span></a>
+    <a class="repo" href="https://github.com/duyunzhoudyz/dyz-med-paper-skills" target="_blank" rel="noopener"><span class="k">医学论文写作</span><code>duyunzhoudyz/dyz-med-paper-skills</code><span>面向中国医生的写作技能：32 个技能，按五个阶段打包（检索、统计、中英写作、选刊投稿、审稿修回）。</span></a>
+    <a class="repo" href="https://github.com/jina-ai/MCP" target="_blank" rel="noopener"><span class="k">PDF 解析</span><code>jina-ai/MCP</code><span>Jina 官方远程 MCP 服务，可从论文 PDF 中抽取图、表和公式。</span><em>核查：PDF 抽取目前只支持 arXiv、SSRN、OpenReview、ACL Anthology 的链接。</em></a>
+  </div>
+  <p class="rule">装任何外部技能前，先用 --dry-run 预览或读一遍它的脚本，再让它靠近你的实验数据。</p>
+  <p class="cap">作者的原话大意：技能装得越多不等于科学做得越好，规则互相打架会浪费上下文、掩盖真正的错误。</p>
+</section>
+
+<section id="s10" class="section sec">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">10</span><span class="ek">90-DAY ROADMAP</span></p>
+  <h2>从小处开始，90 天交付一项真实研究</h2>
+  <p class="sub">读 40 篇综述感觉很充实，但练不出肌肉。用 90 天把一个小而紧的公开数据项目从头做到尾：</p>
+  <div class="road">
+    <div class="phase"><span class="d">D1–30</span><b>打地基</b><p>选 1 种数据类型、1 个公开数据集；做好按病人划分的数据集，跑出一个简单基线。</p></div>
+    <div class="phase"><span class="d">D31–60</span><b>上强度</b><p>检验校准度、错误不对称，至少做 1 个外部队列；把每一个失败案例如实记下来。</p></div>
+    <div class="phase"><span class="d">D61–90</span><b>交付</b><p>对照 TRIPOD+AI 或 STARD（AI 诊断可用 STARD-AI）自查，核对每个 DOI，导出矢量图，公开代码。</p></div>
+  </div>
+  <p class="cap">第 90 天，你手里会有这个领域里少见的东西：一个可复现、对临床诚实的作品。</p>
+  <h3 style="margin:22px 0 10px">完整闭环 · 七步</h3>
+  <ol class="loop">
+    <li>先界定临床缺口，再挑模型</li>
+    <li>在公开、去标识化的数据上安全练手</li>
+    <li>脚本和检查交给 AI，判断留给人</li>
+    <li>按病人划分；审计校准与外部站点</li>
+    <li>从第一天起就按对应规范来写</li>
+    <li>每个引用、每个数字都用脚本核对</li>
+    <li>最后一关永远是医生签字</li>
+  </ol>
+  <p class="rule">AI 加速的是研究里的“体力活”；严谨、伦理和临床判断，仍然归你。</p>
+  <div class="er"><b class="k">对急诊/临床医生意味着什么</b><p>轮班制下很难整块投入。可以把 90 天拆成“每周两个固定时段”：一个时段写代码或跑分析，一个时段只做核对（数字、引用、清单）。先在公开数据上走通全流程，再考虑本院数据——后者要先过伦理审批和数据安全要求。</p></div>
+</section>
+
+<section id="check" class="section sec credit">
+  <div class="yard" aria-hidden="true"></div>
+  <p class="eyebrow"><span class="jn">✓</span><span class="ek">FACT CHECK</span></p>
+  <h2>核查说明</h2>
+  <p>核查日期 <b>2026-12-27</b>。原图中的数字、报告规范、数据集和仓库共 <b>44</b> 条，逐条对照官方页面、Crossref 登记信息或 GitHub 仓库：<b>36</b> 条核实无误，<b>1</b> 条有小出入已按原始数据修正，<b>4</b> 条需加注，<b>3</b> 条无法核实（已在正文标为作者经验或示意）。</p>
+  <div class="tblw"><table class="tbl fc"><thead><tr><th>说法</th><th>结论与出处</th></tr></thead><tbody>
+    <tr><td>MSD→AMOS 脾脏分割 Dice 0.959 / 0.893 / 0.015</td><td><span class="flag">小出入</span> 原始值 0.9595（内部仅 9 例）/ 0.8932 / 0.0152 · <a href="https://github.com/Aperivue/medsci-skills/blob/main/demo/05_msd_amos_spleen/CASE_STUDY.md" target="_blank" rel="noopener">medsci-skills CASE_STUDY</a></td></tr>
+    <tr><td>3,669 · 6.89/1000 人年 · DeLong 1988 · 编造 DOI</td><td><span class="flag ok">核实</span> 合成示例，算术复算无误；DeLong 1988 见 <a href="https://doi.org/10.2307/2531595" target="_blank" rel="noopener">doi:10.2307/2531595</a>，Hanley 1982 见 <a href="https://doi.org/10.1148/radiology.143.1.7063747" target="_blank" rel="noopener">doi:10.1148/radiology.143.1.7063747</a></td></tr>
+    <tr><td>TRIPOD+AI</td><td><span class="flag ok">核实</span> BMJ 2024 · <a href="https://doi.org/10.1136/bmj-2023-078378" target="_blank" rel="noopener">doi:10.1136/bmj-2023-078378</a></td></tr>
+    <tr><td>STARD 2015 / STARD-AI</td><td><span class="flag ok">核实</span> <a href="https://doi.org/10.1136/bmj.h5527" target="_blank" rel="noopener">BMJ 2015</a> · <a href="https://doi.org/10.1038/s41591-025-03953-8" target="_blank" rel="noopener">Nature Medicine 2025</a></td></tr>
+    <tr><td>STROBE · PRISMA 2020</td><td><span class="flag ok">核实</span> <a href="https://doi.org/10.1371/journal.pmed.0040296" target="_blank" rel="noopener">PLoS Med 2007</a> · <a href="https://doi.org/10.1136/bmj.n71" target="_blank" rel="noopener">BMJ 2021</a></td></tr>
+    <tr><td>CONSORT</td><td><span class="flag">加注</span> 现行为 <a href="https://doi.org/10.1136/bmj-2024-081123" target="_blank" rel="noopener">CONSORT 2025</a>；AI 扩展 <a href="https://doi.org/10.1038/s41591-020-1034-x" target="_blank" rel="noopener">CONSORT-AI 2020</a></td></tr>
+    <tr><td>补充：CLAIM 2024 · DECIDE-AI</td><td><span class="flag ok">核实</span> <a href="https://doi.org/10.1148/ryai.240300" target="_blank" rel="noopener">Radiology: AI 2024</a> · <a href="https://doi.org/10.1136/bmj-2022-070904" target="_blank" rel="noopener">BMJ 2022</a></td></tr>
+    <tr><td>MIMIC-IV 作为练手数据</td><td><span class="flag">加注</span> 需资质申请与 DUA；禁止经 API/在线平台共享 · <a href="https://physionet.org/content/mimiciv/" target="_blank" rel="noopener">PhysioNet</a> · <a href="https://physionet.org/news/post/llm-responsible-use/" target="_blank" rel="noopener">LLM 使用说明</a></td></tr>
+    <tr><td>其余 14 个数据集与框架（MedMNIST、CheXpert、MSD、AMOS、TCGA、Camelyon16、NHANES、ClinVar、UniProt、ChEMBL、Open Targets、PubChem、MONAI、scvi-tools）</td><td><span class="flag ok">核实</span> 官方页面均可访问，链接见第 04 节；MONAI 以 <a href="https://github.com/Project-MONAI/MONAI" target="_blank" rel="noopener">GitHub 官方仓库</a>为准</td></tr>
+    <tr><td>NVIDIA 仓库“超声、手术视频”</td><td><span class="flag">加注</span> 全仓文件中未找到，其他描述属实</td></tr>
+    <tr><td>jina-ai/MCP“PDF 表格与公式”</td><td><span class="flag">加注</span> 仅支持 arXiv / SSRN / OpenReview / ACL Anthology 链接</td></tr>
+    <tr><td>其余 6 个仓库的数字（54 技能、49 规范、1,690、32 技能/五个包、177 技能等）</td><td><span class="flag ok">核实</span> 各仓库 README</td></tr>
+    <tr><td>“多数退稿在方法与设计”“漏一项可致拒稿”“部署后性能曲线”</td><td><span class="flag">无法核实</span> 作者经验或原图自注的示意图，未给出处</td></tr>
+  </tbody></table></div>
+  <h3 style="margin:22px 0 6px">来源与致谢</h3>
+  <ul>
+    <li>原作：Andy, PhD（@Andygirlbest），《How to Break Into AI × Medicine Without Wasting a Year》十页指南，2026-12-26 发布于 X：<a href="https://x.com/andygirlbest/status/2136667264665505835" target="_blank" rel="noopener">x.com/andygirlbest/status/2136667264665505835</a>；第 9 页仓库链接见作者在该帖下的回复。</li>
+    <li>本页为中文学习笔记：用自己的话重写并补充临床视角与核查，不是逐句翻译，也未转载原图。观点归原作者，补充与核查由 aiai 人工智能学院完成；如有出入，以原帖和一手来源为准。</li>
+  </ul>
+</section>
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="links"><a href="../../">首页</a><a href="../../playbook">学习路线</a><a href="../../playbook#library">延伸学习</a><a href="../tudou-ai/tudou-aiv1.0.html">土豆姐学用 AI</a><a href="../../frontier-watch">前沿观察</a><a href="#top">回到顶部 ↑</a></div>
+  <p>aiai 人工智能学院 · Learn AI. Verify Everything. Build for Care.</p>
+  <p class="muted">原作版权归 Andy, PhD 所有；本页为非商业学习笔记，开源仓库版权归各自作者。</p>
+</div></footer>
+<script>
+(function(){
+document.querySelectorAll('.prompt .cp').forEach(function(b){b.addEventListener('click',function(){
+  var t=b.parentNode.querySelector('pre').textContent;
+  function ok(){b.textContent='已复制 ✓';b.classList.add('ok');setTimeout(function(){b.textContent='复制';b.classList.remove('ok')},1800)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
+  function fb(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(a)}
+})});
+var pills=[].slice.call(document.querySelectorAll('.pills .pill')),secs=pills.map(function(p){return document.querySelector(p.getAttribute('href'))});
+function upd(){var y=scrollY+140,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});pills.forEach(function(p,i){p.setAttribute('aria-current',i===cur?'true':'false');p.style.background=i===cur?'var(--ink)':'';p.style.color=i===cur?'#fff':''})}
+addEventListener('scroll',upd,{passive:true});upd();
+})();
+</script>
+</body>
+</html>
