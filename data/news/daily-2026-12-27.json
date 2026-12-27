@@ -1,0 +1,168 @@
+{
+ "candidates": [
+  "DynaAllo 用蛋白语言模型加动力学图学习预测变构位点，12 月 26 日在线发表，计算工具、须实验验证：https://pubmed.ncbi.nlm.nih.gov/43242101/",
+  "溶瘤病毒 Tudriqev 联合纳武利尤单抗获 FDA 加速批准治 PD-1 耐药黑色素瘤，依据二期、缓解率 24.2%，待确证试验：https://dermfield.com/articles/fda-backs-vusolimogene-oderparepvec-in-pd-1-refractory-melanoma",
+  "司美格鲁肽加卡格列肽复方周针 Glemway 获 FDA 批准治肥胖，68 周平均减重约 23% 为报道口径，待核原文：https://thcnn.com/news/2026-12-26/fda/1/",
+  "艾司氯胺酮鼻喷雾首个仿制药获 FDA 批准，仍须在认证诊所给药并监测至少 2 小时：https://thcnn.com/news/2026-12-26/fda/2/",
+  "替拉布替尼 Velexbru 获 FDA 加速批准，成为首个专用于复发原发中枢神经系统淋巴瘤的药，依据 47 人单臂二期：https://www.dailypositivenow.com/stories/velexbru-first-primary-cns-lymphoma-treatment-2026"
+ ],
+ "date": "2026-12-27",
+ "lede": "维得利珠单抗扩到儿童；蚂蚁开源大模型，腾讯放出蛋白设计模型。",
+ "matrix": [
+  {
+   "action": "选一个非临床小任务，用 API 小样本比准确率，不换主力工具。",
+   "kind": "机会",
+   "strength": "中",
+   "text": "开源大模型与蛋白设计模型可下载，科研试错成本继续下降。"
+  },
+  {
+   "action": "看到合并分析或预发布，先查单项终点与升级说明再转发。",
+   "kind": "风险",
+   "strength": "强",
+   "text": "三期一成一败、alpha 版破坏性变更，标题热闹不等于可用。"
+  },
+  {
+   "action": "下次组学分析前，先写四格表：问题、数据、推断单位、要估的量。",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "先对齐问题、数据与推断单位，再让智能体跑单细胞分析。"
+  },
+  {
+   "action": "儿科消化团队核对适应证、既往治疗失败条件与胰腺炎信号。",
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "儿童炎症性肠病多了一个肠道靶向生物制剂选项。"
+  }
+ ],
+ "risk_note": "本期多条为媒体转述或公司公告，数字多为厂商自述、未独立验证；新药与器械条目不构成诊疗建议，国内获批与可用性须另行核实。",
+ "signals": [
+  {
+   "date": "2026-12-25",
+   "headline": "维得利珠单抗获 FDA 批准用于 2 岁起儿童肠病",
+   "limits": "美国批准不等于国内可用。儿童试验中克罗恩病有 3 例急性胰腺炎报告，其中 1 例严重；疗效数字未在报道中给出，勿自行补数。",
+   "no": 1,
+   "org": "武田（Takeda）",
+   "region": "美国",
+   "source_name": "Indian Pharma Post",
+   "source_type": "媒体",
+   "source_url": "https://www.indianpharmapost.com/regulatory/lite/takeda-wins-fda-approval-for-entyvio-in-children-with-ulcerative-colitis-crohns-disease-22760",
+   "try_it": "暂不可直接套用。先核对国内获批适应证、年龄与既往治疗失败条件，再谈个案。",
+   "what": "FDA 批准静脉用维得利珠单抗（ENTYVIO）治疗 2 岁及以上中重度活动性溃疡性结肠炎与克罗恩病儿童。依据两项三期试验：溃疡性结肠炎的 KEPLER 达到第 54 周临床缓解主要终点，克罗恩病的 WEBB 达到临床缓解与内镜应答共同主要终点。报道称这是首个且唯一用于儿童这两类炎症性肠病的肠道靶向治疗。",
+   "why_doctors": "炎症性肠病就是肠道长期发炎、反复发作的一组病，儿童不是缩小版成人，还牵涉生长发育。成人已用多年的药扩到儿童，儿科消化多了一个有三期数据支撑的选项。"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "Ling-3.3-flash 开源：560B 参数、1M 上下文",
+   "limits": "完整 FP8 权重约 567 GB，官方配方要 8 张 141GB 级显卡。榜单分数不等于临床任务表现，医疗用途未经验证。",
+   "no": 2,
+   "org": "蚂蚁集团 inclusionAI",
+   "region": "开源",
+   "source_name": "Geeky Gadgets",
+   "source_type": "媒体",
+   "source_url": "https://www.geeky-gadgets.com/ling-3-3-flash-is-free-to-download-and-turns-your-posters-into-interactive-websites/",
+   "try_it": "先用 API 小样本比文献抽取准确率；本地部署需多卡节点，普通工作站跑不动完整权重。",
+   "what": "蚂蚁 12 月 26 日以 MIT 协议开源 Ling-3.3-flash。MoE 是混合专家架构，即总参数很大、每步只激活一部分；该模型总参数 560B、每 token 激活 25B，上下文 1M，支持文字、图片与视频输入。报道称其 Artificial Analysis 智能指数 41，为榜单与厂商口径，未独立验证。",
+   "why_doctors": "长上下文适合整本指南、长病历汇编与代码审查的备选。开源权重意味着可自托管，敏感数据不必出院，前提是算力跟得上。"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "HyDeNovo-1.0：一次生成蛋白序列与结构",
+   "limits": "167/168 是计算标准、厂商自述，未独立验证，更不等于实验或临床有效。处于临床前计算阶段，生成物须实验验证。",
+   "no": 3,
+   "org": "腾讯混元",
+   "region": "中国",
+   "source_name": "Ailyre（来源追踪页）",
+   "source_type": "媒体",
+   "source_url": "https://www.ailyre.com/source/?id=tencent-hunyuan-hydenovo-1-0-2026-12-26&lang=en",
+   "try_it": "记入虚拟实验工具清单。本地运行需克隆仓库下权重，无托管 API。",
+   "what": "腾讯混元 12 月 26 日发布 HyDeNovo-1.0，4.71 亿核心参数的全原子生物分子设计模型，可联合生成蛋白序列与结构，覆盖单体、蛋白界面、配体口袋与核酸设计。仓库称 168 个目标条件中 167 个达到计算标准，权重已放出，软件为 MIT 协议。",
+   "why_doctors": "这是给做药与机制研究的人用的设计工具：先在电脑里提候选，再进湿实验验证。对临床医生眼下是远期信号，不是诊疗工具。"
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "芦可替尼乳膏治化脓性汗腺炎，三期一成一败",
+   "limits": "三期顶线结果、公司公告口径，未同行评议。合并分析不能替代 TRuE-HS2 未达终点这一事实，能否申报获批未定。",
+   "no": 4,
+   "org": "Incyte",
+   "region": "美国",
+   "source_name": "Business Wire（Incyte 公告）",
+   "source_type": "官方发布",
+   "source_url": "https://www.businesswire.com/news/home/20261221740139/en/Incyte-Reports-Topline-Results-from-Phase-3-TRuE-HS-Program-Evaluating-Ruxolitinib-Cream-Opzelura-in-Patients-with-Hidradenitis-Suppurativa",
+   "try_it": "暂不可用，该适应证未获批。皮肤科可登记其入组标准与终点定义备用。",
+   "what": "Incyte 12 月 21 日公布三期 TRuE-HS 结果：12 岁及以上轻中度化脓性汗腺炎患者中，TRuE-HS1 达到第 16 周主要终点（p=0.0001），TRuE-HS2 未达到。两项合并分析显示差异有统计学意义，公司称未见新安全信号，下一步与监管机构商量。",
+   "why_doctors": "化脓性汗腺炎是腋下、腹股沟反复长痛性结节脓肿的慢性皮肤病，轻中度目前无获批疗法。一成一败是真实世界里常见的三期结局，值得当教学案例。"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "胸片 AI 分诊软件获 FDA 510(k) 许可",
+   "limits": "明确不是诊断设备，不改原始影像。报道未给出敏感度等性能数字，厂商自述的验证方式未独立核实。",
+   "no": 5,
+   "org": "mlHealth 360",
+   "region": "印度",
+   "source_name": "BioSpectrum India",
+   "source_type": "媒体",
+   "source_url": "https://biospectrumindia.com/news/16/29079/mlhealth-360-secures-second-us-fda-clearance-for-ai-powered-radiology-solution.html",
+   "try_it": "暂不可用，许可仅限美国。科室评估同类产品时，先问漏标率与本地验证数据。",
+   "what": "印度公司 mlHealth 360 12 月 23 日宣布，其 Orion CXR PleuraScan Triage 获 FDA 510(k) 许可（K261577）。软件标记 22 岁及以上成人胸片中疑似胸腔积液与气胸，帮助放射科排优先级；这是该公司第二个 FDA 许可，前一个是头颅 CT 分诊。",
+   "why_doctors": "分诊 AI 不下诊断，只决定谁先看。对夜班与基层影像积压，排序本身就是价值，但前提是漏标率可控。"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "CellScientist：先对齐推断单位，再跑单细胞智能体",
+   "limits": "评测由单个自动评审打分，原文为 arXiv 预印本，未同行评议。评分高不等于结论正确，仍需人工复核。",
+   "no": 6,
+   "org": "CellScientist 团队",
+   "region": "国际",
+   "source_name": "Yatharth Samachar（转述 arXiv 预印本）",
+   "source_type": "媒体",
+   "source_url": "https://yatharthsamachar.com/cellscientist-grounding-autonomous/",
+   "try_it": "把四格表用起来：问题、数据、推断单位、要估的量，写不清就不开跑。",
+   "what": "12 月 26 日报道的 CellScientist 是单细胞与空间组学自主研究智能体，先核对研究问题、数据、推断单位、要估的量与分析计划是否一致，再生成假设。20 个主题、300 篇自动生成稿件的评测中，其可追溯性与可重复性评分高于对照系统。",
+   "why_doctors": "单细胞分析最常见的坑，是把细胞比例变化误读成基因表达变化。这套先对齐再计算的护栏，对任何做组学的临床团队都可借用。"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "ETA-RL-27B：用编码智能体的壳驱动机器人",
+   "limits": "全部结果来自仿真，无真实机器人数据，模型卡明示不保证实体表现。提示词格式一变分数差约 11 个百分点，数字勿外推。",
+   "no": 7,
+   "org": "OpenMOSS",
+   "region": "开源",
+   "source_name": "Poixe AI Blog",
+   "source_type": "媒体",
+   "source_url": "https://poixeai.github.io/blog/posts/en/eta-rl-27b-open-robot-agent/",
+   "try_it": "只看接口设计即可。真跑需下载约 55 GB 权重自托管，无托管 API。",
+   "what": "OpenMOSS 12 月 26 日以 Apache-2.0 发布 27B 机器人智能体权重。它不自带运行壳，而是经 MCP 接口由 Codex、OpenCode 等编码 harness 驱动；MCP 是让 AI 调用外部工具的统一接口。438 个仿真任务总体成功率 79.27%，为模型卡自报。",
+   "why_doctors": "价值不在机器人本身，而在接口范式：同一个智能体壳，今天调代码工具，明天可调实验设备与数据工具。虚拟实验的工具边界设计可借这一套。"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "DeepSeek Harness 0.4.0-alpha.2：会话可全文检索",
+   "limits": "预发布版，接口还会变。来源为转述官方发布说明的媒体，未独立部署验证。",
+   "no": 8,
+   "org": "DeepSeek",
+   "region": "开源",
+   "source_name": "UnknownNode（转述官方发布说明）",
+   "source_type": "媒体",
+   "source_url": "https://unknownnode.com/news/deepseek-harness-0-4-0-alpha-2-breaking-changes-december-2026",
+   "try_it": "只在隔离环境试，主力环境等稳定版；升级前先读迁移说明。",
+   "what": "DeepSeek 12 月 26 日发布开源智能体运行壳 Harness 的 0.4.0-alpha.2 预发布版，新增按标题、消息、思考与工具调用全文检索会话。同时有破坏性变更：创建智能体的接口换名，插件与自定义配置须按升级指南迁移。",
+   "why_doctors": "长课题、多轮校验的会话能按内容找回，是科研日常的真痛点。但 alpha 版是给尝鲜者的，不是主力工作流的升级信号。"
+  },
+  {
+   "date": "2026-12-26",
+   "headline": "biomentat：本地跑 bulk、单细胞与空间组学",
+   "limits": "项目很新，星标仅 2 个，成熟度未验证。bulk 差异分析只接受原始计数，TPM 等输入会被警告拒绝。",
+   "no": 9,
+   "org": "biomentat（Bio-MG）",
+   "region": "开源",
+   "source_name": "BestMCP 工具页",
+   "source_type": "GitHub",
+   "source_url": "https://bestmcp.it/bioinformatics/biomentat/",
+   "try_it": "先用其离线演示数据复现质控流程，再考虑自有数据；需 R 环境与大量依赖包。",
+   "what": "biomentat 是本地优先的 R/Shiny 组学工作台，12 月 26 日更新，整合 Seurat、DESeq2 等常用工具，覆盖 bulk RNA 测序、单细胞与空间转录组。默认离线严格模式，数据不出工作站，本地 AI 助手带人工审批门，GPL-3.0 协议。",
+   "why_doctors": "未发表数据与临床样本数据最怕上传云端。本地一体工作台加审批门，是科室自建生信流程时可参考的形态。"
+  }
+ ],
+ "title": "儿科肠病新药与开源模型",
+ "verdict": "今天临床端最实的是维得利珠单抗获 FDA 批准用于 2 岁及以上儿童炎症性肠病。AI 端开源继续降门槛：蚂蚁大模型、腾讯蛋白设计模型、本地组学工作台同日扎堆，但多为厂商或二手口径。化脓性汗腺炎三期一成一败，提醒我们合并分析不能替代单项试验结果。本期生物医药、医疗 AI、开源条目齐全。"
+}
