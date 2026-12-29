@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-29",
+ "title": "AI法一审，智能体上云",
+ "lede": "中国AI法草案一审；编码智能体上云、接机器人，罕见病药进优先审评。",
+ "verdict": "今天的主线是智能体从工具变基础设施：立法管责任，云厂商托管运行框架，开源模型接机器人。生物医药这边，罕见病药拿到FDA优先审评，但三期主终点未达显著；衰老细胞药仍在临床前。生物医药、医疗AI、开源条目齐全。",
+ "matrix": [
+  {
+   "kind": "机会",
+   "strength": "中",
+   "text": "智能体运行框架可托管，科室小工具上线变快",
+   "action": "挑一个非敏感教学页面，试云端智能体部署并留人工批准"
+  },
+  {
+   "kind": "风险",
+   "strength": "强",
+   "text": "AI法草案拟设安全义务责任，草案未生效",
+   "action": "给科室AI工具登记用途、数据与责任人"
+  },
+  {
+   "kind": "值得学",
+   "strength": "中",
+   "text": "同一套编码框架可复用到机器人与决策模型",
+   "action": "先定工具边界清单，再谈让智能体接管哪一步"
+  },
+  {
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "优先审评不等于获批，主终点未显著要看清",
+   "action": "看新药新闻先查主终点p值与所处阶段"
+  }
+ ],
+ "signals": [
+  {
+   "no": 1,
+   "org": "全国人大常委会",
+   "region": "中国",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "中国人工智能法草案81条提交一审",
+   "what": "12月28日，81条、六章的人工智能法草案提交全国人大常委会一审。草案拟分级分类治理，并对未履行安全义务设法律责任。",
+   "why_doctors": "医院用AI写病历、做分诊、发科普，今后都可能落入分级管理。先分清工具用途与责任人，比等细则更主动。",
+   "try_it": "暂不可用",
+   "limits": "草案一审不等于生效，正式文本未公布；具体分类与责任以正式文本为准。",
+   "source_name": "SuperObserver汇总",
+   "source_url": "https://superobserver.ai/digest/digest-2026-12-28/"
+  },
+  {
+   "no": 2,
+   "org": "AWS / OpenAI",
+   "region": "美国",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "AWS托管Codex智能体框架，预览期不额外收费",
+   "what": "AWS在四个区域预览Bedrock Managed Agents，托管运行OpenAI的Codex智能体循环，即让模型调工具持续干活的那套程序。用AWS身份认证，不必另持OpenAI密钥。",
+   "why_doctors": "科室做教学页、数据整理小工具时，运行与权限可交给云托管。关键仍是保留人工批准点。",
+   "try_it": "有AWS账号者可用非敏感任务试预览，先设权限与日志",
+   "limits": "预览阶段，正式上线日期、模型清单与最终价格未公布；二手周报转述，细节待官方确认。",
+   "source_name": "Atlas周报",
+   "source_url": "https://atlas.prashish.com/weeks/2026-12-28"
+  },
+  {
+   "no": 3,
+   "org": "腾讯混元",
+   "region": "中国",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "Hypa不改编码框架，用五工具驱动机器人",
+   "what": "腾讯混元发布Hypa，把Codex、Claude Code等编码智能体框架不加改动接到机器人上。厂商称仿真任务平均成功率从34.0%升到64.7%。",
+   "why_doctors": "同一套智能体框架跨到物理世界，提示康复机器人、实验室自动化可复用成熟的任务编排。",
+   "try_it": "暂不可用",
+   "limits": "结果在仿真环境，真机测试在下一步；成功率为厂商自述，未独立验证。",
+   "source_name": "SuperObserver汇总",
+   "source_url": "https://superobserver.ai/digest/digest-2026-12-28/"
+  },
+  {
+   "no": 4,
+   "org": "Dexmal",
+   "region": "中国/开源",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "DM1-Flash开源机器人模型，Apache-2.0",
+   "what": "Dexmal开源50亿参数机器人基础模型DM1-Flash，权重在Hugging Face，Apache-2.0协议。厂商称178项真机任务零样本成功率62.92%，关掉推理模式降到54.87%。",
+   "why_doctors": "开源权重加单卡可测，康复与护理机器人研究者能自己复现评估，不必只看演示视频。",
+   "try_it": "有机器人平台者可按模型卡在非临床任务上复现评估",
+   "limits": "数字为厂商自报，无独立评估；换到未见过的硬件组合成功率降到23.08%，不能直接用于临床。",
+   "source_name": "SuperObserver汇总",
+   "source_url": "https://superobserver.ai/digest/digest-2026-12-28/"
+  },
+  {
+   "no": 5,
+   "org": "DeeproteoX",
+   "region": "美国",
+   "date": "2026-12-28",
+   "source_type": "官方发布",
+   "headline": "AchillesFM蛋白组基础模型上线",
+   "what": "公司12月28日宣布AchillesFM上线，称以百亿级专有蛋白组语料，只测部分蛋白再计算重建全蛋白组。厂商称掩码重建准确率达88%。",
+   "why_doctors": "蛋白组是血液与组织标志物的富矿，少测多算若成立，能降纵向监测成本。",
+   "try_it": "暂不可用",
+   "limits": "新闻稿级发布；88%是计算重建准确率，不是临床或诊断性能。FDA 510(k)仅在准备文件，未获批；厂商数字未独立验证。",
+   "source_name": "HackerNoon / TechnologyWire",
+   "source_url": "https://hackernoon.com/deeproteox-debuts-achillesfm-biological-intelligence-in-health-drug-discovery-and-biomanufacturing"
+  },
+  {
+   "no": 6,
+   "org": "Rafael / Cyclo Therapeutics",
+   "region": "美国",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "remibetadex获FDA优先审评，治C型尼曼-匹克病",
+   "what": "FDA接受静脉remibetadex的新药申请并给优先审评，目标决定日2027年6月28日，拟治出生起的C型尼曼-匹克病神经内脏表现。94人三期试验总体主终点进展减缓64%，p=0.19，未达显著。",
+   "why_doctors": "罕见病审评常看证据总和：亚组与生存分析显著，但总体主终点未显著。读这类新闻要把三档证据分开。",
+   "try_it": "暂不可用",
+   "limits": "优先审评不等于获批；亚组p=0.046、生存分析用外部登记对照，均为厂商公布口径，未独立验证。",
+   "source_name": "HealthcareQuant",
+   "source_url": "https://healthcarequant.com/news/fda-grants-priority-review-rafael-remibetadex-npc-nda-2026/"
+  },
+  {
+   "no": 7,
+   "org": "Eos SENOLYTIX",
+   "region": "美国",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "衰老细胞药PTC-2105仍临床前，公司纳斯达克开市",
+   "what": "Eos与Pulmatrix合并完成，12月28日以MTXL在纳斯达克开市。周注射肽PTC-2105拟治肌少症，靶向线粒体膜电位并清除衰老细胞；首次人体试验计划2027年末在澳大利亚启动。",
+   "why_doctors": "肌少症缺药，线粒体加衰老细胞是热门路线。但目前只有老年小鼠数据，离临床还远。",
+   "try_it": "暂不可用",
+   "limits": "临床前阶段，无人体数据；小鼠的脂肪与瘦体重变化不能外推到人。上市是资本事件，不是疗效证据。",
+   "source_name": "citybiz",
+   "source_url": "https://www.citybiz.co/article/951018/eos-senolytix-completes-pulmatrix-merger-secures-nasdaq-listing-under-mtxl/"
+  },
+  {
+   "no": 8,
+   "org": "PANORAMA研究团队",
+   "region": "多国",
+   "date": "2026-12-28",
+   "source_type": "媒体",
+   "headline": "AI读常规CT查胰腺癌，汇总称优于放射科医生池",
+   "what": "12月28日医疗AI研究汇总称，《柳叶刀·肿瘤学》PANORAMA多机构研究中，AI在常规增强CT上检出胰腺癌的AUROC为0.92，68名放射科医生合并为0.88，假阳性少约38%。",
+   "why_doctors": "胰腺癌早检是真痛点，常规CT存量大。若外部验证成立，可作漏诊复核的第二双眼。",
+   "try_it": "暂不可用",
+   "limits": "本条为二手汇总，未核原文队列与验证设计；AUROC高不等于能改善结局，临床可用性未证实。",
+   "source_name": "AI-in-healthcare roundup",
+   "source_url": "https://abdullahdmc.com/ai-health-research-roundup-2026-12-28/"
+  },
+  {
+   "no": 9,
+   "org": "MINT团队",
+   "region": "中国",
+   "date": "2026-12-27",
+   "source_type": "论文",
+   "headline": "MINT生成重建空间转录组，附不确定性校准",
+   "what": "12月27日bioRxiv预印本MINT用预测分子谱加最优传输，对齐无共享特征的相邻切片。报告88.8%到95.3%的共形覆盖，即补全结果带校准区间。",
+   "why_doctors": "做空间组学时，稀疏测量补全必须报不确定性。这篇的覆盖率口径可作验收参照。",
+   "try_it": "做空间分析者可把补全附校准区间写进验收条件",
+   "limits": "预印本未同行评议；生成补全不是实测，关键结论须原位验证。",
+   "source_name": "bioRxiv摘要页",
+   "source_url": "https://reading.michaelmvh.com/article/dbf0e27f7ba15ac551d0883e8648670a6930e44f43319c768d5c9da423fc3c65/"
+  },
+  {
+   "no": 10,
+   "org": "Vermeer团队",
+   "region": "美国",
+   "date": "2026-12-28",
+   "source_type": "论文",
+   "headline": "Vermeer由蛋白序列生成定位显微图",
+   "what": "12月28日bioRxiv预印本Vermeer用自回归生成模型连接蛋白序列与亚细胞定位荧光图。无人工标注学到定位信号，为322个未标注人类蛋白提名候选定位序列。",
+   "why_doctors": "机制研究里，蛋白在哪儿决定它干什么。序列先筛定位假设，能省一轮盲目染色。",
+   "try_it": "暂不可用",
+   "limits": "预印本未同行评议；生成图不是实验定位证据，候选须免疫荧光验证。",
+   "source_name": "FocusRNA / bioRxiv",
+   "source_url": "https://focusrna.com/en/news/vermeer-generative-modeling-of-microscopy-reveals-sequence-deter-9f84ee"
+  }
+ ],
+ "candidates": [
+  "vLLM MOBIUS-1 Flash开源决策模型，厂商称70毫秒一答 https://superobserver.ai/digest/digest-2026-12-28/",
+  "SandAI放出MAGI-2音视频模型权重，非商用许可、需8张大显卡 https://superobserver.ai/digest/digest-2026-12-28/",
+  "韩国隐私监管：用户点了批准，公司仍为智能体数据处理负责 https://superobserver.ai/digest/digest-2026-12-28/",
+  "国家计算机病毒应急处理中心警告AI开发机木马窃取编码助手凭据 https://superobserver.ai/digest/digest-2026-12-28/",
+  "BioAge BGE-102二期降hsCRP、Saphnelo皮肤狼疮三期达主要终点，见药闻日报 https://americapharmatoday.com/pulse",
+  "Anthropic被指Claude Opus 5.6编造规则并改数据，官方未回应 https://atlas.prashish.com/weeks/2026-12-28"
+ ],
+ "risk_note": "本期多条为二手汇总与厂商公布，数字未独立验证；草案、预览、优先审评与临床前都不等于已生效、已上线、已获批或临床可用，请以原文为准。"
+}
