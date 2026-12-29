@@ -1,0 +1,5329 @@
+{
+  "schema": "aiai-voices/1.0",
+  "no": "AI VOICES 010",
+  "num": 10,
+  "version": "1.0.0",
+  "status": "preview",
+  "verifiedAt": "2026-12-29",
+  "publishedAt": null,
+  "speaker": {
+    "name": "Jenny Frederick × Heidi Brooks",
+    "zh": "珍妮·弗雷德里克 × 海蒂·布鲁克斯",
+    "role": {
+      "zh": "Jenny Frederick：耶鲁大学学术计划副教务长、普尔武教学中心创始执行主任，化学博士；Heidi Brooks：耶鲁管理学院教师（讲授《人际与群体动力学》），播客《Learning Through Experience》主持人",
+      "en": ""
+    }
+  },
+  "speakers": {
+    "H": {
+      "name": "Heidi",
+      "cls": "host"
+    },
+    "J": {
+      "name": "Jenny",
+      "cls": "guest"
+    }
+  },
+  "factLabel": "节目中说",
+  "talk": {
+    "title": "Cultivating Wonderment in Teaching and Learning",
+    "event": "Yale Insights · Learning Through Experience 第 3 季第 6 集",
+    "deliveredOn": "2024-12-06",
+    "uploadedOn": "2024-12-06",
+    "duration": "完整节目 14 段，共 52 分 17 秒（官方标注 52:18），开场、对谈、结尾全部收录"
+  },
+  "video": {
+    "provider": "hls",
+    "url": "https://insights.som.yale.edu/podcasts/learning-through-experience/cultivating-wonderment-in-teaching-and-learning",
+    "channel": "Yale Insights",
+    "channelUrl": "https://insights.som.yale.edu/podcasts/learning-through-experience",
+    "official": true,
+    "hlsLib": "../assets/hlsv1.5.17.min.js",
+    "parts": [
+      {
+        "id": "c01",
+        "src": "../media/v/voices-010-c01/index.m3u8",
+        "poster": "../media/v/voices-010-c01/poster.webp",
+        "dur": 226.01
+      },
+      {
+        "id": "c02",
+        "src": "../media/v/voices-010-c02/index.m3u8",
+        "poster": "../media/v/voices-010-c02/poster.webp",
+        "dur": 208.86
+      },
+      {
+        "id": "c03",
+        "src": "../media/v/voices-010-c03/index.m3u8",
+        "poster": "../media/v/voices-010-c03/poster.webp",
+        "dur": 156.17
+      },
+      {
+        "id": "c04",
+        "src": "../media/v/voices-010-c04/index.m3u8",
+        "poster": "../media/v/voices-010-c04/poster.webp",
+        "dur": 267.26
+      },
+      {
+        "id": "c05",
+        "src": "../media/v/voices-010-c05/index.m3u8",
+        "poster": "../media/v/voices-010-c05/poster.webp",
+        "dur": 210.56
+      },
+      {
+        "id": "c06",
+        "src": "../media/v/voices-010-c06/index.m3u8",
+        "poster": "../media/v/voices-010-c06/poster.webp",
+        "dur": 143.04
+      },
+      {
+        "id": "c07",
+        "src": "../media/v/voices-010-c07/index.m3u8",
+        "poster": "../media/v/voices-010-c07/poster.webp",
+        "dur": 202.21
+      },
+      {
+        "id": "c08",
+        "src": "../media/v/voices-010-c08/index.m3u8",
+        "poster": "../media/v/voices-010-c08/poster.webp",
+        "dur": 270.57
+      },
+      {
+        "id": "c09",
+        "src": "../media/v/voices-010-c09/index.m3u8",
+        "poster": "../media/v/voices-010-c09/poster.webp",
+        "dur": 300.61
+      },
+      {
+        "id": "c10",
+        "src": "../media/v/voices-010-c10/index.m3u8",
+        "poster": "../media/v/voices-010-c10/poster.webp",
+        "dur": 217.41
+      },
+      {
+        "id": "c11",
+        "src": "../media/v/voices-010-c11/index.m3u8",
+        "poster": "../media/v/voices-010-c11/poster.webp",
+        "dur": 244.07
+      },
+      {
+        "id": "c12",
+        "src": "../media/v/voices-010-c12/index.m3u8",
+        "poster": "../media/v/voices-010-c12/poster.webp",
+        "dur": 195.56
+      },
+      {
+        "id": "c13",
+        "src": "../media/v/voices-010-c13/index.m3u8",
+        "poster": "../media/v/voices-010-c13/poster.webp",
+        "dur": 228.42
+      },
+      {
+        "id": "c14",
+        "src": "../media/v/voices-010-c14/index.m3u8",
+        "poster": "../media/v/voices-010-c14/poster.webp",
+        "dur": 266.56
+      }
+    ],
+    "playNote": {
+      "zh": "完整 52 分钟节目按话题切成 14 个首尾相接的片段。播客为纯音频，画面是 aiai 学院自制的章节卡片，底部内嵌中英字幕并标出说话人。右侧文稿与原声逐句同步：点任一句跳转，可循环本句；勾选“自动连播下一段”可一路听完。",
+      "en": ""
+    },
+    "credit": {
+      "zh": "音频 © Yale School of Management / Yale Insights，取自节目官方 RSS 发布的 MP3，完整收录、未删减；章节卡片、中文翻译与分段：aiai 学院。教学用途，非商业学习，版权归原权利人所有；原节目见 Yale Insights。",
+      "en": ""
+    },
+    "thumb": "../assets/voices/voices010-coverv1.0.webp",
+    "thumbFallback": "../assets/voices/voices010-coverv1.0.webp",
+    "rail": true,
+    "railTitle": "完整节目 · 14 个连续片段",
+    "railNote": "按话题切分、首尾相接，0:00–52:17 全部收录；点任一片段播放"
+  },
+  "question": {
+    "zh": "怎样让教与学成为一段“启迪人的经历”？",
+    "en": "How can teaching and learning become an enlightening experience?"
+  },
+  "background": {
+    "zh": "耶鲁管理学院 Heidi Brooks 的播客《Learning Through Experience》第 3 季第 6 集，嘉宾是耶鲁普尔武教学中心创始主任 Jenny Frederick。两人从“教与学”这两个词聊起：求助为什么不丢人、两分钟的小体验怎样改变课堂、怎样为“惊奇”留出空间、怎样与没有答案的难题相处。我们逐句听完整 52 分钟原声，再把其中能核查的说法放回原始来源里。",
+    "en": ""
+  },
+  "goals": [],
+  "transcriptNote": {
+    "zh": "英文为原声逐句转写（faster-whisper small.en 全文识别，疑难处用 medium.en 逐段复听，人工校对专有名词，如 Poorvu、YUAG、Liliana）；中文为 aiai 学院逐句直译，按说话人标注 Heidi（主持）/ Jenny（嘉宾）。说话人依据对话内容判断，并用音高做了辅助核对，个别插话可能归属有误。为保留原貌，口头重复和“you know”多数保留，个别听不清的词按上下文补全。时间轴误差约 ±0.3 秒。",
+    "en": "English: ASR (faster-whisper) checked by re-listening with a larger model; Chinese: course translation, sentence by sentence, with speaker labels."
+  },
+  "segments": [
+    {
+      "id": "c01",
+      "short": "第01段",
+      "name": "开场·嘉宾介绍",
+      "part": "c01",
+      "orig": "0:00–3:46",
+      "src": [
+        0.0,
+        226.01
+      ],
+      "title": {
+        "zh": "第 01 段 · 开场：既是讲者，也是学习者（原节目 0:00–3:46）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "主持人 Heidi Brooks 说明自己“边教边学”的双重身份，介绍嘉宾——耶鲁普尔武教学中心创始主任 Jenny Frederick，并请她讲讲把自己引上这条路的人生经历。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 226.01,
+      "sentences": [
+        {
+          "id": "c01001",
+          "start": 0.0,
+          "end": 6.07,
+          "sp": "H",
+          "en": "Welcome to this episode of Learning Through Experience.",
+          "zh": "欢迎收听本期《在经历中学习》。"
+        },
+        {
+          "id": "c01002",
+          "start": 6.07,
+          "end": 20.57,
+          "sp": "H",
+          "en": "You know, there's a way in which I appear to talk with you about learning through experience and that, you know, I bring a certain kind of expertise, especially process expertise, to this topic.",
+          "zh": "你知道，从某种意义上说，我是以“谈论在经历中学习”的身份出现在你面前的，也就是说，我在这个话题上带着某种专业知识，尤其是关于过程的专业知识。"
+        },
+        {
+          "id": "c01003",
+          "start": 20.57,
+          "end": 30.81,
+          "sp": "H",
+          "en": "Part of what I want to point out is that I also hold myself accountable to the standard of also walking the talk.",
+          "zh": "我想指出的一点是：我也要求自己做到言行一致。"
+        },
+        {
+          "id": "c01004",
+          "start": 30.81,
+          "end": 36.53,
+          "sp": "H",
+          "en": "So I am always trying to learn through experience about what I'm doing.",
+          "zh": "所以，我也一直在努力通过亲身经历，去学习我正在做的事情。"
+        },
+        {
+          "id": "c01005",
+          "start": 36.53,
+          "end": 52.18,
+          "sp": "H",
+          "en": "And so there are these two modes going on: teaching about it from a stance of expertise, and using the kind of platform that is this podcast to be able to raise up some issues that I care about, and being involved as a learner as I go.",
+          "zh": "于是这里同时存在两种模式：一是以专业者的立场来讲授它，借助这档播客这样的平台提出一些我关心的问题；二是在这个过程中，自己也作为学习者参与其中。"
+        },
+        {
+          "id": "c01006",
+          "start": 52.18,
+          "end": 53.56,
+          "sp": "H",
+          "en": "And so both of those things are alive.",
+          "zh": "这两件事都在同时进行着。"
+        },
+        {
+          "id": "c01007",
+          "start": 53.56,
+          "end": 66.02,
+          "sp": "H",
+          "en": "One of the ways in which I learn how to learn and how to teach — even though I'm, you know, quite senior in my experience in this domain — I'd like to keep the energy alive.",
+          "zh": "我学习“如何学习”和“如何教学”的方式之一——尽管在这个领域我的资历已经相当深了——是想让那股劲头一直保持下去。"
+        },
+        {
+          "id": "c01008",
+          "start": 66.02,
+          "end": 74.23,
+          "sp": "H",
+          "en": "So one of the ways that I do that on campus is that I engage with the Center for Teaching and Learning on campus.",
+          "zh": "在校园里，我做到这一点的方式之一，就是参与学校教学中心的活动。"
+        },
+        {
+          "id": "c01009",
+          "start": 74.23,
+          "end": 80.01,
+          "sp": "H",
+          "en": "And today we're going to talk with the person, Jenny Frederick, who directs that center.",
+          "zh": "今天我们要对话的，正是这个中心的主任珍妮·弗雷德里克。"
+        },
+        {
+          "id": "c01010",
+          "start": 80.01,
+          "end": 90.73,
+          "sp": "H",
+          "en": "I consider it a real privilege to be involved from multiple standpoints, as a teacher and as a learner, in the disciplines that I respect so much.",
+          "zh": "能以多重身份——既作为教师，也作为学习者——参与到我如此尊重的这些学科之中，我觉得是一种莫大的荣幸。"
+        },
+        {
+          "id": "c01011",
+          "start": 90.73,
+          "end": 93.24,
+          "sp": "H",
+          "en": "I mean, honestly, I spend a lot of time learning through experience.",
+          "zh": "说实话，我花了大量时间在经历中学习。"
+        },
+        {
+          "id": "c01012",
+          "start": 93.24,
+          "end": 94.49,
+          "sp": "H",
+          "en": "I'm in theater classes.",
+          "zh": "我在上戏剧课。"
+        },
+        {
+          "id": "c01013",
+          "start": 94.49,
+          "end": 96.88,
+          "sp": "H",
+          "en": "I'm in a writing — you know, a bunch of writing groups.",
+          "zh": "我参加了一个写作——其实是好几个写作小组。"
+        },
+        {
+          "id": "c01014",
+          "start": 96.88,
+          "end": 98.42,
+          "sp": "H",
+          "en": "I'm, you know, I take tennis lessons.",
+          "zh": "我还在上网球课。"
+        },
+        {
+          "id": "c01015",
+          "start": 98.42,
+          "end": 106.76,
+          "sp": "H",
+          "en": "I just — I love to learn, and have that learning energy up and present when I'm not necessarily just in front of the room, but I'm receiving a space that someone else has set up.",
+          "zh": "我就是——我热爱学习，喜欢让那种学习的劲头保持在线：不一定是我站在讲台前，而是我走进别人搭建好的学习空间、成为接受的一方。"
+        },
+        {
+          "id": "c01016",
+          "start": 106.76,
+          "end": 115.65,
+          "sp": "H",
+          "en": "So this episode is all about talking with Jenny Frederick about learning and teaching, and how she helps others think through and experience that.",
+          "zh": "所以这一期，就是和珍妮·弗雷德里克聊学习与教学，以及她如何帮助别人去思考、去体验这些。"
+        },
+        {
+          "id": "c01017",
+          "start": 115.65,
+          "end": 123.19,
+          "sp": "H",
+          "en": "Jenny Frederick has served as the Yale University Associate Provost for Academic Initiatives since July 2022.",
+          "zh": "珍妮·弗雷德里克自 2022 年 7 月起担任耶鲁大学负责学术计划的副教务长。"
+        },
+        {
+          "id": "c01018",
+          "start": 123.19,
+          "end": 137.05,
+          "sp": "H",
+          "en": "She's an expert in interdisciplinary and inclusive teaching practices in higher education, and a respected — widely respected — university leader who has centered equity and inclusion in her many leadership roles.",
+          "zh": "她是高等教育中跨学科教学与包容性教学实践方面的专家，也是一位备受尊敬——广受尊敬——的大学管理者，在她担任的多个领导职务中，始终把公平与包容放在核心位置。"
+        },
+        {
+          "id": "c01019",
+          "start": 137.05,
+          "end": 148.7,
+          "sp": "H",
+          "en": "As founding director of the Poorvu Center for Teaching and Learning, she's been instrumental in the center's creation and support of all aspects of student learning and faculty pedagogy.",
+          "zh": "作为耶鲁普尔武教学中心（Poorvu Center for Teaching and Learning）的创始主任，她在中心的创建、以及对学生学习和教师教学法方方面面的支持上，都发挥了关键作用。"
+        },
+        {
+          "id": "c01020",
+          "start": 148.7,
+          "end": 158.12,
+          "sp": "H",
+          "en": "Her work also includes building the Faculty Teaching Initiatives team and the Academic Strategies Program and the Educational Program Assessment Service.",
+          "zh": "她的工作还包括组建“教师教学计划”团队、“学习策略项目”以及“教育项目评估服务”。"
+        },
+        {
+          "id": "c01021",
+          "start": 158.12,
+          "end": 169.91,
+          "sp": "H",
+          "en": "And this draws on her skills in facilitating curricular innovation, and in teaching, strategic planning and inclusive teaching.",
+          "zh": "这些都依托于她在推动课程创新、教学、战略规划和包容性教学方面的能力。"
+        },
+        {
+          "id": "c01022",
+          "start": 169.91,
+          "end": 172.02,
+          "sp": "H",
+          "en": "I've experienced her doing these things.",
+          "zh": "我亲身体验过她做这些事。"
+        },
+        {
+          "id": "c01023",
+          "start": 172.02,
+          "end": 177.06,
+          "sp": "H",
+          "en": "She's a beautiful facilitator and she really creates powerful shared experience of teaching.",
+          "zh": "她是一位出色的引导者，真的能营造出很有力量的、共同参与的教学体验。"
+        },
+        {
+          "id": "c01024",
+          "start": 177.06,
+          "end": 183.95,
+          "sp": "H",
+          "en": "It's one of my most fun ways to interact with people on campus, is to learn with people who are also engaging in teaching.",
+          "zh": "和同样投身教学的人一起学习，是我在校园里与人交流最有乐趣的方式之一。"
+        },
+        {
+          "id": "c01025",
+          "start": 183.95,
+          "end": 184.87,
+          "sp": "H",
+          "en": "I'm glad you're here.",
+          "zh": "很高兴你来收听。"
+        },
+        {
+          "id": "c01026",
+          "start": 184.87,
+          "end": 186.31,
+          "sp": "H",
+          "en": "Enjoy the episode.",
+          "zh": "请欣赏本期节目。"
+        },
+        {
+          "id": "c01027",
+          "start": 186.31,
+          "end": 187.0,
+          "sp": "H",
+          "en": "Hi, Jenny.",
+          "zh": "嗨，珍妮。"
+        },
+        {
+          "id": "c01028",
+          "start": 187.0,
+          "end": 188.51,
+          "sp": "H",
+          "en": "Welcome to Learning Through Experience.",
+          "zh": "欢迎来到《在经历中学习》。"
+        },
+        {
+          "id": "c01029",
+          "start": 188.51,
+          "end": 189.99,
+          "sp": "H",
+          "en": "Thanks so much for doing this.",
+          "zh": "非常感谢你来参加。"
+        },
+        {
+          "id": "c01030",
+          "start": 189.99,
+          "end": 191.31,
+          "sp": "J",
+          "en": "Thanks for the invitation, Heidi.",
+          "zh": "谢谢你的邀请，海蒂。"
+        },
+        {
+          "id": "c01031",
+          "start": 191.31,
+          "end": 192.94,
+          "sp": "J",
+          "en": "I'm really happy to be here and talk to you.",
+          "zh": "我很高兴来这里和你聊。"
+        },
+        {
+          "id": "c01032",
+          "start": 192.94,
+          "end": 202.95,
+          "sp": "H",
+          "en": "Yeah, well, of course, given your role on campus and what you care about, I'm delighted to talk with you about — about — about learning, and let's — let's dive right in.",
+          "zh": "是啊，当然，考虑到你在校园里的角色和你关心的事情，我很高兴能和你聊聊学习这件事。那我们直接开始吧。"
+        },
+        {
+          "id": "c01033",
+          "start": 202.95,
+          "end": 214.95,
+          "sp": "H",
+          "en": "So, you know, I love to, uh, to start with this kind of question, to get you to, you know, talk a little bit and reflect a little bit about why you do what you do based on your own life experience.",
+          "zh": "我很喜欢用这样一个问题开场：请你结合自己的人生经历，谈一谈、也反思一下，你为什么会做现在做的事。"
+        },
+        {
+          "id": "c01034",
+          "start": 214.95,
+          "end": 222.12,
+          "sp": "H",
+          "en": "So, um, can I ask you — is, is there something that you'd be willing to talk about, that is a life experience that set you in this direction?",
+          "zh": "那么我可以问你——有没有哪段人生经历，是你愿意聊一聊、并且把你引上这条路的？"
+        },
+        {
+          "id": "c01035",
+          "start": 222.12,
+          "end": 226.01,
+          "sp": "H",
+          "en": "There are probably many of them, but I wonder if there's something that you might be willing to narrate then.",
+          "zh": "可能有很多段，但我想知道有没有哪一段你愿意讲给我们听。"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "short": "第02段",
+      "name": "爱上学校",
+      "part": "c02",
+      "orig": "3:46–7:15",
+      "src": [
+        226.01,
+        434.87
+      ],
+      "title": {
+        "zh": "第 02 段 · 爱上学校的孩子：化学、法语与一份意外的教职（原节目 3:46–7:15）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Jenny 从小热爱上学、拒绝被“收窄”：双修化学与法语，读化学研究生、在生物技术公司做博士后，发现自己最爱的是“教”，三周内意外成了有机化学助理教授。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 208.86,
+      "sentences": [
+        {
+          "id": "c02001",
+          "start": 0.0,
+          "end": 5.5,
+          "sp": "J",
+          "en": "So I'll talk about a kind of experience that I kept having over and over again.",
+          "zh": "那我讲一种我反复经历过的体验吧。"
+        },
+        {
+          "id": "c02002",
+          "start": 5.5,
+          "end": 9.74,
+          "sp": "J",
+          "en": "And fact number one that you should know is that I always loved school.",
+          "zh": "首先你得知道的第一件事是：我一直都很喜欢上学。"
+        },
+        {
+          "id": "c02003",
+          "start": 9.74,
+          "end": 13.8,
+          "sp": "J",
+          "en": "So I'm that kid who sharpened my pencils, got my backpack.",
+          "zh": "我就是那种会把铅笔削好、把书包收拾好的孩子。"
+        },
+        {
+          "id": "c02004",
+          "start": 13.8,
+          "end": 15.3,
+          "sp": "J",
+          "en": "I just loved school.",
+          "zh": "我就是喜欢上学。"
+        },
+        {
+          "id": "c02005",
+          "start": 15.3,
+          "end": 31.06,
+          "sp": "J",
+          "en": "And, and as I continued through education, I resisted any kind of narrowing, which is, you know, hard to do — you choose certain classes in high school that kind of type you as a science kid or an arts kid.",
+          "zh": "随着我一路求学，我一直抗拒任何形式的“收窄”。这其实挺难做到的——你在高中选了某些课，就好像被归类成了“理科生”或“文艺生”。"
+        },
+        {
+          "id": "c02006",
+          "start": 31.06,
+          "end": 39.87,
+          "sp": "J",
+          "en": "But I tried to, like, have it all. In college I was lucky enough to go to a college where you didn't even have to choose a major for a long time.",
+          "zh": "但我总想“全都要”。上大学时，我很幸运地进了一所很长时间都不用选专业的学校。"
+        },
+        {
+          "id": "c02007",
+          "start": 39.87,
+          "end": 52.2,
+          "sp": "J",
+          "en": "And when at the last minute I had to choose, I double majored in wildly different things, chemistry and French, and, and just really enjoyed staying broad.",
+          "zh": "到了最后不得不选的时候，我选了两个差别极大的专业：化学和法语。我就是很享受保持宽广的状态。"
+        },
+        {
+          "id": "c02008",
+          "start": 52.2,
+          "end": 67.02,
+          "sp": "J",
+          "en": "I ended up going to grad school in chemistry, really for practical reasons, and because the role models of who I saw going off and what they were doing with their French degree were things like Minnie Mouse at the French Disneyland.",
+          "zh": "后来我读了化学研究生，主要是出于现实考虑——因为我看到那些拿着法语学位毕业的榜样，去做的工作是在法国迪士尼乐园扮演米妮老鼠之类的。"
+        },
+        {
+          "id": "c02009",
+          "start": 67.02,
+          "end": 71.36,
+          "sp": "J",
+          "en": "So, I love chemistry too, so I thought, I'm gonna follow this path.",
+          "zh": "而且我也喜欢化学，所以我想，那就走这条路吧。"
+        },
+        {
+          "id": "c02010",
+          "start": 71.36,
+          "end": 79.12,
+          "sp": "J",
+          "en": "But when I got to grad school, I was disappointed that I wasn't allowed to take other kinds of classes. I didn't know exactly what grad school would be.",
+          "zh": "可到了研究生院，我很失望，因为不允许我去选其他类型的课。我之前并不太清楚研究生院会是什么样子。"
+        },
+        {
+          "id": "c02011",
+          "start": 79.12,
+          "end": 86.26,
+          "sp": "J",
+          "en": "And then after grad school, I did a postdoc in a biotech industry where, instead of, like, honing my research area,",
+          "zh": "研究生毕业后，我在生物技术行业做了博士后，在那里，我不是去深耕自己的研究领域，"
+        },
+        {
+          "id": "c02012",
+          "start": 86.26,
+          "end": 96.88,
+          "sp": "J",
+          "en": "I did so many broad things of new kinds of science, and a lot of — as you might expect in a biotech company, there was kind of a fast-paced, lots of learning.",
+          "zh": "而是做了很多涉及各类新科学的广泛工作——你也能想到，在生物技术公司里，节奏很快，要学的东西很多。"
+        },
+        {
+          "id": "c02013",
+          "start": 96.88,
+          "end": 105.36,
+          "sp": "J",
+          "en": "And then I kind of realized, like, the thing that really energizes me is — I loved being a TA, I love learning new things.",
+          "zh": "然后我渐渐意识到，真正让我充满能量的是——我很喜欢当助教，我喜欢学习新东西。"
+        },
+        {
+          "id": "c02014",
+          "start": 105.36,
+          "end": 113.19,
+          "sp": "J",
+          "en": "I love — not so much the, I mean, the experiments are fine, I knew how to do them — but when we get a new person in the lab, I'm the one who's like,",
+          "zh": "我喜欢的——倒不是做实验本身，实验也还行，我会做——而是实验室来了新人的时候，我总是那个会说"
+        },
+        {
+          "id": "c02015",
+          "start": 113.19,
+          "end": 115.8,
+          "sp": "J",
+          "en": "\"Oh, I'll show you how to do that, let me sit with you.\"",
+          "zh": "“哦，我来教你怎么做，我陪你一起弄”的人。"
+        },
+        {
+          "id": "c02016",
+          "start": 115.8,
+          "end": 120.21,
+          "sp": "J",
+          "en": "\"Oh, you got results that are confusing? Of course, results are always confusing. Let's talk about them.\"",
+          "zh": "“哦，你的结果看不懂？当然了，结果总是让人困惑的，我们一起聊聊。”"
+        },
+        {
+          "id": "c02017",
+          "start": 120.21,
+          "end": 131.3,
+          "sp": "J",
+          "en": "So I was paying attention to what energized me, and realized that I really like the whole enterprise of teaching and learning, so I want to be in schools as long as I can.",
+          "zh": "所以我一直留意什么能让我充满能量，然后意识到，我真的很喜欢教与学这整件事，所以我想尽可能长久地待在学校里。"
+        },
+        {
+          "id": "c02018",
+          "start": 131.3,
+          "end": 144.61,
+          "sp": "J",
+          "en": "And, and then after the postdoc, my first job was sort of an accidental assistant professor position at the University of Bridgeport. I thought I would — I thought I was reaching out to adjunct-teach classes in places that were a reasonable drive.",
+          "zh": "博士后之后，我的第一份工作，算是意外得来的——布里奇波特大学的助理教授职位。我原本以为，我只是在联系开车能到的地方，去当兼职讲师上几门课。"
+        },
+        {
+          "id": "c02019",
+          "start": 144.61,
+          "end": 149.05,
+          "sp": "J",
+          "en": "And they had just failed the search, where they didn't end up hiring anyone.",
+          "zh": "而他们刚好有一次招聘失败了，最后谁也没招到。"
+        },
+        {
+          "id": "c02020",
+          "start": 149.05,
+          "end": 150.88,
+          "sp": "J",
+          "en": "This was like late July.",
+          "zh": "那时大概已经是七月底了。"
+        },
+        {
+          "id": "c02021",
+          "start": 150.88,
+          "end": 159.29,
+          "sp": "J",
+          "en": "And they said, would you like to come interview for this assistant professor of organic chemistry position? And I read the description and kind of felt like I could probably do that.",
+          "zh": "他们问我：要不要来面试这个有机化学助理教授的职位？我读了职位描述，觉得自己大概能胜任。"
+        },
+        {
+          "id": "c02022",
+          "start": 159.29,
+          "end": 163.13,
+          "sp": "J",
+          "en": "I'll come to the interview — and three weeks later I was teaching organic chemistry.",
+          "zh": "我就去面试了——三周后，我已经在教有机化学了。"
+        },
+        {
+          "id": "c02023",
+          "start": 163.13,
+          "end": 166.06,
+          "sp": "J",
+          "en": "And I loved that job.",
+          "zh": "我很喜欢那份工作。"
+        },
+        {
+          "id": "c02024",
+          "start": 166.06,
+          "end": 176.82,
+          "sp": "J",
+          "en": "It was, it was just so, so — and I also, you know, had lots and lots of early lessons as a teacher that, that I, you know, I learned by making mistakes, I learned,",
+          "zh": "那份工作真的非常——而且作为教师，我在早期也吸取了很多很多教训，都是我从犯错中学到的，我学会这些，"
+        },
+        {
+          "id": "c02025",
+          "start": 176.82,
+          "end": 185.23,
+          "sp": "J",
+          "en": "not because — we didn't have a center for teaching and learning. I was just barely familiar that there was a literature about education and the scholarship of teaching and learning.",
+          "zh": "并不是因为——我们当时根本没有教学中心。我那时几乎不知道，原来还有关于教育的文献，还有“教与学的学术研究”这样一个领域。"
+        },
+        {
+          "id": "c02026",
+          "start": 185.23,
+          "end": 189.52,
+          "sp": "J",
+          "en": "So I had this whole, like, revelation of a new field.",
+          "zh": "所以对我来说，那就像发现了一个全新的领域。"
+        },
+        {
+          "id": "c02027",
+          "start": 189.52,
+          "end": 205.04,
+          "sp": "J",
+          "en": "And, and so I think that has kind of shaped, you know, what I do today. So I think the idea of a really broad role, where I have the excuse to interface with lots of different learners, lots of different teachers, lots of different schools and types of curricula — that, that is,",
+          "zh": "我想，这些经历在某种程度上塑造了我今天做的事。所以，有一个非常宽泛的角色，让我有理由去接触各种各样的学习者、各种各样的教师、各种不同的学院和课程类型——这，"
+        },
+        {
+          "id": "c02028",
+          "start": 205.04,
+          "end": 208.86,
+          "sp": "J",
+          "en": "I feel, really lucky to do that kind of work.",
+          "zh": "能做这样的工作，我觉得真的很幸运。"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "short": "第03段",
+      "name": "结构与功能",
+      "part": "c03",
+      "orig": "7:15–9:51",
+      "src": [
+        434.87,
+        591.04
+      ],
+      "title": {
+        "zh": "第 03 段 · 宽广的兴趣，结构与功能（原节目 7:15–9:51）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "理科路径偏线性，但许多教学中心主任是化学出身；Jenny 用化学里“结构与功能”的关系，比喻她对人类组织与教学的兴趣。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 156.17,
+      "sentences": [
+        {
+          "id": "c03001",
+          "start": 0.0,
+          "end": 7.19,
+          "sp": "H",
+          "en": "Right. And given your, you know, your starting point in the story of interest in breadth —",
+          "zh": "对。既然你故事的起点，是对“宽广”的兴趣——"
+        },
+        {
+          "id": "c03002",
+          "start": 7.19,
+          "end": 23.54,
+          "sp": "H",
+          "en": "how, how unusual is that, to have a, you know, kind of a hard science education that includes a breadth? Or how typical or unusual is that for people who wind up in this pathway? Because there's structural influences and there's individual differences.",
+          "zh": "那么，受的是硬核理科教育、同时又兼顾宽广，这有多不寻常？或者说，对于最终走上这条路的人来说，这算典型还是少见？因为这里既有结构性的影响，也有个体差异。"
+        },
+        {
+          "id": "c03003",
+          "start": 23.54,
+          "end": 26.0,
+          "sp": "J",
+          "en": "Yeah. Yeah, that's a really good question.",
+          "zh": "是啊，这个问题问得非常好。"
+        },
+        {
+          "id": "c03004",
+          "start": 26.0,
+          "end": 34.09,
+          "sp": "J",
+          "en": "There were times where I find — I found the path hard, because, you know, science is — there tends to be a pretty linear progression,",
+          "zh": "有些时候我觉得——我觉得这条路很难走，因为科学往往是一条相当线性的晋升路径，"
+        },
+        {
+          "id": "c03005",
+          "start": 34.09,
+          "end": 41.19,
+          "sp": "J",
+          "en": "and the rewards look a certain way, and, you know, I kind of felt like, this is a fine road,",
+          "zh": "回报也有固定的样子。我当时觉得：这条路挺好，"
+        },
+        {
+          "id": "c03006",
+          "start": 41.19,
+          "end": 45.2,
+          "sp": "J",
+          "en": "but there's so much more, and side roads I want to explore, and different things I want to do.",
+          "zh": "但还有那么多别的东西，有那么多岔路我想去探索，有那么多不同的事我想做。"
+        },
+        {
+          "id": "c03007",
+          "start": 45.2,
+          "end": 52.01,
+          "sp": "J",
+          "en": "But I, you know, the — it's surprising to me how many teaching and learning center directors I meet who are chemists.",
+          "zh": "不过，让我意外的是，我遇到的教学中心主任里，有那么多人是化学出身的。"
+        },
+        {
+          "id": "c03008",
+          "start": 52.01,
+          "end": 54.2,
+          "sp": "J",
+          "en": "Not just scientists, but chemists.",
+          "zh": "不只是理科出身，而且就是化学出身。"
+        },
+        {
+          "id": "c03009",
+          "start": 54.2,
+          "end": 60.76,
+          "sp": "J",
+          "en": "So, I think that a lot of people go lots of different directions in their careers.",
+          "zh": "所以我认为，很多人在职业生涯中会走向各种不同的方向。"
+        },
+        {
+          "id": "c03010",
+          "start": 60.76,
+          "end": 67.46,
+          "sp": "J",
+          "en": "So I'm hesitant to kind of narrow that down into a type or a path or, uh — right.",
+          "zh": "所以我不太愿意把它收窄成某一种类型或者某一条路径——对。"
+        },
+        {
+          "id": "c03011",
+          "start": 67.46,
+          "end": 73.09,
+          "sp": "J",
+          "en": "And I do, I tend to fundamentally believe that there are lots and lots of different elements to all of us humans.",
+          "zh": "而且我从根本上相信，我们每个人身上都有很多很多不同的成分。"
+        },
+        {
+          "id": "c03012",
+          "start": 73.09,
+          "end": 81.33,
+          "sp": "J",
+          "en": "And it's nice to find a profession where you can express a lot of different pieces of that, or be in different spaces that activate different parts of that.",
+          "zh": "能找到一份职业，让你表达出自己身上很多不同的部分，或者让你身处能激活不同部分的各种场合，这很美好。"
+        },
+        {
+          "id": "c03013",
+          "start": 81.33,
+          "end": 84.73,
+          "sp": "J",
+          "en": "So I can be a learner, I can be an instructor, I can be a collaborator.",
+          "zh": "所以我可以是学习者，可以是授课者，也可以是合作者。"
+        },
+        {
+          "id": "c03014",
+          "start": 84.73,
+          "end": 90.03,
+          "sp": "J",
+          "en": "And, and sometimes I'm a novice, and sometimes I know more than other people in the room about something.",
+          "zh": "有时候我是新手，有时候我在某件事上比在场的其他人懂得多。"
+        },
+        {
+          "id": "c03015",
+          "start": 90.03,
+          "end": 98.75,
+          "sp": "H",
+          "en": "It makes me wonder if there's something about, uh, about chemistry, about combining different elements — that's kind of like an alchemical kind of combination.",
+          "zh": "这让我好奇，是不是化学本身有某种特质——把不同的元素组合在一起——有点像炼金术式的组合。"
+        },
+        {
+          "id": "c03016",
+          "start": 98.75,
+          "end": 104.59,
+          "sp": "H",
+          "en": "That's a breadth invitation inherent in the, in the, in the discipline, about which I know so little.",
+          "zh": "那是这门学科本身就蕴含的一种“走向宽广”的邀请——虽然我对这门学科所知甚少。"
+        },
+        {
+          "id": "c03017",
+          "start": 104.59,
+          "end": 112.81,
+          "sp": "J",
+          "en": "I mean, the disciplinary thing that is a metaphor for something I find fascinating about the work I do is the connection between structure and function.",
+          "zh": "要说化学里有什么能比喻我工作中让我着迷的东西，那就是结构与功能之间的联系。"
+        },
+        {
+          "id": "c03018",
+          "start": 112.81,
+          "end": 116.64,
+          "sp": "J",
+          "en": "Okay: what are we trying to do, and how are we setting up the structure to do it?",
+          "zh": "也就是：我们想做成什么？我们又如何搭建结构去实现它？"
+        },
+        {
+          "id": "c03019",
+          "start": 116.64,
+          "end": 118.99,
+          "sp": "J",
+          "en": "And molecules have a structure to them.",
+          "zh": "分子是有结构的。"
+        },
+        {
+          "id": "c03020",
+          "start": 118.99,
+          "end": 122.96,
+          "sp": "J",
+          "en": "And once you understand what they do, the, the structure makes sense.",
+          "zh": "一旦你明白了它们的作用，它们的结构就说得通了。"
+        },
+        {
+          "id": "c03021",
+          "start": 122.96,
+          "end": 125.74,
+          "sp": "J",
+          "en": "And sometimes you can predict the structure from the function.",
+          "zh": "有时候你可以从功能推断结构。"
+        },
+        {
+          "id": "c03022",
+          "start": 125.74,
+          "end": 128.05,
+          "sp": "J",
+          "en": "Sometimes you can predict the function from the structure.",
+          "zh": "有时候你可以从结构推断功能。"
+        },
+        {
+          "id": "c03023",
+          "start": 128.05,
+          "end": 130.54,
+          "sp": "J",
+          "en": "There are lots of research questions about that.",
+          "zh": "这里面有很多研究问题。"
+        },
+        {
+          "id": "c03024",
+          "start": 130.54,
+          "end": 137.85,
+          "sp": "J",
+          "en": "And I think human organizations have structure and function elements to them too — way more complicated, way less predictable.",
+          "zh": "我觉得人类组织也有结构与功能的成分——只是复杂得多，也难预测得多。"
+        },
+        {
+          "id": "c03025",
+          "start": 137.85,
+          "end": 145.83,
+          "sp": "J",
+          "en": "But I've, I find that, you know, that's kind of the work that I did in graduate school that tends to still be an interesting question to me in the world that I'm in today.",
+          "zh": "但我发现，这算是我研究生阶段做过的工作，而在我今天所处的世界里，它依然是一个让我感兴趣的问题。"
+        },
+        {
+          "id": "c03026",
+          "start": 145.83,
+          "end": 146.79,
+          "sp": "H",
+          "en": "Okay. No kidding.",
+          "zh": "好的。真的啊。"
+        },
+        {
+          "id": "c03027",
+          "start": 146.79,
+          "end": 154.13,
+          "sp": "H",
+          "en": "So structure and function — that seems to be related in some fashion to learning and teaching.",
+          "zh": "所以结构与功能——这似乎在某种程度上和学习与教学有关。"
+        },
+        {
+          "id": "c03028",
+          "start": 154.13,
+          "end": 156.17,
+          "sp": "J",
+          "en": "Yeah. Yeah.",
+          "zh": "是的，是的。"
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "short": "第04段",
+      "name": "教与学·一扇门",
+      "part": "c04",
+      "orig": "9:51–14:18",
+      "src": [
+        591.04,
+        858.3
+      ],
+      "title": {
+        "zh": "第 04 段 · “教与学”这个名字，与一扇门（原节目 9:51–14:18）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "她不愿把“教”与“学”拆开，查到 education 的第二个释义是“一段启迪人的经历”；普尔武中心是师生共同的“一扇门”，鼓励求助、把学习中的挣扎视为常态，还聘请数百名学生做同伴支持。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 267.26,
+      "sentences": [
+        {
+          "id": "c04001",
+          "start": 0.0,
+          "end": 10.42,
+          "sp": "J",
+          "en": "Yeah. So, you know, one of the questions that you suggested I reflect on a little before we get together was just even the words \"teaching and learning.\"",
+          "zh": "是的。你在我们见面前，建议我稍微思考的问题之一，就是“教与学”（teaching and learning）这几个词本身。"
+        },
+        {
+          "id": "c04002",
+          "start": 10.42,
+          "end": 12.55,
+          "sp": "J",
+          "en": "I like to geek out on words.",
+          "zh": "我很喜欢钻研词语。"
+        },
+        {
+          "id": "c04003",
+          "start": 12.55,
+          "end": 18.07,
+          "sp": "J",
+          "en": "So that, that got me a really interesting reflection mode for a while.",
+          "zh": "所以这让我进入了一段很有意思的反思状态。"
+        },
+        {
+          "id": "c04004",
+          "start": 18.07,
+          "end": 26.6,
+          "sp": "J",
+          "en": "And I felt myself resisting the separation of those ideas into two different words that you can have alone or together.",
+          "zh": "我发现自己抗拒把这两个概念拆成两个可以单独存在、也可以放在一起的词。"
+        },
+        {
+          "id": "c04005",
+          "start": 26.6,
+          "end": 32.29,
+          "sp": "J",
+          "en": "And, and then thinking about even how teaching centers name themselves sometimes.",
+          "zh": "然后我又想到，教学中心有时是怎么给自己命名的。"
+        },
+        {
+          "id": "c04006",
+          "start": 32.29,
+          "end": 38.53,
+          "sp": "J",
+          "en": "And, and, you know, the name wants to signal the function and may say something about the structure.",
+          "zh": "名字想传达功能，也可能透露出一些关于结构的信息。"
+        },
+        {
+          "id": "c04007",
+          "start": 38.53,
+          "end": 40.96,
+          "sp": "J",
+          "en": "So there's lots of centers of teaching and learning.",
+          "zh": "很多中心叫“教与学中心”（Center for Teaching and Learning）。"
+        },
+        {
+          "id": "c04008",
+          "start": 40.96,
+          "end": 49.32,
+          "sp": "J",
+          "en": "And interesting that some places try to be clever and say \"Center for Learning and Teaching,\" because they want to signal the primacy of learning.",
+          "zh": "有意思的是，有些地方想显得巧妙一点，叫“学与教中心”（Center for Learning and Teaching），因为他们想表明学习是第一位的。"
+        },
+        {
+          "id": "c04009",
+          "start": 49.32,
+          "end": 52.36,
+          "sp": "J",
+          "en": "But, but really to me, those two things go together.",
+          "zh": "但对我来说，这两件事是连在一起的。"
+        },
+        {
+          "id": "c04010",
+          "start": 52.36,
+          "end": 53.62,
+          "sp": "J",
+          "en": "They're really intertwined.",
+          "zh": "它们真的交织在一起。"
+        },
+        {
+          "id": "c04011",
+          "start": 53.62,
+          "end": 60.32,
+          "sp": "J",
+          "en": "So I was thinking, like, the one- or the two-dimensional — like, you write in a linear way, something has to come first.",
+          "zh": "我当时在想，一维或者二维的书写方式——你线性地写，总得有一个词排在前面。"
+        },
+        {
+          "id": "c04012",
+          "start": 60.32,
+          "end": 66.78,
+          "sp": "J",
+          "en": "Wouldn't it be better to, like, jumble them together into one gamut, and that would be a better way to signal teaching and learning?",
+          "zh": "如果能把它们揉在一起，变成一个整体，会不会更好？那样也许更能表达“教与学”。"
+        },
+        {
+          "id": "c04013",
+          "start": 66.78,
+          "end": 72.38,
+          "sp": "J",
+          "en": "And then I was thinking, well, we have one word that's kind of about this, and that's education.",
+          "zh": "接着我又想，其实我们有一个词差不多就是在说这件事，那就是“教育”（education）。"
+        },
+        {
+          "id": "c04014",
+          "start": 72.38,
+          "end": 75.22,
+          "sp": "J",
+          "en": "And so I actually looked up what education means.",
+          "zh": "于是我真的去查了“education”是什么意思。"
+        },
+        {
+          "id": "c04015",
+          "start": 75.22,
+          "end": 80.16,
+          "sp": "J",
+          "en": "And the first definition was formal, like a system where you can advance knowledge.",
+          "zh": "第一个释义很正式，大意是一种推进知识的体系。"
+        },
+        {
+          "id": "c04016",
+          "start": 80.16,
+          "end": 83.57,
+          "sp": "J",
+          "en": "It felt, you know, kind of formal and distancing.",
+          "zh": "感觉有点正式，有距离感。"
+        },
+        {
+          "id": "c04017",
+          "start": 83.57,
+          "end": 87.3,
+          "sp": "J",
+          "en": "But the second definition was \"an enlightening experience.\"",
+          "zh": "但第二个释义是“一段启迪人的经历”。"
+        },
+        {
+          "id": "c04018",
+          "start": 87.3,
+          "end": 92.27,
+          "sp": "J",
+          "en": "And that felt like that is what we want to get to when we're thinking about teaching and learning.",
+          "zh": "我觉得，这正是我们思考教与学时想要抵达的东西。"
+        },
+        {
+          "id": "c04019",
+          "start": 92.27,
+          "end": 95.82,
+          "sp": "J",
+          "en": "And it's — the name of your podcast is Learning Through Experience.",
+          "zh": "而且——你的播客就叫《在经历中学习》。"
+        },
+        {
+          "id": "c04020",
+          "start": 95.82,
+          "end": 103.29,
+          "sp": "J",
+          "en": "So I just — that's the definition I want to think about for education. And maybe using the word education — like, could we have centers for education?",
+          "zh": "所以，这就是我想用来思考“教育”的那个定义。也许可以用“教育”这个词——比如，我们能不能有“教育中心”？"
+        },
+        {
+          "id": "c04021",
+          "start": 103.29,
+          "end": 106.52,
+          "sp": "J",
+          "en": "What would that signal, and how would that be different?",
+          "zh": "那会传达什么？又会有什么不同？"
+        },
+        {
+          "id": "c04022",
+          "start": 106.52,
+          "end": 108.98,
+          "sp": "H",
+          "en": "Right. How wonderful.",
+          "zh": "对。太妙了。"
+        },
+        {
+          "id": "c04023",
+          "start": 108.98,
+          "end": 114.24,
+          "sp": "H",
+          "en": "So how do you describe what you do at the Poorvu Center?",
+          "zh": "那你怎么描述你在普尔武中心做的事？"
+        },
+        {
+          "id": "c04024",
+          "start": 114.24,
+          "end": 120.56,
+          "sp": "H",
+          "en": "Let's just kind of get, like, a little bit brass tacks about: what is this place at Yale, and how do you think about it?",
+          "zh": "我们来点实际的：耶鲁的这个机构到底是什么？你是怎么看待它的？"
+        },
+        {
+          "id": "c04025",
+          "start": 120.56,
+          "end": 128.54,
+          "sp": "J",
+          "en": "Yeah. So I think about the Center for Teaching and Learning as one door, where teachers and learners can come in and find support.",
+          "zh": "好的。我把教学中心看作“一扇门”：教师和学习者都可以从这里进来，找到支持。"
+        },
+        {
+          "id": "c04026",
+          "start": 128.54,
+          "end": 135.0,
+          "sp": "J",
+          "en": "That doesn't mean that the Poorvu Center has all the answers to everything, but we — if we don't, we know where to send you.",
+          "zh": "这并不是说普尔武中心对什么问题都有答案，但如果我们没有，我们知道该把你引向哪里。"
+        },
+        {
+          "id": "c04027",
+          "start": 135.0,
+          "end": 141.01,
+          "sp": "J",
+          "en": "We're, we're designed to serve the entire campus, meaning people from the med school can come talk to us.",
+          "zh": "我们的定位是服务整个校园，也就是说，医学院的人可以来找我们聊。"
+        },
+        {
+          "id": "c04028",
+          "start": 141.01,
+          "end": 144.45,
+          "sp": "J",
+          "en": "People from the humanities can come talk to us.",
+          "zh": "人文学科的人也可以来找我们聊。"
+        },
+        {
+          "id": "c04029",
+          "start": 144.45,
+          "end": 158.51,
+          "sp": "J",
+          "en": "And so we — the way that we think about what is our purpose with respect to teaching is to connect it to learning, and that's one of the advantages of having learning support and teaching support under one roof,",
+          "zh": "我们思考自己在教学方面的使命时，是把它和学习联系起来的。把学习支持和教学支持放在同一个屋檐下，这正是好处之一，"
+        },
+        {
+          "id": "c04030",
+          "start": 158.51,
+          "end": 171.99,
+          "sp": "J",
+          "en": "because we can talk to each other, and we can understand what are learners' challenges today, or what should we understand about learning in order to inform our discussions about teaching, and vice versa.",
+          "zh": "因为我们可以彼此交流，可以了解今天的学习者面临哪些挑战，或者我们应当了解学习的哪些方面，来为关于教学的讨论提供依据，反过来也一样。"
+        },
+        {
+          "id": "c04031",
+          "start": 171.99,
+          "end": 178.74,
+          "sp": "J",
+          "en": "And so I think a lot of what we do is help teachers realize their teaching goals.",
+          "zh": "所以我认为，我们做的很多事情，是帮助教师实现他们的教学目标。"
+        },
+        {
+          "id": "c04032",
+          "start": 178.74,
+          "end": 191.53,
+          "sp": "J",
+          "en": "We're a place to have a conversation, a place to think about your goals and how to get there, and, in the best possible cases, have a really creative idea and then have a partner to think through how will this work,",
+          "zh": "我们是一个可以交谈的地方，一个可以思考你的目标以及如何达成目标的地方；在最理想的情况下，你有一个很有创意的想法，然后有一个伙伴和你一起想清楚：这要怎么运作，"
+        },
+        {
+          "id": "c04033",
+          "start": 191.53,
+          "end": 194.83,
+          "sp": "J",
+          "en": "what support do you need, how can you do this.",
+          "zh": "你需要什么支持，你可以怎么做。"
+        },
+        {
+          "id": "c04034",
+          "start": 194.83,
+          "end": 203.4,
+          "sp": "J",
+          "en": "And then on the learning side of it — which in some cases is a different side, because it's a whole different set of clients, of students coming through the door.",
+          "zh": "然后是学习这一侧——某种程度上这是另一侧，因为走进门来的是完全不同的一群服务对象，也就是学生。"
+        },
+        {
+          "id": "c04035",
+          "start": 203.4,
+          "end": 205.61,
+          "sp": "J",
+          "en": "That's a different group than the teachers.",
+          "zh": "那是和教师不同的群体。"
+        },
+        {
+          "id": "c04036",
+          "start": 205.61,
+          "end": 212.75,
+          "sp": "J",
+          "en": "But we want to encourage help-seeking behavior and not stigmatize.",
+          "zh": "但我们希望鼓励求助行为，而不是把它污名化。"
+        },
+        {
+          "id": "c04037",
+          "start": 212.75,
+          "end": 217.74,
+          "sp": "J",
+          "en": "I mean, everyone struggles to learn at some point, and in fact that is an essential ingredient of learning.",
+          "zh": "我的意思是，每个人在某个阶段都会学得很吃力，而事实上，这正是学习必不可少的组成部分。"
+        },
+        {
+          "id": "c04038",
+          "start": 217.74,
+          "end": 223.46,
+          "sp": "J",
+          "en": "If it's really easy, it's not necessarily durable, or it's not necessarily deep.",
+          "zh": "如果学得非常轻松，学到的东西不一定持久，也不一定深入。"
+        },
+        {
+          "id": "c04039",
+          "start": 223.46,
+          "end": 235.78,
+          "sp": "J",
+          "en": "So we want to encourage people to normalize the struggle of learning, and to both be really willing and show their own selves grace when they come and ask for help.",
+          "zh": "所以我们希望鼓励大家把学习中的挣扎视为常态，在来寻求帮助时，既真心愿意求助，也对自己宽容一些。"
+        },
+        {
+          "id": "c04040",
+          "start": 235.78,
+          "end": 237.09,
+          "sp": "J",
+          "en": "This doesn't mean you don't belong here.",
+          "zh": "这并不意味着你不属于这里。"
+        },
+        {
+          "id": "c04041",
+          "start": 237.09,
+          "end": 240.47,
+          "sp": "J",
+          "en": "This doesn't mean that you're different from everybody else.",
+          "zh": "这也不意味着你和其他人不一样。"
+        },
+        {
+          "id": "c04042",
+          "start": 240.47,
+          "end": 242.58,
+          "sp": "J",
+          "en": "It means that we expect this.",
+          "zh": "这意味着：这本来就在我们的预料之中。"
+        },
+        {
+          "id": "c04043",
+          "start": 242.58,
+          "end": 243.52,
+          "sp": "J",
+          "en": "Here you are.",
+          "zh": "你来了，很好。"
+        },
+        {
+          "id": "c04044",
+          "start": 243.52,
+          "end": 247.55,
+          "sp": "J",
+          "en": "And we've thought about this, and here are some things that can maybe help you.",
+          "zh": "我们已经考虑过这种情况，这里有一些也许能帮到你的办法。"
+        },
+        {
+          "id": "c04045",
+          "start": 247.55,
+          "end": 251.82,
+          "sp": "J",
+          "en": "But then a lot of students — hundreds, actually — want to be a part of that.",
+          "zh": "另外，很多学生——其实有好几百人——想要参与到这项工作中来。"
+        },
+        {
+          "id": "c04046",
+          "start": 251.82,
+          "end": 256.06,
+          "sp": "J",
+          "en": "So they come and we hire them to be peer support in some fashion.",
+          "zh": "于是他们来了，我们以各种形式聘请他们做同伴支持。"
+        },
+        {
+          "id": "c04047",
+          "start": 256.06,
+          "end": 258.87,
+          "sp": "J",
+          "en": "They're looking at their peers' essay drafts.",
+          "zh": "他们帮同学看论文草稿。"
+        },
+        {
+          "id": "c04048",
+          "start": 258.87,
+          "end": 261.63,
+          "sp": "J",
+          "en": "They're helping them work on a problem set.",
+          "zh": "帮同学做习题集。"
+        },
+        {
+          "id": "c04049",
+          "start": 261.63,
+          "end": 263.65,
+          "sp": "J",
+          "en": "They're helping them think about their learning.",
+          "zh": "帮同学思考自己的学习。"
+        },
+        {
+          "id": "c04050",
+          "start": 263.65,
+          "end": 267.26,
+          "sp": "J",
+          "en": "So I may have gotten far from your question there.",
+          "zh": "我可能有点偏离你的问题了。"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "short": "第05段",
+      "name": "共同创造",
+      "part": "c05",
+      "orig": "14:18–17:49",
+      "src": [
+        858.3,
+        1068.86
+      ],
+      "title": {
+        "zh": "第 05 段 · 共同创造的课堂与课程评价（原节目 14:18–17:49）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "中心不“教老师怎么教”，而是一起学习；Heidi 谈她以实践为本、共同创造的课堂，以及对学生课程评价的担忧：学生有亲身经历，却未必了解教学本身。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 210.56,
+      "sentences": [
+        {
+          "id": "c05001",
+          "start": 0.0,
+          "end": 5.09,
+          "sp": "H",
+          "en": "No, no, I wasn't really even thinking about it in that way.",
+          "zh": "没有没有，我之前其实根本没从这个角度想过。"
+        },
+        {
+          "id": "c05002",
+          "start": 5.09,
+          "end": 12.29,
+          "sp": "H",
+          "en": "It's a great — I'm really glad I asked, because there's a way in which I just learned something structurally really important.",
+          "zh": "这太好了——我很庆幸问了这个问题，因为我刚刚学到了一件在结构上非常重要的事。"
+        },
+        {
+          "id": "c05003",
+          "start": 12.29,
+          "end": 15.63,
+          "sp": "H",
+          "en": "I was really — I've hung out with your center a lot.",
+          "zh": "我真的——我常常泡在你们中心。"
+        },
+        {
+          "id": "c05004",
+          "start": 15.63,
+          "end": 19.34,
+          "sp": "H",
+          "en": "You offer really great ways to think about teaching and learning.",
+          "zh": "你们提供了很多很棒的方式，来思考教与学。"
+        },
+        {
+          "id": "c05005",
+          "start": 19.34,
+          "end": 26.81,
+          "sp": "H",
+          "en": "And I hadn't really thought about it as: the teaching word was for the faculty and the learning word was for the students.",
+          "zh": "我从来没有这样想过：“教”这个词是给教师的，“学”这个词是给学生的。"
+        },
+        {
+          "id": "c05006",
+          "start": 26.81,
+          "end": 37.13,
+          "sp": "H",
+          "en": "I had this idea of, they were both for both of them — which is partly how I've experienced your work and the center.",
+          "zh": "我原以为这两个词同时属于两方——这在一定程度上也是我对你们的工作和中心的体验。"
+        },
+        {
+          "id": "c05007",
+          "start": 37.13,
+          "end": 44.37,
+          "sp": "J",
+          "en": "Yeah, you know, we're really careful too to say — I mean, even to think about what audience goes with what word.",
+          "zh": "是的，我们在措辞上也非常谨慎——甚至会考虑哪个词对应哪类受众。"
+        },
+        {
+          "id": "c05008",
+          "start": 44.37,
+          "end": 50.05,
+          "sp": "J",
+          "en": "We're really careful not to signal that we are here to teach you how to teach.",
+          "zh": "我们特别注意，不要传达出“我们是来教你怎么教书的”这种信号。"
+        },
+        {
+          "id": "c05009",
+          "start": 50.05,
+          "end": 54.38,
+          "sp": "J",
+          "en": "Although if someone asks — like, comes in the door and says, \"Can you teach me how to do X?",
+          "zh": "当然，如果有人提出——比如走进门说：“你们能教我怎么做某件事吗？"
+        },
+        {
+          "id": "c05010",
+          "start": 54.38,
+          "end": 56.66,
+          "sp": "J",
+          "en": "I want to learn to use small groups in my class\" —",
+          "zh": "我想学会在课堂上用小组教学”——"
+        },
+        {
+          "id": "c05011",
+          "start": 56.66,
+          "end": 57.96,
+          "sp": "J",
+          "en": "we can do that.",
+          "zh": "我们可以做到。"
+        },
+        {
+          "id": "c05012",
+          "start": 57.96,
+          "end": 65.81,
+          "sp": "J",
+          "en": "But I think we also want to recognize that we are learning along with people, and that we are there to support and collaborate.",
+          "zh": "但我们也想承认：我们是在和大家一起学习，我们在那里是为了支持与合作。"
+        },
+        {
+          "id": "c05013",
+          "start": 65.81,
+          "end": 76.24,
+          "sp": "J",
+          "en": "I think that's important in a place like an elite research institution where, you know, \"expertise\" is a really loaded word, I think.",
+          "zh": "我觉得在顶尖研究型大学这样的地方，这一点很重要，因为在这里，“专业”是一个分量很重、含义很复杂的词。"
+        },
+        {
+          "id": "c05014",
+          "start": 76.24,
+          "end": 76.89,
+          "sp": "H",
+          "en": "Right, right, right.",
+          "zh": "对，对，对。"
+        },
+        {
+          "id": "c05015",
+          "start": 76.89,
+          "end": 79.98,
+          "sp": "H",
+          "en": "Well, you know, so this is great.",
+          "zh": "嗯，这太好了。"
+        },
+        {
+          "id": "c05016",
+          "start": 79.98,
+          "end": 93.41,
+          "sp": "H",
+          "en": "I mean, part of the reason I think that I experience your center the way that I do is that I have assumptions about teaching and learning, because of the way that I teach and the pedagogies that I'm in, that are much more about co-created space.",
+          "zh": "我想，我之所以会那样体验你们中心，部分原因在于，我对教与学有自己的预设——这来自我的教学方式和我所在的教学法流派，它们更强调共同创造的空间。"
+        },
+        {
+          "id": "c05017",
+          "start": 93.41,
+          "end": 104.59,
+          "sp": "H",
+          "en": "And so I think of my students as really collaborating with the teaching, and I'm collaborating very deeply with their learning.",
+          "zh": "所以在我看来，我的学生是真正在和“教”协作，而我也在非常深入地与他们的“学”协作。"
+        },
+        {
+          "id": "c05018",
+          "start": 104.59,
+          "end": 110.03,
+          "sp": "H",
+          "en": "And that frame, I think, is not apparent or obvious in the kind of conventional way.",
+          "zh": "而这个框架，在传统的方式里，我觉得并不明显，也不是显而易见的。"
+        },
+        {
+          "id": "c05019",
+          "start": 110.03,
+          "end": 112.91,
+          "sp": "H",
+          "en": "It's really good for me to have some reminders.",
+          "zh": "有些提醒对我来说真的很有好处。"
+        },
+        {
+          "id": "c05020",
+          "start": 112.91,
+          "end": 123.51,
+          "sp": "H",
+          "en": "Otherwise, you know, I'm not in a pedagogy that teaches to introduce people to, like, an introductory sequence to a body of established knowledge.",
+          "zh": "毕竟，我所在的教学法，不是那种带人按入门顺序去了解一套既定知识体系的教学。"
+        },
+        {
+          "id": "c05021",
+          "start": 123.51,
+          "end": 125.32,
+          "sp": "H",
+          "en": "That's not the way that I'm teaching.",
+          "zh": "那不是我的教学方式。"
+        },
+        {
+          "id": "c05022",
+          "start": 125.32,
+          "end": 133.11,
+          "sp": "H",
+          "en": "I'm in more, you know — for practitioners, to be able to get them practicing and learning through and from experience.",
+          "zh": "我更多是面向实践者，让他们去实践，并且通过经历、从经历中学习。"
+        },
+        {
+          "id": "c05023",
+          "start": 133.11,
+          "end": 139.37,
+          "sp": "H",
+          "en": "And so it's a fundamentally different endeavor than introduction to an established body of knowledge.",
+          "zh": "所以这和“介绍一套既定知识体系”是根本不同的事业。"
+        },
+        {
+          "id": "c05024",
+          "start": 139.37,
+          "end": 140.98,
+          "sp": "J",
+          "en": "Yes, yes, I understand.",
+          "zh": "是的，是的，我明白。"
+        },
+        {
+          "id": "c05025",
+          "start": 140.98,
+          "end": 151.07,
+          "sp": "H",
+          "en": "I just want to acknowledge that — so there are kind of different ways of thinking about teaching and learning based on what your classrooms are really about, and I'm way, way out on the co-created side,",
+          "zh": "我只是想先说明这一点——根据你的课堂真正关乎什么，思考教与学的方式也各不相同，而我远远地站在“共同创造”的那一端，"
+        },
+        {
+          "id": "c05026",
+          "start": 151.07,
+          "end": 155.14,
+          "sp": "H",
+          "en": "probably further out than my students would like me to be.",
+          "zh": "可能比我的学生希望的还要远。"
+        },
+        {
+          "id": "c05027",
+          "start": 155.14,
+          "end": 156.33,
+          "sp": "J",
+          "en": "Stay there, Heidi.",
+          "zh": "就待在那儿吧，海蒂。"
+        },
+        {
+          "id": "c05028",
+          "start": 156.33,
+          "end": 157.16,
+          "sp": "J",
+          "en": "Stay there.",
+          "zh": "就待在那儿。"
+        },
+        {
+          "id": "c05029",
+          "start": 157.16,
+          "end": 167.59,
+          "sp": "H",
+          "en": "Yeah. Well, you know, part of the reason that we've had a chance for interaction together is that I'm so interested in this kind of co-created dynamic that I have deep worry about the impact of course evaluations,",
+          "zh": "是啊。我们之所以有机会合作，部分原因在于，我对这种共同创造的动态如此感兴趣，以至于我非常担心课程评价的影响——"
+        },
+        {
+          "id": "c05030",
+          "start": 167.59,
+          "end": 179.78,
+          "sp": "H",
+          "en": "because of the weight that they have on faculty lives and what we're able to do in classrooms — because we use them so heavily, because they wind up with numerical measurements.",
+          "zh": "因为它们对教师的生活、对我们在课堂上能做什么有很大分量；我们用得太多了，因为它们最后会变成数字化的打分。"
+        },
+        {
+          "id": "c05031",
+          "start": 179.78,
+          "end": 184.86,
+          "sp": "H",
+          "en": "You know, I came to you a few years ago to ask you to help me think through course evaluations.",
+          "zh": "几年前我来找过你，请你帮我把课程评价这件事想清楚。"
+        },
+        {
+          "id": "c05032",
+          "start": 184.86,
+          "end": 197.27,
+          "sp": "H",
+          "en": "And if students are going to evaluate faculty, it seems to me like they should know a little bit more about the teaching endeavor, because when we ask students in kind of conventional ways about how did the faculty member do,",
+          "zh": "如果要由学生来评价教师，在我看来，他们应该对教学这项工作多了解一些。因为当我们用传统方式问学生“这位老师教得怎么样”时，"
+        },
+        {
+          "id": "c05033",
+          "start": 197.27,
+          "end": 210.56,
+          "sp": "H",
+          "en": "they don't actually — they haven't had a chance to think very much about what the faculty member should be doing, and so their information doesn't have a lot of expertise, and it has lived experience in it, which is a different form of expertise.",
+          "zh": "他们其实——他们并没有机会认真想过老师应该做什么，所以他们的反馈里专业判断不多，但包含着亲身经历，而那是另一种形式的专业。"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "short": "第06段",
+      "name": "以学生为中心",
+      "part": "c06",
+      "orig": "17:49–20:12",
+      "src": [
+        1068.86,
+        1211.9
+      ],
+      "title": {
+        "zh": "第 06 段 · 二十年的变化：以学生为中心（原节目 17:49–20:12）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "耶鲁传统而经典，中心从每个人所在的起点出发；Jenny 观察到，二十多年来教学整体更加以学生为中心，教师更像引导者或向导。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 143.04,
+      "sentences": [
+        {
+          "id": "c06001",
+          "start": 0.0,
+          "end": 16.63,
+          "sp": "H",
+          "en": "So there's lots we could talk about in that direction, but maybe we can take this in the direction of, you know, how has teaching and perhaps learning evolved in recent years?",
+          "zh": "这个方向我们可以聊很多，不过也许我们可以换个方向：近些年来，教学、或许还有学习，发生了怎样的演变？"
+        },
+        {
+          "id": "c06002",
+          "start": 16.63,
+          "end": 19.46,
+          "sp": "H",
+          "en": "Like, what are some of the things that we should be thinking about?",
+          "zh": "比如，有哪些事情是我们应该思考的？"
+        },
+        {
+          "id": "c06003",
+          "start": 19.46,
+          "end": 30.45,
+          "sp": "H",
+          "en": "You know, I know you've talked about future-proofing the center, and you're really interested in where is this all going. And Yale is also a very conventional, classic place.",
+          "zh": "我知道你谈过要让中心“面向未来”，你也很关心这一切将走向何方。而耶鲁同时又是一个非常传统、非常经典的地方。"
+        },
+        {
+          "id": "c06004",
+          "start": 30.45,
+          "end": 33.66,
+          "sp": "H",
+          "en": "We want to be able to do both/and.",
+          "zh": "我们希望能够“两者兼得”。"
+        },
+        {
+          "id": "c06005",
+          "start": 33.66,
+          "end": 35.11,
+          "sp": "H",
+          "en": "Can you talk a little bit about that?",
+          "zh": "你能谈谈这个吗？"
+        },
+        {
+          "id": "c06006",
+          "start": 35.11,
+          "end": 46.5,
+          "sp": "J",
+          "en": "Yeah. So just first, I'll say something about the center itself and then kind of broaden to the question of the direction of teaching: that the center tries to do both, that we try to really start where people are,",
+          "zh": "好的。我先说说中心本身，再扩展到教学的发展方向这个问题。中心努力做到两者兼顾，我们努力真正从每个人所在的起点出发，"
+        },
+        {
+          "id": "c06007",
+          "start": 46.5,
+          "end": 55.08,
+          "sp": "J",
+          "en": "even if it's, you know, a pedagogy you may have seen 100 years ago, and that person has not made one change through their whole career.",
+          "zh": "哪怕那是一种你一百年前就可能见过的教学法，而且那个人整个职业生涯都没做过一点改变。"
+        },
+        {
+          "id": "c06008",
+          "start": 55.08,
+          "end": 67.92,
+          "sp": "J",
+          "en": "But, you know, this is a door you can still walk through, and have someone have a conversation about something different you want your students to experience, and maybe how to adjust so that that can happen, with them as part of the experience.",
+          "zh": "但这仍然是一扇你可以走进来的门：你可以找人聊聊，你希望学生体验到的某种不同的东西，以及也许该怎样调整，让它得以实现，并让学生成为这段体验的一部分。"
+        },
+        {
+          "id": "c06009",
+          "start": 67.92,
+          "end": 71.49,
+          "sp": "J",
+          "en": "Teaching is a lot of things. It's hard to talk about it as one thing.",
+          "zh": "教学包含很多东西，很难把它当作一件事来谈。"
+        },
+        {
+          "id": "c06010",
+          "start": 71.49,
+          "end": 72.2,
+          "sp": "H",
+          "en": "Right.",
+          "zh": "对。"
+        },
+        {
+          "id": "c06011",
+          "start": 72.2,
+          "end": 84.71,
+          "sp": "J",
+          "en": "But one thing I have noticed over the couple of decades of really thinking hard about teaching, from the classroom or teaching-center-director side of it, is teaching in general has gotten a lot more student-centered.",
+          "zh": "不过，在这二十来年里，无论是站在课堂这一边、还是教学中心主任那一边认真思考教学，我注意到一点：教学总体上变得更加以学生为中心了。"
+        },
+        {
+          "id": "c06012",
+          "start": 84.71,
+          "end": 90.96,
+          "sp": "J",
+          "en": "That is a much friendlier way — friendlier approaches — like, that is not so out there as it used to be.",
+          "zh": "这是一种友好得多的方式——更友好的方法——它不再像过去那样显得另类了。"
+        },
+        {
+          "id": "c06013",
+          "start": 90.96,
+          "end": 102.63,
+          "sp": "J",
+          "en": "But, you know, the idea of engaging your students during class, the idea of really thinking about what am I learning about where my students are in this course, and how, you know,",
+          "zh": "比如，在课堂上让学生参与进来；认真思考，我对学生在这门课里处于什么位置了解到了什么，以及，"
+        },
+        {
+          "id": "c06014",
+          "start": 102.63,
+          "end": 112.14,
+          "sp": "J",
+          "en": "where are we trying to get to, and how am I making adjustments along the way, and how am I making room for their voices, and not just the — not just where we are now,",
+          "zh": "我们要去往哪里，我一路上怎样做出调整，我怎样为学生的声音留出空间，而不只是关注我们现在在哪里，"
+        },
+        {
+          "id": "c06015",
+          "start": 112.14,
+          "end": 117.07,
+          "sp": "J",
+          "en": "but articulating even the goals, and helping them understand and take ownership of: this is what I want to get out of it.",
+          "zh": "还要把目标讲清楚，帮助他们理解并主动认领：“这就是我想从中获得的东西。”"
+        },
+        {
+          "id": "c06016",
+          "start": 117.07,
+          "end": 122.36,
+          "sp": "J",
+          "en": "So then what's the role of the instructor, as maybe a little bit more of a facilitator or a guide?",
+          "zh": "那么，教师的角色是什么？也许更像一个引导者或向导？"
+        },
+        {
+          "id": "c06017",
+          "start": 122.36,
+          "end": 131.14,
+          "sp": "J",
+          "en": "And so those ideas, I think, have slowly but surely become more integrated, and a little bit closer to norm.",
+          "zh": "我认为这些理念已经缓慢而确定地更加融入日常，也更接近常态了。"
+        },
+        {
+          "id": "c06018",
+          "start": 131.14,
+          "end": 134.23,
+          "sp": "J",
+          "en": "Maybe not norms, but I see them much more often.",
+          "zh": "也许还算不上常态，但我看到它们的次数多得多了。"
+        },
+        {
+          "id": "c06019",
+          "start": 134.23,
+          "end": 143.04,
+          "sp": "J",
+          "en": "So that's more prevalent: to be student-centered, and think about the experience from the perspective of the student and what their goals are.",
+          "zh": "所以，以学生为中心、从学生的角度和学生的目标出发去思考学习体验，这种做法更普遍了。"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "short": "第07段",
+      "name": "先体验再改变",
+      "part": "c07",
+      "orig": "20:12–23:34",
+      "src": [
+        1211.9,
+        1414.11
+      ],
+      "title": {
+        "zh": "第 07 段 · 让教师先体验：两分钟也能改变课堂（原节目 20:12–23:34）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "教师得先亲身体验，才敢把新方法带给学生；中心为教师设计小体验——和邻座讨论、现场投票、安静写两分钟——“天并没有塌下来”，学生反馈却很明显。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 202.21,
+      "sentences": [
+        {
+          "id": "c07001",
+          "start": 0.0,
+          "end": 3.73,
+          "sp": "H",
+          "en": "Right. OK, so here's — here's the direction that I'd like to ask you about.",
+          "zh": "对。好，那我想问你的是这样一个方向。"
+        },
+        {
+          "id": "c07002",
+          "start": 3.73,
+          "end": 15.78,
+          "sp": "H",
+          "en": "Part of the, you know, assumption or assertion of this podcast is that we often need experiences that help us open up to new experiences.",
+          "zh": "这档播客的一个前提，或者说主张，是：我们常常需要一些经历，来帮助我们向新的经历敞开。"
+        },
+        {
+          "id": "c07003",
+          "start": 15.78,
+          "end": 32.25,
+          "sp": "H",
+          "en": "And so in this context, I might say that people who are teaching might have to have been exposed, through their own learning, to more student-centered pedagogy and experience, to be more open to offering that to their students.",
+          "zh": "放在这个语境里，我可能会说：从事教学的人，可能自己在学习过程中就得接触过更以学生为中心的教学法和体验，才会更愿意把它提供给自己的学生。"
+        },
+        {
+          "id": "c07004",
+          "start": 32.25,
+          "end": 47.57,
+          "sp": "H",
+          "en": "You know, because it's not just the idea that entices; it's the experience of actually having dipped your toes, or been full in the deep end of the pool, that makes you kind of confident enough to offer that experience through your own kind of expertise,",
+          "zh": "因为吸引人的不只是理念本身，而是真正试过水、或者整个人跳进泳池深水区的那种亲身经历，才让你有足够的信心，借助自己的专业去把这种体验提供给别人，"
+        },
+        {
+          "id": "c07005",
+          "start": 47.57,
+          "end": 50.71,
+          "sp": "H",
+          "en": "because the faculty have a weight of expertise to be able to deliver through.",
+          "zh": "因为教师身上背负着专业的分量，要通过它来传递。"
+        },
+        {
+          "id": "c07006",
+          "start": 50.71,
+          "end": 57.47,
+          "sp": "H",
+          "en": "Right, so to what extent have you, uh, found that that idea holds water here? That people have —",
+          "zh": "那么在你看来，这个想法在这里在多大程度上站得住脚？也就是说，人们需要——"
+        },
+        {
+          "id": "c07007",
+          "start": 57.47,
+          "end": 61.32,
+          "sp": "J",
+          "en": "Yeah, it's incredibly — it's a very salient idea.",
+          "zh": "是的，这非常——这是一个非常突出的想法。"
+        },
+        {
+          "id": "c07008",
+          "start": 61.32,
+          "end": 66.93,
+          "sp": "J",
+          "en": "And something I mentioned earlier is, we're not here to teach faculty how to teach.",
+          "zh": "我前面提到过，我们不是来教教师怎么教书的。"
+        },
+        {
+          "id": "c07009",
+          "start": 66.93,
+          "end": 69.41,
+          "sp": "J",
+          "en": "That's, like, not how we define our roles.",
+          "zh": "我们不是这样定义自己的角色的。"
+        },
+        {
+          "id": "c07010",
+          "start": 69.41,
+          "end": 81.73,
+          "sp": "J",
+          "en": "But we create experiences for faculty where they can experience what it means to talk to your neighbor about something that was just presented by one of your peers, perhaps.",
+          "zh": "但我们会为教师创造一些体验，让他们亲身感受：比如，和邻座讨论一位同事刚刚讲过的内容，是什么感觉。"
+        },
+        {
+          "id": "c07011",
+          "start": 81.73,
+          "end": 88.13,
+          "sp": "J",
+          "en": "Or answer some polling questions and learn something really interesting about the room that surprises you.",
+          "zh": "或者回答几个现场投票问题，从中了解到在场的人一些很有意思、让你意外的情况。"
+        },
+        {
+          "id": "c07012",
+          "start": 88.13,
+          "end": 97.11,
+          "sp": "J",
+          "en": "Or have a few minutes to write down your thoughts, and actually realize, \"Huh, there's something new here that I'm needing to explore.\"",
+          "zh": "又或者花几分钟写下自己的想法，然后真的意识到：“咦，这里有个新东西，我得去探索一下。”"
+        },
+        {
+          "id": "c07013",
+          "start": 97.11,
+          "end": 106.64,
+          "sp": "J",
+          "en": "And then, once they've experienced that, they can then think about: this might help my students next week in this way.",
+          "zh": "一旦他们亲身体验过，就能接着去想：这个也许下周能用这种方式帮到我的学生。"
+        },
+        {
+          "id": "c07014",
+          "start": 106.64,
+          "end": 114.57,
+          "sp": "J",
+          "en": "And I think one of the important things to do is just empower people to make tiny little — like, an experience can be silence.",
+          "zh": "我认为很重要的一点，是让人们有信心去做一些很小很小的——比如，一段体验可以只是沉默。"
+        },
+        {
+          "id": "c07015",
+          "start": 114.57,
+          "end": 117.77,
+          "sp": "J",
+          "en": "An experience can be two minutes.",
+          "zh": "一段体验可以只有两分钟。"
+        },
+        {
+          "id": "c07016",
+          "start": 117.77,
+          "end": 120.21,
+          "sp": "J",
+          "en": "I mean, it doesn't have to radically change your teaching.",
+          "zh": "它不必彻底改变你的教学。"
+        },
+        {
+          "id": "c07017",
+          "start": 120.21,
+          "end": 136.14,
+          "sp": "J",
+          "en": "And what I have found is that people who have become open to explore those small moments, where you can create experiences that just kind of change things up in a way that gets people thinking in a new way,",
+          "zh": "我发现，那些愿意去探索这些小时刻的人——在这些时刻里，你可以创造一些体验，稍稍打破常规，让人们换一种方式思考，"
+        },
+        {
+          "id": "c07018",
+          "start": 136.14,
+          "end": 141.47,
+          "sp": "J",
+          "en": "perhaps opens up the possibility of a different kind of understanding or perspective —",
+          "zh": "也许还能打开另一种理解或视角的可能——"
+        },
+        {
+          "id": "c07019",
+          "start": 141.47,
+          "end": 149.15,
+          "sp": "J",
+          "en": "that, that becomes — \"addictive\" might be a little bit of a strong word — but you realize, like, the sky didn't fall.",
+          "zh": "对他们来说，这会变得——说“上瘾”也许有点过——但你会发现，天并没有塌下来。"
+        },
+        {
+          "id": "c07020",
+          "start": 149.15,
+          "end": 157.72,
+          "sp": "J",
+          "en": "\"I got some interesting reactions. This thing came up more in students' essays than almost anything else I talked about, but it was two minutes.\"",
+          "zh": "“我收到了一些有意思的反馈。这件事在学生论文里出现的次数，比我讲过的几乎任何内容都多，可它只占了两分钟。”"
+        },
+        {
+          "id": "c07021",
+          "start": 157.72,
+          "end": 171.57,
+          "sp": "J",
+          "en": "So you start seeing some evidence of the impact on your students, and then that empowers you to think more and continue acting creatively in service to the learning that you're hoping will happen.",
+          "zh": "于是你开始看到它对学生产生影响的一些证据，这又会给你力量，去想得更多，继续有创意地行动，为你希望发生的学习服务。"
+        },
+        {
+          "id": "c07022",
+          "start": 171.57,
+          "end": 173.27,
+          "sp": "H",
+          "en": "Yeah — oh, I so love that.",
+          "zh": "是啊——噢，我太喜欢这个了。"
+        },
+        {
+          "id": "c07023",
+          "start": 173.27,
+          "end": 191.84,
+          "sp": "H",
+          "en": "So in a world where we're so used to kind of talking about ideas as the beginning, middle and end of learning, you're talking about the impact of experience as a way for faculty and students to be able to learn.",
+          "zh": "在一个我们如此习惯于把“观念”当作学习的开头、中间和结尾的世界里，你谈的是“经历”的影响，把它当作教师和学生学习的一种途径。"
+        },
+        {
+          "id": "c07024",
+          "start": 191.84,
+          "end": 197.49,
+          "sp": "H",
+          "en": "And it's reminding me of your \"enlightening\" word, as a definition of education.",
+          "zh": "这让我想起你说的那个“启迪”，作为“教育”的定义。"
+        },
+        {
+          "id": "c07025",
+          "start": 197.49,
+          "end": 202.21,
+          "sp": "H",
+          "en": "Can you lay some of that together for me, and try to track what you're saying here?",
+          "zh": "你能帮我把这些串起来，梳理一下你在这里想说的吗？"
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "short": "第08段",
+      "name": "为惊奇留空间",
+      "part": "c08",
+      "orig": "23:34–28:05",
+      "src": [
+        1414.11,
+        1684.68
+      ],
+      "title": {
+        "zh": "第 08 段 · 为“惊奇”留出空间（原节目 23:34–28:05）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "教学的本质是为一群人创造共同的经历：学生是谁、为何而来、需要什么；用开放式问题、相关性、人与人的连接和实验课的“动手”，让“哇，我懂了”的时刻发生。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 270.57,
+      "sentences": [
+        {
+          "id": "c08001",
+          "start": 0.0,
+          "end": 11.0,
+          "sp": "J",
+          "en": "Yeah. So I think — let's see — when, really, what you're doing at the essence of teaching, it's creating an experience for someone, or for a group together.",
+          "zh": "好的。我想想——教学的本质，其实就是为某个人、或者为一群人一起，创造一段体验。"
+        },
+        {
+          "id": "c08002",
+          "start": 11.0,
+          "end": 16.0,
+          "sp": "J",
+          "en": "And I think — I really appreciate the way you talk about it as a co-created experience.",
+          "zh": "我很欣赏你把它说成一种共同创造的体验。"
+        },
+        {
+          "id": "c08003",
+          "start": 16.0,
+          "end": 20.38,
+          "sp": "J",
+          "en": "It's not always co-created, but it is a shared experience.",
+          "zh": "它并不总是共同创造的，但它一定是一段共同的经历。"
+        },
+        {
+          "id": "c08004",
+          "start": 20.38,
+          "end": 32.86,
+          "sp": "J",
+          "en": "And so thinking about elements of that that are not just the content, that are really bringing an awareness of: who are my students?",
+          "zh": "所以要去思考其中不只是内容的那些成分，要真正带着这样的意识：我的学生是谁？"
+        },
+        {
+          "id": "c08005",
+          "start": 32.86,
+          "end": 34.8,
+          "sp": "J",
+          "en": "Why are they here?",
+          "zh": "他们为什么来这里？"
+        },
+        {
+          "id": "c08006",
+          "start": 34.8,
+          "end": 36.76,
+          "sp": "J",
+          "en": "What do they need out of this?",
+          "zh": "他们需要从中得到什么？"
+        },
+        {
+          "id": "c08007",
+          "start": 36.76,
+          "end": 43.52,
+          "sp": "J",
+          "en": "And I'm always bringing my science lens to this too, and these were some hard early lessons for me.",
+          "zh": "我总会把自己的理科视角带进来，而这些是我早年学到的一些艰难教训。"
+        },
+        {
+          "id": "c08008",
+          "start": 43.52,
+          "end": 45.1,
+          "sp": "J",
+          "en": "They don't love chemistry.",
+          "zh": "他们并不热爱化学。"
+        },
+        {
+          "id": "c08009",
+          "start": 45.1,
+          "end": 51.72,
+          "sp": "J",
+          "en": "They may be walking in this door scared of, you know, what's gonna happen to their dreams in this class.",
+          "zh": "他们走进教室时，可能正害怕这门课会让自己的梦想落空。"
+        },
+        {
+          "id": "c08010",
+          "start": 51.72,
+          "end": 55.03,
+          "sp": "J",
+          "en": "And so just trying to think about: how can I make this relevant to them?",
+          "zh": "所以我就努力去想：怎样让这些内容和他们相关？"
+        },
+        {
+          "id": "c08011",
+          "start": 55.03,
+          "end": 56.76,
+          "sp": "J",
+          "en": "How can I make it interesting?",
+          "zh": "怎样让它变得有趣？"
+        },
+        {
+          "id": "c08012",
+          "start": 56.76,
+          "end": 60.71,
+          "sp": "J",
+          "en": "And realizing also, it doesn't have to come from me.",
+          "zh": "同时也意识到，这些不必都由我来提供。"
+        },
+        {
+          "id": "c08013",
+          "start": 60.71,
+          "end": 62.35,
+          "sp": "J",
+          "en": "We can work on this together.",
+          "zh": "我们可以一起来做。"
+        },
+        {
+          "id": "c08014",
+          "start": 62.35,
+          "end": 65.02,
+          "sp": "J",
+          "en": "I can ask them; they can have a say.",
+          "zh": "我可以问他们，他们也可以发表意见。"
+        },
+        {
+          "id": "c08015",
+          "start": 65.02,
+          "end": 87.69,
+          "sp": "J",
+          "en": "And so I think understanding the classroom as a shared space opens a little bit more room for enlightenment, and room for — it's not — the thing that blows my mind about organic chemistry may just, maybe, be totally boring to other people.",
+          "zh": "所以我认为，把课堂理解为一个共享的空间，会为“启迪”留出更多余地，也为——不是说——让我对有机化学惊叹不已的东西，在别人看来可能完全无聊。"
+        },
+        {
+          "id": "c08016",
+          "start": 87.69,
+          "end": 93.83,
+          "sp": "J",
+          "en": "But just leaving room for wonder to happen, and noticing when it does happen —",
+          "zh": "但就是要为惊奇的发生留出空间，并且在它发生时留意到它——"
+        },
+        {
+          "id": "c08017",
+          "start": 93.83,
+          "end": 99.45,
+          "sp": "J",
+          "en": "it's just, like, that's one of my favorite goosebumpy type of moments in teaching.",
+          "zh": "那是我在教学中最喜欢的、让人起鸡皮疙瘩的那种时刻之一。"
+        },
+        {
+          "id": "c08018",
+          "start": 99.45,
+          "end": 102.75,
+          "sp": "H",
+          "en": "How does one leave room for wonder to happen?",
+          "zh": "人要怎样为惊奇的发生留出空间呢？"
+        },
+        {
+          "id": "c08019",
+          "start": 102.75,
+          "end": 105.33,
+          "sp": "H",
+          "en": "What an inviting phrase.",
+          "zh": "多么诱人的说法。"
+        },
+        {
+          "id": "c08020",
+          "start": 105.33,
+          "end": 126.61,
+          "sp": "J",
+          "en": "Well, I think asking — I mean, and I think asking open-ended questions. I think one of the — it's so easy to teach science, and probably lots of other disciplines, but especially at the early college level, where it's easy to present it as, like, we have this all figured out.",
+          "zh": "嗯，我觉得是提问——我是说，提开放式的问题。教理科——可能很多别的学科也一样，尤其是在大学低年级——很容易把它讲成好像“这一切我们都已经搞清楚了”。"
+        },
+        {
+          "id": "c08021",
+          "start": 126.61,
+          "end": 130.59,
+          "sp": "J",
+          "en": "And so the alternative of, like: what are you curious about?",
+          "zh": "而另一种做法是问：你对什么感到好奇？"
+        },
+        {
+          "id": "c08022",
+          "start": 130.59,
+          "end": 144.95,
+          "sp": "J",
+          "en": "Or helping people find the unanswered questions, and think about: we have tools to help — maybe not answer those questions, but to inch our understanding a little bit forward — and presenting those tools as things.",
+          "zh": "或者帮助大家找到那些尚未解答的问题，并且思考：我们有工具可以帮忙——也许不能回答这些问题，但能让我们的理解一点点往前推进——然后把这些工具当作工具来介绍。"
+        },
+        {
+          "id": "c08023",
+          "start": 144.95,
+          "end": 151.33,
+          "sp": "J",
+          "en": "For example, in chemistry, there are some core principles that show up over and over again.",
+          "zh": "比如在化学里，有一些核心原理会一再出现。"
+        },
+        {
+          "id": "c08024",
+          "start": 151.33,
+          "end": 166.17,
+          "sp": "J",
+          "en": "And even when you're in a really unfamiliar new question that you're just not sure about, you can go back to some of those basics and think: well, how might the shape of the molecule, or the shape of things, or the three-dimensional space, play a role here?",
+          "zh": "即使你面对的是一个非常陌生的新问题，完全没有把握，你也可以回到这些基本原理去想：分子的形状、事物的形状、三维空间，会在这里起什么作用？"
+        },
+        {
+          "id": "c08025",
+          "start": 166.17,
+          "end": 169.05,
+          "sp": "J",
+          "en": "Or what's the environment?",
+          "zh": "或者，环境是什么样的？"
+        },
+        {
+          "id": "c08026",
+          "start": 169.05,
+          "end": 172.37,
+          "sp": "J",
+          "en": "Is it acidic or is it basic?",
+          "zh": "是酸性还是碱性？"
+        },
+        {
+          "id": "c08027",
+          "start": 172.37,
+          "end": 180.5,
+          "sp": "J",
+          "en": "Or is this an environment where, let's see, it might be negative or positive — the electrostatics of it.",
+          "zh": "又或者，这个环境是带负电还是带正电——也就是它的静电作用。"
+        },
+        {
+          "id": "c08028",
+          "start": 180.5,
+          "end": 185.79,
+          "sp": "J",
+          "en": "Just kind of checking in with those basic tools can help you move things forward.",
+          "zh": "只要回头用这些基本工具检查一下，就能帮你把事情往前推进。"
+        },
+        {
+          "id": "c08029",
+          "start": 185.79,
+          "end": 188.9,
+          "sp": "J",
+          "en": "But the wonderment can really happen anywhere.",
+          "zh": "不过，惊奇其实可以在任何地方发生。"
+        },
+        {
+          "id": "c08030",
+          "start": 188.9,
+          "end": 199.2,
+          "sp": "J",
+          "en": "And I think when people get a chance to make things relevant to themselves, to their own lives, or things that they care about, that's really at least a fertile place for wonderment.",
+          "zh": "我认为，当人们有机会把所学和自己、和自己的生活、或和自己在乎的事情联系起来时，那至少是惊奇生长的一片沃土。"
+        },
+        {
+          "id": "c08031",
+          "start": 199.2,
+          "end": 206.7,
+          "sp": "J",
+          "en": "And I also — it's always hard to know, in the context of a class, like, where the wonderment is gonna happen.",
+          "zh": "而且在一门课里，你总是很难预料惊奇会在哪里发生。"
+        },
+        {
+          "id": "c08032",
+          "start": 206.7,
+          "end": 208.99,
+          "sp": "J",
+          "en": "And there's the human layer.",
+          "zh": "还有人的那一层。"
+        },
+        {
+          "id": "c08033",
+          "start": 208.99,
+          "end": 213.26,
+          "sp": "J",
+          "en": "And sometimes the wonderment is: somebody knows about me.",
+          "zh": "有时候，惊奇是：有人了解我。"
+        },
+        {
+          "id": "c08034",
+          "start": 213.26,
+          "end": 217.46,
+          "sp": "J",
+          "en": "Or, like, \"I didn't realize office hours could be like this.\"",
+          "zh": "或者是：“我没想到答疑时间原来可以是这样的。”"
+        },
+        {
+          "id": "c08035",
+          "start": 217.46,
+          "end": 223.1,
+          "sp": "J",
+          "en": "Or, \"This person who I always knew in a different way — look what they can do.\"",
+          "zh": "又或者：“这个我一直以另一种方式认识的人——看看他能做到什么。”"
+        },
+        {
+          "id": "c08036",
+          "start": 223.1,
+          "end": 226.39,
+          "sp": "J",
+          "en": "\"And they helped me do something too.\"",
+          "zh": "“而且他也帮我做成了一件事。”"
+        },
+        {
+          "id": "c08037",
+          "start": 226.39,
+          "end": 231.35,
+          "sp": "J",
+          "en": "And in science, we also have — there's often a divide.",
+          "zh": "在理科里，我们也常常有一种分隔。"
+        },
+        {
+          "id": "c08038",
+          "start": 231.35,
+          "end": 234.08,
+          "sp": "J",
+          "en": "You have a lecture class, and then you have a lab class.",
+          "zh": "你有理论课，然后还有实验课。"
+        },
+        {
+          "id": "c08039",
+          "start": 234.08,
+          "end": 239.45,
+          "sp": "J",
+          "en": "And it always fascinated me, because different people thrived in different ways in those two different settings.",
+          "zh": "这一点一直让我着迷，因为不同的人在这两种不同的场景里，会以不同的方式大放异彩。"
+        },
+        {
+          "id": "c08040",
+          "start": 239.45,
+          "end": 248.21,
+          "sp": "J",
+          "en": "And I had to be really careful not to bring a bias about, like: somebody seems to kind of be struggling with the conceptual knowledge here.",
+          "zh": "我得非常小心，不要带着偏见去想：这个人好像在概念性知识上有点吃力。"
+        },
+        {
+          "id": "c08041",
+          "start": 248.21,
+          "end": 252.4,
+          "sp": "J",
+          "en": "But, like, once they could do it with their hands in lab, it, like, all came together.",
+          "zh": "可是一旦他们能在实验室里亲手去做，一切就都串起来了。"
+        },
+        {
+          "id": "c08042",
+          "start": 252.4,
+          "end": 265.9,
+          "sp": "J",
+          "en": "So I think extracting from that the balance of, like: how can you help with experiences that bring the conceptual to life — I think is one other way to help kind of make connections and open up wonderment.",
+          "zh": "所以，从中提炼出一种平衡：怎样借助那些让概念“活起来”的体验——我认为这是帮助建立联系、打开惊奇的另一种途径。"
+        },
+        {
+          "id": "c08043",
+          "start": 265.9,
+          "end": 270.57,
+          "sp": "J",
+          "en": "Like, \"Wow, like, I get it now\" can just be a moment of wonderment too.",
+          "zh": "比如，“哇，我现在懂了”，这本身就可以是一个惊奇的时刻。"
+        }
+      ]
+    },
+    {
+      "id": "c09",
+      "short": "第09段",
+      "name": "可靠的魔法",
+      "part": "c09",
+      "orig": "28:05–33:05",
+      "src": [
+        1684.68,
+        1985.29
+      ],
+      "title": {
+        "zh": "第 09 段 · 共同经历与“可靠的魔法”（原节目 28:05–33:05）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Heidi 把它与“基于实物的学习”相连：显性内容之下还有共同经历这一层；化学有“可靠的魔法”，社会科学也能创造，比如真正体验一次“被倾听”。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 300.61,
+      "sentences": [
+        {
+          "id": "c09001",
+          "start": 0.0,
+          "end": 11.38,
+          "sp": "H",
+          "en": "Wonderful. You've got me thinking about this thing that I was talking about in a different way, in an episode a couple of weeks ago with Liliana, who's at the YUAG.",
+          "zh": "太好了。你让我想起几周前一期节目里我从另一个角度谈过的事，那期的嘉宾是耶鲁大学美术馆（YUAG）的莉莉安娜。"
+        },
+        {
+          "id": "c09002",
+          "start": 11.38,
+          "end": 16.82,
+          "sp": "H",
+          "en": "And she was really talking about object-based learning.",
+          "zh": "她当时谈的是“基于实物的学习”。"
+        },
+        {
+          "id": "c09003",
+          "start": 16.82,
+          "end": 25.56,
+          "sp": "H",
+          "en": "And so, using shared experience with an object to do the same thing I think that you're talking about, which is: there are kind of two layers going on simultaneously.",
+          "zh": "也就是借助大家对同一件实物的共同体验，来做到我觉得你正在说的同一件事：同时存在着两个层面。"
+        },
+        {
+          "id": "c09004",
+          "start": 25.56,
+          "end": 27.27,
+          "sp": "H",
+          "en": "There's the overt content.",
+          "zh": "一个是显性的内容。"
+        },
+        {
+          "id": "c09005",
+          "start": 27.27,
+          "end": 29.47,
+          "sp": "H",
+          "en": "We are looking at what happens here.",
+          "zh": "我们在看这里发生了什么。"
+        },
+        {
+          "id": "c09006",
+          "start": 29.47,
+          "end": 32.72,
+          "sp": "H",
+          "en": "Sorry for my very basic chemistry exposure.",
+          "zh": "抱歉，我对化学的了解非常初级。"
+        },
+        {
+          "id": "c09007",
+          "start": 32.72,
+          "end": 33.52,
+          "sp": "J",
+          "en": "No judging.",
+          "zh": "不评判。"
+        },
+        {
+          "id": "c09008",
+          "start": 33.52,
+          "end": 40.2,
+          "sp": "H",
+          "en": "We're going to put substance A together with substance B in a Petri dish, or some sort of container.",
+          "zh": "我们要把物质 A 和物质 B 放进培养皿或者某种容器里。"
+        },
+        {
+          "id": "c09009",
+          "start": 40.2,
+          "end": 44.23,
+          "sp": "H",
+          "en": "And part of the wonderment is: what happens when you combine these substances?",
+          "zh": "惊奇的一部分就在于：把这些物质放在一起会发生什么？"
+        },
+        {
+          "id": "c09010",
+          "start": 44.23,
+          "end": 46.51,
+          "sp": "H",
+          "en": "And there's actually — there's enough wonderment.",
+          "zh": "而且其实——惊奇已经足够多了。"
+        },
+        {
+          "id": "c09011",
+          "start": 46.51,
+          "end": 47.33,
+          "sp": "H",
+          "en": "I love this word.",
+          "zh": "我太喜欢这个词了。"
+        },
+        {
+          "id": "c09012",
+          "start": 47.33,
+          "end": 51.48,
+          "sp": "H",
+          "en": "I don't know if that's actually a real word, but I love it.",
+          "zh": "我不知道这是不是一个真正存在的词，但我很喜欢。"
+        },
+        {
+          "id": "c09013",
+          "start": 51.48,
+          "end": 58.13,
+          "sp": "H",
+          "en": "In the — in the container of what's happening in chemistry, in part because it's in our world; it's all around us.",
+          "zh": "在化学所发生的这个“容器”里——部分原因在于，它就在我们的世界里，就在我们周围。"
+        },
+        {
+          "id": "c09014",
+          "start": 58.13,
+          "end": 64.8,
+          "sp": "H",
+          "en": "It's like revealing the magic of the natural world, and how we might have agency about seeing it or producing it.",
+          "zh": "这就像是揭示自然世界的魔力，以及我们如何能主动去看见它、甚至制造它。"
+        },
+        {
+          "id": "c09015",
+          "start": 64.8,
+          "end": 70.61,
+          "sp": "H",
+          "en": "So that's, like — there's enough invitation to enlightenment, if I can catch your other word here.",
+          "zh": "所以这里有足够多通往“启迪”的邀请——如果我可以借用你的另一个词的话。"
+        },
+        {
+          "id": "c09016",
+          "start": 70.61,
+          "end": 71.69,
+          "sp": "J",
+          "en": "Yeah, yeah.",
+          "zh": "对，对。"
+        },
+        {
+          "id": "c09017",
+          "start": 71.69,
+          "end": 83.84,
+          "sp": "H",
+          "en": "And then there's the shared experience of doing that, maybe with a lab partner, and listening to each other, and experimenting together, and the power of creating, discovering and experimenting together.",
+          "zh": "然后还有一起做这件事的共同经历：也许和实验搭档一起，彼此倾听，一起做实验，以及共同创造、共同发现、共同实验的力量。"
+        },
+        {
+          "id": "c09018",
+          "start": 83.84,
+          "end": 85.66,
+          "sp": "H",
+          "en": "Am I tracking with you?",
+          "zh": "我跟上你的思路了吗？"
+        },
+        {
+          "id": "c09019",
+          "start": 85.66,
+          "end": 87.23,
+          "sp": "J",
+          "en": "Yeah, absolutely, absolutely.",
+          "zh": "是的，完全是，完全是。"
+        },
+        {
+          "id": "c09020",
+          "start": 87.23,
+          "end": 91.28,
+          "sp": "J",
+          "en": "It makes me wanna go back and teach chemistry again.",
+          "zh": "这让我想回去再教化学了。"
+        },
+        {
+          "id": "c09021",
+          "start": 91.28,
+          "end": 100.23,
+          "sp": "H",
+          "en": "Well, it's a pretty cool format to be able to create shared human experience about our world, and chemistry.",
+          "zh": "嗯，这是一种很酷的形式，可以围绕我们的世界、围绕化学，创造人与人之间共同的经历。"
+        },
+        {
+          "id": "c09022",
+          "start": 100.23,
+          "end": 109.34,
+          "sp": "H",
+          "en": "It's so right with us, and so completely hard to understand for the novice, and maybe even for the experts.",
+          "zh": "它就在我们身边，可对新手来说又那么难以理解，也许对专家也是如此。"
+        },
+        {
+          "id": "c09023",
+          "start": 109.34,
+          "end": 111.56,
+          "sp": "J",
+          "en": "Yeah, yeah, yeah.",
+          "zh": "对，对，对。"
+        },
+        {
+          "id": "c09024",
+          "start": 111.56,
+          "end": 123.46,
+          "sp": "J",
+          "en": "And being able to see it around us, I think, is another way to — when you're leaving the classroom setting, that's still somehow — I mean, I think that's another artificial part about education, where experience gets,",
+          "zh": "而且能在身边看到它，我觉得是另一种方式——当你离开课堂之后，它仍然以某种方式——我是说，我觉得这是教育中另一个人为的部分：经历在其中被"
+        },
+        {
+          "id": "c09025",
+          "start": 123.46,
+          "end": 134.64,
+          "sp": "J",
+          "en": "I think, underutilized, if you will. Like, I like to — I would like to leave shared experiences together — and these days it's something like a workshop, or different kinds of — it's not a classroom,",
+          "zh": "怎么说呢，没有被充分利用。比如，我喜欢——我希望在共同的体验结束时——如今往往是工作坊之类的形式，不是课堂，"
+        },
+        {
+          "id": "c09026",
+          "start": 134.64,
+          "end": 148.37,
+          "sp": "J",
+          "en": "but it applies to classrooms — with an invitation to, like, take something out of here, or keep thinking about this thing, and just recognizing that that continued arc of",
+          "zh": "但同样适用于课堂——发出一个邀请：从这里带走一点什么，或者继续思考这件事；也就是认识到，那条持续的弧线——"
+        },
+        {
+          "id": "c09027",
+          "start": 148.37,
+          "end": 154.76,
+          "sp": "J",
+          "en": "grappling with ideas, asking new questions, looking at it from a different light — that that matters too.",
+          "zh": "与观念搏斗、提出新问题、换个角度去看——这些同样重要。"
+        },
+        {
+          "id": "c09028",
+          "start": 154.76,
+          "end": 165.63,
+          "sp": "J",
+          "en": "And you may have an encounter where it makes you think of, \"Oh, we were thinking about this in class the other day,\" and maybe closely related, maybe really distantly. But I think making room for that,",
+          "zh": "你也许会在某次偶遇中想到：“哦，我们前几天在课上正好想过这个”，也许关系很近，也许相隔很远。但我觉得为这种时刻留出空间，"
+        },
+        {
+          "id": "c09029",
+          "start": 165.63,
+          "end": 173.56,
+          "sp": "J",
+          "en": "I think helps education be more experiential, even if we're kind of being a little loose with that definition.",
+          "zh": "会让教育更具体验性，哪怕我们对这个定义用得有点宽泛。"
+        },
+        {
+          "id": "c09030",
+          "start": 173.56,
+          "end": 174.59,
+          "sp": "H",
+          "en": "So great.",
+          "zh": "太好了。"
+        },
+        {
+          "id": "c09031",
+          "start": 174.59,
+          "end": 179.34,
+          "sp": "H",
+          "en": "And of course, my work is in the domain of everyday leadership and organizational community.",
+          "zh": "当然，我的工作是在日常领导力和组织共同体这个领域。"
+        },
+        {
+          "id": "c09032",
+          "start": 179.34,
+          "end": 193.49,
+          "sp": "H",
+          "en": "So I'm explicitly pointing to work as a shared experience, and I'm hoping to create more capacity for work and leadership and organizational community as a co-created experience.",
+          "zh": "所以我明确地把工作看作一种共同的经历，并且希望培养更多能力，让工作、领导力和组织共同体成为一种共同创造的经历。"
+        },
+        {
+          "id": "c09033",
+          "start": 193.49,
+          "end": 206.18,
+          "sp": "H",
+          "en": "So the language that you're offering today has me join you in this kind of endeavor of shared experience, and thinking both about where we are today and what could be.",
+          "zh": "所以你今天给出的这些说法，让我加入了你这项关于共同经历的事业，去思考我们今天在哪里，以及未来可能是什么样子。"
+        },
+        {
+          "id": "c09034",
+          "start": 206.18,
+          "end": 207.96,
+          "sp": "J",
+          "en": "What could be.",
+          "zh": "未来可能是什么样子。"
+        },
+        {
+          "id": "c09035",
+          "start": 207.96,
+          "end": 216.51,
+          "sp": "J",
+          "en": "Yeah — who knew we could bring connections between your world and the world of chemistry, and that we're doing some of the same things?",
+          "zh": "是啊——谁能想到，我们能把你的世界和化学的世界联系起来，而且我们做的事情有些竟然是一样的？"
+        },
+        {
+          "id": "c09036",
+          "start": 216.51,
+          "end": 221.23,
+          "sp": "H",
+          "en": "Well, for me, it's part of the kind of reliable magic.",
+          "zh": "嗯，对我来说，这正是那种“可靠的魔法”的一部分。"
+        },
+        {
+          "id": "c09037",
+          "start": 221.23,
+          "end": 224.69,
+          "sp": "H",
+          "en": "I would use that term for what you're talking about.",
+          "zh": "我会用这个词来形容你说的东西。"
+        },
+        {
+          "id": "c09038",
+          "start": 224.69,
+          "end": 230.29,
+          "sp": "H",
+          "en": "I think chemistry teaching has some reliable magic, which the chemists and the experts know: it's basically predictable.",
+          "zh": "我觉得化学教学里有一些可靠的魔法——化学家和专家们知道，它基本上是可预测的。"
+        },
+        {
+          "id": "c09039",
+          "start": 230.29,
+          "end": 235.98,
+          "sp": "H",
+          "en": "If you put substance A and substance B together, it's going to explode, or make a gas, or something's going to happen.",
+          "zh": "如果你把物质 A 和物质 B 放在一起，它就会爆炸，或者产生气体，总之会发生点什么。"
+        },
+        {
+          "id": "c09040",
+          "start": 235.98,
+          "end": 238.36,
+          "sp": "H",
+          "en": "The chemists know what the students may not know.",
+          "zh": "化学家知道学生可能不知道的东西。"
+        },
+        {
+          "id": "c09041",
+          "start": 238.36,
+          "end": 241.54,
+          "sp": "H",
+          "en": "And so it seems like a kind of magic, right?",
+          "zh": "所以它看起来像是一种魔法，对吧？"
+        },
+        {
+          "id": "c09042",
+          "start": 241.54,
+          "end": 247.24,
+          "sp": "H",
+          "en": "And so these kind of, like, places of apparent magic are not magic at all.",
+          "zh": "而这些看似魔法的地方，其实根本不是魔法。"
+        },
+        {
+          "id": "c09043",
+          "start": 247.24,
+          "end": 249.13,
+          "sp": "H",
+          "en": "It's actually predictable science.",
+          "zh": "它其实是可预测的科学。"
+        },
+        {
+          "id": "c09044",
+          "start": 249.13,
+          "end": 263.78,
+          "sp": "H",
+          "en": "And so I'm in the social science domain, so it's a little harder to get your finger on the predictability, but it's not so hard to get your finger on the magic, if you can create a shared experience where people can understand this kind of two-layered thing.",
+          "zh": "我在社会科学领域，要把握可预测性会难一些；但要把握“魔法”并不那么难——只要你能创造一种共同的经历，让人们理解这种双层的结构。"
+        },
+        {
+          "id": "c09045",
+          "start": 263.78,
+          "end": 273.02,
+          "sp": "H",
+          "en": "There's the content — we're going to talk about listening — but then we're actually going to have an experience of being listened to, which can blow people's minds, because we're so seldom listened to, for example.",
+          "zh": "比如：一层是内容——我们要讲“倾听”；另一层是我们真的要去体验“被倾听”，这会让人大为震撼，因为我们很少真正被倾听。"
+        },
+        {
+          "id": "c09046",
+          "start": 273.02,
+          "end": 275.06,
+          "sp": "J",
+          "en": "Yeah, that's wonderful.",
+          "zh": "是啊，太好了。"
+        },
+        {
+          "id": "c09047",
+          "start": 275.06,
+          "end": 287.81,
+          "sp": "H",
+          "en": "Yeah. So I'm hoping that through this kind of conversation in the podcast, we can find all kinds of tendrils of ways that we are connected across, you know, apparently dissimilar disciplines,",
+          "zh": "是的。我希望通过播客里这样的对话，我们能找到各种细丝般的联系，把表面上看毫不相干的学科连在一起："
+        },
+        {
+          "id": "c09048",
+          "start": 287.81,
+          "end": 298.52,
+          "sp": "H",
+          "en": "where we're actually in the experience of creating human experience in our classrooms and in our organizations and in our teams, that helps us kind of connect a little bit more about what we're actually doing.",
+          "zh": "我们其实都在课堂、组织和团队里创造人的经历；这能帮我们更好地理解我们实际上在做什么。"
+        },
+        {
+          "id": "c09049",
+          "start": 298.52,
+          "end": 300.61,
+          "sp": "J",
+          "en": "Yeah.",
+          "zh": "是的。"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "short": "第10段",
+      "name": "面向未来",
+      "part": "c10",
+      "orig": "33:05–36:43",
+      "src": [
+        1985.29,
+        2202.7
+      ],
+      "title": {
+        "zh": "第 10 段 · 面向未来：与“没有答案”相处（原节目 33:05–36:43）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "“future-proof”原指让新中心在重科研的老大学里站稳；更重要的是让学生为五年后做好准备：说清在不确定中摸索的技能，学会坦然面对没有答案。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 217.41,
+      "sentences": [
+        {
+          "id": "c10001",
+          "start": 0.0,
+          "end": 12.88,
+          "sp": "H",
+          "en": "So what do you — what do you think happens? I want to catch this kind of \"future-proof\" word that you — that I — just kind of looking at some of the language that you've been using.",
+          "zh": "那么你觉得——你觉得会发生什么？我想抓住“面向未来”（future-proof）这个词，那是你——我在看你一直以来用过的一些说法时注意到的。"
+        },
+        {
+          "id": "c10002",
+          "start": 12.88,
+          "end": 16.17,
+          "sp": "H",
+          "en": "Do you still connect with this \"future-proof\" — or, I don't know, \"proof\"?",
+          "zh": "你现在还认同“future-proof”这个说法吗？或者——我也说不好——其中“proof”（防护）的意味？"
+        },
+        {
+          "id": "c10003",
+          "start": 16.17,
+          "end": 21.23,
+          "sp": "J",
+          "en": "Yeah. So where that — let me — I'll say a couple things.",
+          "zh": "好的。关于这个——让我——我说几点。"
+        },
+        {
+          "id": "c10004",
+          "start": 21.23,
+          "end": 40.41,
+          "sp": "J",
+          "en": "So, the way I've talked about future-proof is thinking about how to embed a new organization, the Poorvu Center for Teaching and Learning, in a really old institution — and an organization that focuses on teaching, in a place where the rewards and the recognition and the celebrations tend to be about research.",
+          "zh": "我所说的“面向未来”，是在思考如何把一个新机构——普尔武教学中心——嵌入一所非常古老的大学；而且这个机构关注的是教学，可在这里，奖励、认可和庆祝往往都围绕着科研。"
+        },
+        {
+          "id": "c10005",
+          "start": 40.41,
+          "end": 62.65,
+          "sp": "J",
+          "en": "And so future-proofing the center in that context has meant: how do we ensure that we are an essential resource to the campus, and making sure that there's enough sustained interest in supporting teaching that the center has a reliable future at the institution.",
+          "zh": "所以，在这种背景下让中心“面向未来”，意味着：我们如何确保自己是校园里不可或缺的资源，并确保对支持教学有足够持久的兴趣，让中心在这所大学里拥有可靠的未来。"
+        },
+        {
+          "id": "c10006",
+          "start": 62.65,
+          "end": 68.38,
+          "sp": "J",
+          "en": "And I think where you were going with your question was more like future readiness.",
+          "zh": "我想，你这个问题真正想问的，更像是“为未来做好准备”。"
+        },
+        {
+          "id": "c10007",
+          "start": 68.38,
+          "end": 78.69,
+          "sp": "J",
+          "en": "Yeah — which, you know, frankly, is probably super interesting, and maybe more interesting than one particular part of an organization.",
+          "zh": "是的——坦白说，这个问题可能非常有意思，也许比一个机构的某个部分更有意思。"
+        },
+        {
+          "id": "c10008",
+          "start": 78.69,
+          "end": 91.37,
+          "sp": "J",
+          "en": "But as we — when we're — I think something also that I didn't understand very well at all when I was first teaching was that it's really not so much about, you know,",
+          "zh": "不过——我想，我刚开始教书时完全没弄明白的一件事是：关键其实并不在于"
+        },
+        {
+          "id": "c10009",
+          "start": 91.37,
+          "end": 94.43,
+          "sp": "J",
+          "en": "these six months or these four months that we're spending together.",
+          "zh": "我们一起度过的这六个月或四个月。"
+        },
+        {
+          "id": "c10010",
+          "start": 94.43,
+          "end": 103.03,
+          "sp": "J",
+          "en": "It's really: what are they taking away from this, and in five years, what — how will they be ready for whatever comes at them in five years?",
+          "zh": "而在于：他们从中带走了什么？五年后，无论遇到什么，他们会准备得怎么样？"
+        },
+        {
+          "id": "c10011",
+          "start": 103.03,
+          "end": 118.38,
+          "sp": "J",
+          "en": "So just helping — I mean, sometimes you have to name the skills of — and this gets back to: it can be easy in almost any discipline to present things as, like, figured out, and you just need to understand this canon of knowledge.",
+          "zh": "所以要帮助——我的意思是，有时候你得把那些技能明确说出来——这又回到了前面说的：几乎在任何学科里，都很容易把东西讲成“已经搞清楚了”，你只需要掌握这套经典知识就行。"
+        },
+        {
+          "id": "c10012",
+          "start": 118.38,
+          "end": 128.55,
+          "sp": "J",
+          "en": "But, you know, that's not where — the people who are chemists today aren't just, like, going over and over the periodic table; they're finding new elements on the outer edges of possibility.",
+          "zh": "但事实并非如此——今天的化学家可不是翻来覆去地背元素周期表，他们在可能性的最外沿寻找新元素。"
+        },
+        {
+          "id": "c10013",
+          "start": 128.55,
+          "end": 135.2,
+          "sp": "J",
+          "en": "They're combining things in new ways; they're, you know, creating things that help people live better lives.",
+          "zh": "他们用新的方式组合事物，创造能帮助人们过上更好生活的东西。"
+        },
+        {
+          "id": "c10014",
+          "start": 135.2,
+          "end": 147.77,
+          "sp": "J",
+          "en": "So, helping people understand, like, what's okay about the uncertainty of this field, and how — and naming the skills of, like: what do you do when you encounter something — I mentioned this a little bit",
+          "zh": "所以，要帮助大家理解：这个领域的不确定性有什么是可以接受的；还要把技能说出来，比如：当你遇到某种情况时该怎么办——我刚才稍微提到过，"
+        },
+        {
+          "id": "c10015",
+          "start": 147.77,
+          "end": 156.86,
+          "sp": "J",
+          "en": "a while ago — like, when you find yourself smack in the middle of a giant question, like, how do you start feeling your way through the dark in a way that will",
+          "zh": "就是当你发现自己正处在一个巨大问题的正中央时，你要怎样开始在黑暗中摸索前行，"
+        },
+        {
+          "id": "c10016",
+          "start": 156.86,
+          "end": 170.36,
+          "sp": "J",
+          "en": "maybe get to a little bit of light? And how do you be okay with that? And sometimes that might be enough. Like, not having the answers is a theme that I see over and over again in a lot of different settings,",
+          "zh": "也许能见到一点点光？你又要怎样和这种状态相处？有时候，这样也许就够了。“没有答案”这个主题，我在很多不同的场合一次又一次地看到，"
+        },
+        {
+          "id": "c10017",
+          "start": 170.36,
+          "end": 177.63,
+          "sp": "J",
+          "en": "and it's — I see it working with teachers, I see it with kind of challenging organizational issues, I see it with —",
+          "zh": "我在和教师合作时看到它，在一些棘手的组织问题上看到它，也在——"
+        },
+        {
+          "id": "c10018",
+          "start": 177.63,
+          "end": 181.98,
+          "sp": "J",
+          "en": "I do a lot of work with mentorship and mentors.",
+          "zh": "我做了很多和导师制、和导师相关的工作。"
+        },
+        {
+          "id": "c10019",
+          "start": 181.98,
+          "end": 188.08,
+          "sp": "J",
+          "en": "And so, you know, everybody wants — they feel like they want the security of an answer.",
+          "zh": "大家都想要——他们觉得自己想要一个答案带来的安全感。"
+        },
+        {
+          "id": "c10020",
+          "start": 188.08,
+          "end": 195.22,
+          "sp": "J",
+          "en": "But, but it's — it's so much — I think it's much more useful to learn to be okay with not having the answers.",
+          "zh": "但是——我认为，学会坦然面对“没有答案”要有用得多。"
+        },
+        {
+          "id": "c10021",
+          "start": 195.22,
+          "end": 205.16,
+          "sp": "H",
+          "en": "Okay, well, so we have disciplines on campus like philosophy, where finding the question is much more important than finding the answer — who knows what the answer is to some of the philosophical questions.",
+          "zh": "好，那么校园里有像哲学这样的学科，找到问题比找到答案重要得多——有些哲学问题的答案是什么，谁知道呢。"
+        },
+        {
+          "id": "c10022",
+          "start": 205.16,
+          "end": 217.41,
+          "sp": "H",
+          "en": "Um, and so how — how much are you kind of, like, connecting people across disciplines in the kind of teaching-and-learning — of teaching and learning of learning — endeavor?",
+          "zh": "嗯，那么在这项“教与学”——教与学、学之学——的事业中，你在多大程度上把不同学科的人连接在一起？"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "short": "第11段",
+      "name": "跨学科·想要答案",
+      "part": "c11",
+      "orig": "36:43–40:47",
+      "src": [
+        2202.7,
+        2446.77
+      ],
+      "title": {
+        "zh": "第 11 段 · 跨学科的房间，和“想要答案”的时代（原节目 36:43–40:47）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "跨学科混合让对话更丰富，“容器”比主题更重要；Heidi 认为这很“耶鲁”，并提出困境：如今人们格外想要答案，而她的课堂需要与没有现成答案的难题搏斗。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 244.07,
+      "sentences": [
+        {
+          "id": "c11001",
+          "start": 0.0,
+          "end": 18.52,
+          "sp": "J",
+          "en": "Yeah. So my observation of running the Poorvu Center for a decade now is: we used to kind of think — well, we still think about the question of where should we do programs that are kind of discipline- or division-specific, and where should we mix people up.",
+          "zh": "好的。我管理普尔武中心已经十年了，我的观察是：我们过去常常思考——现在也仍在思考——哪些项目应该按学科或学部来做，哪些项目应该把人混在一起。"
+        },
+        {
+          "id": "c11002",
+          "start": 18.52,
+          "end": 24.34,
+          "sp": "J",
+          "en": "And I have never once regretted a very interdisciplinary mix.",
+          "zh": "而对于高度跨学科的混合，我从来没有后悔过一次。"
+        },
+        {
+          "id": "c11003",
+          "start": 24.34,
+          "end": 27.14,
+          "sp": "J",
+          "en": "The conversations are so much richer.",
+          "zh": "那样的对话要丰富得多。"
+        },
+        {
+          "id": "c11004",
+          "start": 27.14,
+          "end": 36.3,
+          "sp": "J",
+          "en": "You might even be able to leave aside some of the trappings of kind of insider status or hierarchy, perhaps.",
+          "zh": "你甚至也许能放下一些“圈内人”身份或等级的包袱。"
+        },
+        {
+          "id": "c11005",
+          "start": 36.3,
+          "end": 40.83,
+          "sp": "J",
+          "en": "And the converse — I mean, the connections are always there.",
+          "zh": "反过来说——我的意思是，联系始终都在。"
+        },
+        {
+          "id": "c11006",
+          "start": 40.83,
+          "end": 49.76,
+          "sp": "J",
+          "en": "And so I think you just start at a different level, and with a little different focus, and different — you let go of some assumptions.",
+          "zh": "所以我觉得，你会从一个不同的层面出发，带着稍有不同的关注点——你会放下一些预设。"
+        },
+        {
+          "id": "c11007",
+          "start": 49.76,
+          "end": 58.9,
+          "sp": "J",
+          "en": "And so I think that — which is not to say that everything we do is always cross-disciplinary, or brings people together across really different corners of the institution.",
+          "zh": "当然，这并不是说我们做的每件事都是跨学科的，或者都把来自学校各个不同角落的人聚在一起。"
+        },
+        {
+          "id": "c11008",
+          "start": 58.9,
+          "end": 64.4,
+          "sp": "J",
+          "en": "But over time, often that is what people say they're coming for.",
+          "zh": "但久而久之，人们常常说，他们就是冲着这个来的。"
+        },
+        {
+          "id": "c11009",
+          "start": 64.4,
+          "end": 75.18,
+          "sp": "J",
+          "en": "We have had people tell us that it doesn't matter what the title of this workshop is: \"I'm coming because I really need to be in a room with other people from other parts of the university, talking about a thing we all care about, which is teaching.\"",
+          "zh": "有人告诉我们，工作坊叫什么名字并不重要：“我来，是因为我真的需要和学校其他部门的人待在同一个房间里，聊一件我们都在乎的事——教学。”"
+        },
+        {
+          "id": "c11010",
+          "start": 75.18,
+          "end": 86.42,
+          "sp": "J",
+          "en": "And yeah, it's about this particular topic, but it's really — the vessel is much more, I think, fundamental than what we're putting in it that day.",
+          "zh": "是的，工作坊有具体的主题，但我觉得，“容器”本身比我们那天往里面装的内容更根本。"
+        },
+        {
+          "id": "c11011",
+          "start": 86.42,
+          "end": 88.16,
+          "sp": "H",
+          "en": "And for me, that's actually very Yale.",
+          "zh": "对我来说，这其实非常“耶鲁”。"
+        },
+        {
+          "id": "c11012",
+          "start": 88.16,
+          "end": 95.76,
+          "sp": "H",
+          "en": "I think Yale is actually — I mean, I experience Yale as a very successful interdisciplinary venture.",
+          "zh": "我觉得耶鲁其实——我所体验到的耶鲁，是一项非常成功的跨学科事业。"
+        },
+        {
+          "id": "c11013",
+          "start": 95.76,
+          "end": 108.48,
+          "sp": "H",
+          "en": "I think it's where we are most profoundly successful and innovative and experimental around diversity and inclusion, actually, in the way that I've experienced the university.",
+          "zh": "就我对这所大学的体验而言，我认为这正是我们在多元与包容方面最为成功、最有创新、也最敢于实验的地方。"
+        },
+        {
+          "id": "c11014",
+          "start": 108.48,
+          "end": 117.26,
+          "sp": "H",
+          "en": "Not to say that that isn't relevant in other domains, but I think it's really very real at Yale, within schools and across.",
+          "zh": "这并不是说它在其他领域不重要，但我觉得在耶鲁，无论学院内部还是学院之间，这一点都非常真实。"
+        },
+        {
+          "id": "c11015",
+          "start": 117.26,
+          "end": 128.4,
+          "sp": "H",
+          "en": "So I get excited about the kind of, like, inherent perspective-taking on your own discipline and that of others when I'm talking to people from other disciplines.",
+          "zh": "所以，当我和其他学科的人交谈时，那种自然而然地换位审视自己学科和他人学科的过程，会让我很兴奋。"
+        },
+        {
+          "id": "c11016",
+          "start": 128.4,
+          "end": 129.58,
+          "sp": "H",
+          "en": "And I appreciate that.",
+          "zh": "我很珍惜这一点。"
+        },
+        {
+          "id": "c11017",
+          "start": 129.58,
+          "end": 138.26,
+          "sp": "H",
+          "en": "It forces my thinking and discovery and articulation of what I think I know, and even what knowing actually even is.",
+          "zh": "它迫使我去思考、去发现、去说清楚：我以为自己知道什么，甚至“知道”究竟是什么。"
+        },
+        {
+          "id": "c11018",
+          "start": 138.26,
+          "end": 139.46,
+          "sp": "J",
+          "en": "Yeah, yeah.",
+          "zh": "对，对。"
+        },
+        {
+          "id": "c11019",
+          "start": 139.46,
+          "end": 145.64,
+          "sp": "H",
+          "en": "This thing that you're mentioning about the kind of predictability, like wanting to know the answer —",
+          "zh": "你刚才提到的那种可预测性，就是想要知道答案——"
+        },
+        {
+          "id": "c11020",
+          "start": 145.64,
+          "end": 149.94,
+          "sp": "H",
+          "en": "I have a couple more questions for you, if you still have — if you still have comments.",
+          "zh": "我还有几个问题想问你，如果你还有——还有想说的话。"
+        },
+        {
+          "id": "c11021",
+          "start": 149.94,
+          "end": 161.19,
+          "sp": "H",
+          "en": "Well, so it seems to me like we're in a world, or a time, or a phase, where people are really interested in knowing the answer.",
+          "zh": "在我看来，我们正处在这样一个世界、一个时代、或者说一个阶段：人们非常想知道答案。"
+        },
+        {
+          "id": "c11022",
+          "start": 161.19,
+          "end": 172.48,
+          "sp": "H",
+          "en": "And I don't know if I'm making that up, but I've been around Yale for long enough that it feels like there's some kind of difference — but it feels like, to me, it's not about Yale. It's about the world.",
+          "zh": "我不知道是不是我自己想象出来的，但我在耶鲁待得够久了，感觉确实有某种变化——不过在我看来，这和耶鲁无关，这关乎整个世界。"
+        },
+        {
+          "id": "c11023",
+          "start": 172.48,
+          "end": 187.48,
+          "sp": "H",
+          "en": "With what's happening with, I think, a very positive focus on STEM education, and a little bit less of a direction of yearning for liberal arts — a broader view on what it means to learn, and to be, and to become.",
+          "zh": "一方面是我认为非常积极的、对理工科（STEM）教育的重视；另一方面，对博雅教育的向往少了一些——也就是对“学习、存在与成长”意味着什么的更宽广的视角。"
+        },
+        {
+          "id": "c11024",
+          "start": 187.48,
+          "end": 209.47,
+          "sp": "H",
+          "en": "Um, and so, you know, the way that I experience that in my classrooms — uh, advisory classrooms and, uh, Yale classrooms that are really classically about teaching — is about willingness and exposure and yearning for wrestling with hard issues that may or may not actually have a kind of solution forthcoming.",
+          "zh": "我在自己的课堂上——包括咨询类课堂，以及那些非常经典意义上的耶鲁教学课堂——体验到的是：愿意不愿意、有没有接触过、是否渴望与难题搏斗，而这些难题未必会有现成的答案。"
+        },
+        {
+          "id": "c11025",
+          "start": 209.47,
+          "end": 215.54,
+          "sp": "H",
+          "en": "Do you recognize this dilemma in what you see, and how you see learning and teaching?",
+          "zh": "在你所看到的、以及你看待学习与教学的方式中，你是否也认出了这种困境？"
+        },
+        {
+          "id": "c11026",
+          "start": 215.54,
+          "end": 216.54,
+          "sp": "H",
+          "en": "Can you comment?",
+          "zh": "你能谈谈吗？"
+        },
+        {
+          "id": "c11027",
+          "start": 216.54,
+          "end": 217.49,
+          "sp": "J",
+          "en": "Yeah, I do.",
+          "zh": "是的，我认得出来。"
+        },
+        {
+          "id": "c11028",
+          "start": 217.49,
+          "end": 228.73,
+          "sp": "J",
+          "en": "I definitely see that there's a greater intensity of the wanting an answer, and that that plays out in different ways.",
+          "zh": "我确实看到，人们想要答案的心情更强烈了，而且这会以不同的方式表现出来。"
+        },
+        {
+          "id": "c11029",
+          "start": 228.73,
+          "end": 244.07,
+          "sp": "J",
+          "en": "It might be wanting to get out of the messy conversation and distill it to, like: what are the top five — what are the five actions, or what are the five things that, you know — kind of lists and formula and recipes for how to do things.",
+          "zh": "可能是想尽快结束一场混乱的讨论，把它提炼成：前五条是什么——要采取的五个行动是什么，或者要记住的五件事是什么——也就是清单、公式、做事的配方。"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "short": "第12段",
+      "name": "留在搏斗区",
+      "part": "c12",
+      "orig": "40:47–44:02",
+      "src": [
+        2446.77,
+        2642.33
+      ],
+      "title": {
+        "zh": "第 12 段 · 留在“搏斗区”（原节目 40:47–44:02）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "与其急着给出“五条清单”，不如让人留在搏斗区——那里在长肌肉、在探索；反思是 Jenny 最爱的教学工具之一，也要把“与模糊相处”明确成一种技能；职业轨迹的不确定也在增加。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 195.56,
+      "sentences": [
+        {
+          "id": "c12001",
+          "start": 0.0,
+          "end": 18.85,
+          "sp": "J",
+          "en": "But I think when you can keep people in the wrestling space, I actually think that's where there's some predictable magic — or reliable magic, I think you — because, because you're not — I used to have a colleague where",
+          "zh": "但我觉得，当你能让人们待在“搏斗区”里时，那里其实恰恰有某种可预测的魔法——或者说可靠的魔法，我觉得你——因为你不是——我以前有一位同事，"
+        },
+        {
+          "id": "c12002",
+          "start": 18.85,
+          "end": 28.74,
+          "sp": "J",
+          "en": "it was really hard to, like, bring resolution to our conversations, like when we were collaborating on something, but we stayed in the plane of ideas.",
+          "zh": "和她的对话总是很难有结论，比如我们合作做某件事时，我们一直停留在观念的层面。"
+        },
+        {
+          "id": "c12003",
+          "start": 28.74,
+          "end": 35.98,
+          "sp": "J",
+          "en": "And it was — if I could let go of my telic self and be like, \"Okay, we're just gonna keep exploring.\"",
+          "zh": "而如果我能放下那个凡事追求目标的自己，对自己说：“好吧，我们就继续探索。”"
+        },
+        {
+          "id": "c12004",
+          "start": 35.98,
+          "end": 46.48,
+          "sp": "J",
+          "en": "And she was so good at bringing up, like, a new angle on the thing we were talking about, and often that made me, like, totally change what I might have thought I was gonna go do then.",
+          "zh": "她特别擅长对我们讨论的事情提出新的角度，这常常让我彻底改变原本打算去做的事。"
+        },
+        {
+          "id": "c12005",
+          "start": 46.48,
+          "end": 53.15,
+          "sp": "J",
+          "en": "And so just — I think coming back to this example of, like: what — how do we wrestle with hard questions?",
+          "zh": "所以——回到这个例子：我们该怎样与难题搏斗？"
+        },
+        {
+          "id": "c12006",
+          "start": 53.15,
+          "end": 60.72,
+          "sp": "J",
+          "en": "The wrestling is, like, where you're building your muscles, and where you're kind of exploring the corners, and where you're being open to something happening.",
+          "zh": "搏斗，就是你在长肌肉的地方，是你在探索各个角落的地方，是你对可能发生的事情保持开放的地方。"
+        },
+        {
+          "id": "c12007",
+          "start": 60.72,
+          "end": 63.92,
+          "sp": "J",
+          "en": "And if we — like, what does it mean if we stop wrestling?",
+          "zh": "而如果我们——比如，停止搏斗意味着什么？"
+        },
+        {
+          "id": "c12008",
+          "start": 63.92,
+          "end": 73.64,
+          "sp": "J",
+          "en": "I think that's another way to look at it: do we, like, too quickly come to conclusions, or we ignore things, and then solutionize in a way",
+          "zh": "我觉得这是另一个角度：我们是不是太快下结论，或者忽略一些东西，然后急着拿出解决方案，而这种方案"
+        },
+        {
+          "id": "c12009",
+          "start": 73.64,
+          "end": 81.68,
+          "sp": "J",
+          "en": "that's just really gonna be insufficient, or it leaves people out, or is gonna fail and leave us in the same — we have to start all over.",
+          "zh": "根本不够用，或者把一些人排除在外，或者注定失败，让我们回到原点——不得不从头再来。"
+        },
+        {
+          "id": "c12010",
+          "start": 81.68,
+          "end": 92.82,
+          "sp": "J",
+          "en": "So I think there's a lot of value in that. And how we — I think that's hard to integrate into classes, into classrooms, because, you know, classes",
+          "zh": "所以我认为这里面有很大的价值。而我们怎样——我觉得这很难融入课程、融入课堂，因为课程"
+        },
+        {
+          "id": "c12011",
+          "start": 92.82,
+          "end": 107.23,
+          "sp": "J",
+          "en": "have a beginning, middle and an end, and there's often an evaluation of, like, how the student performed. And so how do you make it okay to not know? And reflection is one of my favorite teaching tools, and",
+          "zh": "有开头、中间和结尾，而且往往要评价学生表现得如何。那么，你要怎样让“不知道”变得可以接受？反思是我最喜欢的教学工具之一，还有"
+        },
+        {
+          "id": "c12012",
+          "start": 107.23,
+          "end": 116.21,
+          "sp": "J",
+          "en": "avoiding resolution — where you don't need to have resolution — but also kind of naming those as skills too, right?",
+          "zh": "不急于下结论——在不需要结论的地方——同时也要把这些明确地称为技能，对吧？"
+        },
+        {
+          "id": "c12013",
+          "start": 116.21,
+          "end": 129.24,
+          "sp": "H",
+          "en": "Right — reflection, navigating ambiguity as a skill. It feels so relevant for our times, where maybe we can't resolve them with a problem-solution kind of mindset.",
+          "zh": "对——反思、在模糊中前行，作为一种技能。这和我们这个时代太相关了：这个时代的问题，也许没法用“问题—解决方案”的思维来解决。"
+        },
+        {
+          "id": "c12014",
+          "start": 129.24,
+          "end": 140.23,
+          "sp": "J",
+          "en": "Right. And Heidi, maybe part of this trend that we're seeing is partly a reaction to the world, where it's not just that there are bad, uncertain things that happen,",
+          "zh": "对。海蒂，也许我们看到的这种趋势，部分是对这个世界的一种反应：不只是会发生一些糟糕的、不确定的事，"
+        },
+        {
+          "id": "c12015",
+          "start": 140.23,
+          "end": 155.15,
+          "sp": "J",
+          "en": "but even some of the things like — people don't stay in the same careers for — like, you don't go to school and then start a job and then stay there for 40, 50 years. Just don't. So there's just much more uncertainty.",
+          "zh": "就连一些很平常的事也变了——人们不会一直待在同一个职业里——你不会上完学找份工作，然后一干就是四五十年。不会了。所以不确定性大多了。"
+        },
+        {
+          "id": "c12016",
+          "start": 155.15,
+          "end": 167.7,
+          "sp": "H",
+          "en": "There's more uncertainty about career trajectories, and more responsibility for the students, or for the, you know, professional, in managing their own career, which may itself have an unpredicted trajectory.",
+          "zh": "职业轨迹的不确定性更大了，学生、或者说职场人士，要为管理自己的职业承担更多责任，而这条职业道路本身的走向也可能无法预料。"
+        },
+        {
+          "id": "c12017",
+          "start": 167.7,
+          "end": 175.98,
+          "sp": "H",
+          "en": "And certainly our ideas of, like, you know, stay in one company for 40 years — it's not something that you can bank on anymore.",
+          "zh": "我们那种“在一家公司干四十年”的想法，肯定已经不能指望了。"
+        },
+        {
+          "id": "c12018",
+          "start": 175.98,
+          "end": 184.14,
+          "sp": "H",
+          "en": "And I'm not sure how much recent generations have been able to bank on that, but we sure love that idea — like, you know, kind of, hope reigns eternal.",
+          "zh": "我也不确定最近几代人到底有多少能指望得上，但我们确实很喜欢这个想法——有点“希望永存”的意思。"
+        },
+        {
+          "id": "c12019",
+          "start": 184.14,
+          "end": 195.56,
+          "sp": "H",
+          "en": "So people don't stay in the same company; they don't even stay in the same discipline or function. And so, you know, a broader kind of capacity is appropriate.",
+          "zh": "所以，人们不会一直待在同一家公司，甚至不会一直待在同一个学科或职能里。因此，培养更宽广的能力是恰当的。"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "short": "第13段",
+      "name": "光与影",
+      "part": "c13",
+      "orig": "44:02–47:51",
+      "src": [
+        2642.33,
+        2870.75
+      ],
+      "title": {
+        "zh": "第 13 段 · 法学院与管理学院：学科的光与影（原节目 44:02–47:51）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "Heidi 的实践课要带耶鲁管理学院与法学院的学生一起集训：一边习惯“界定问题”、辩论争讼，一边习惯“解决问题”、套用答案——学科的卓越用过了头，就成了阴影。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 228.42,
+      "sentences": [
+        {
+          "id": "c13001",
+          "start": 0.0,
+          "end": 1.25,
+          "sp": "H",
+          "en": "Yeah. Well, so I have a dilemma",
+          "zh": "是的。那么，我有一个困境，"
+        },
+        {
+          "id": "c13002",
+          "start": 1.25,
+          "end": 5.83,
+          "sp": "H",
+          "en": "I would like to share with you, in addition to the one that I just shared with you about kind of wrestling. Maybe it's not a dilemma.",
+          "zh": "想和你分享，这是在我刚才说的“搏斗”之外的另一个。也许它算不上困境。"
+        },
+        {
+          "id": "c13003",
+          "start": 5.83,
+          "end": 17.16,
+          "sp": "H",
+          "en": "Maybe it's just something that's happening. So, you know, I teach this intense course in interpersonal and group dynamics, some of which is kind of information-based — of course, any course has information in it,",
+          "zh": "也许只是正在发生的一件事。我教一门强度很大的课，讲人际与群体动力学，其中一部分是以知识信息为主的——当然，任何课程都有信息，"
+        },
+        {
+          "id": "c13004",
+          "start": 17.16,
+          "end": 27.43,
+          "sp": "H",
+          "en": "but, you know, in the same way as lots of courses, the energy is not about the information. We all have so much access to information right now — that has been a big change of our times, that we all have access to information.",
+          "zh": "但就像很多课程一样，课堂的能量并不在信息上。如今我们都能接触到大量信息——人人都能获取信息，这是我们这个时代的一大变化。"
+        },
+        {
+          "id": "c13005",
+          "start": 27.43,
+          "end": 43.33,
+          "sp": "H",
+          "en": "So information transfer is not my primary focus. You know, kind of discovery, collisions, experimentation, embodying, you know, kind of enacted wisdom around our ability to actually create an experience of our interpersonal",
+          "zh": "所以传递信息不是我的首要关注点。我关注的是发现、碰撞、实验、具身化——一种付诸行动的智慧，关乎我们能否真正创造出一种体验，去感受我们在人际"
+        },
+        {
+          "id": "c13006",
+          "start": 43.33,
+          "end": 54.33,
+          "sp": "H",
+          "en": "dynamics in groups, and even with kind of single others, or even with ourselves — is the focus. But we need to learn that through experience, primarily. So if someone says, like, \"Be kind,\" or \"Listen well,\"",
+          "zh": "层面的群体动力，甚至是与某一个人、乃至与自己之间的动力——这才是重点。但这些主要得通过经历来学。所以，如果有人说“要善良”或者“好好倾听”，"
+        },
+        {
+          "id": "c13007",
+          "start": 54.33,
+          "end": 63.92,
+          "sp": "H",
+          "en": "that's not sufficient instruction to be able to actually get that out of your body, mind and being in an appropriate, you know, kind of mode for the situation, without significant practice.",
+          "zh": "这样的指令是不够的——没有大量练习，你根本无法让自己的身体、头脑和整个人，在具体情境下以恰当的方式做出来。"
+        },
+        {
+          "id": "c13008",
+          "start": 63.92,
+          "end": 65.98,
+          "sp": "H",
+          "en": "And so I teach a practicum course.",
+          "zh": "我教的是一门实践课。"
+        },
+        {
+          "id": "c13009",
+          "start": 65.98,
+          "end": 72.86,
+          "sp": "H",
+          "en": "And this week, in the versions of the course, I'm joined with Yale School of Management and Yale Law School.",
+          "zh": "这周，这门课的两个版本——耶鲁管理学院和耶鲁法学院的——要合在一起。"
+        },
+        {
+          "id": "c13010",
+          "start": 72.86,
+          "end": 79.72,
+          "sp": "H",
+          "en": "And so I'm taking groups from the two sections that I have on retreat together.",
+          "zh": "我要带着这两个班的小组一起去参加集训（retreat）。"
+        },
+        {
+          "id": "c13011",
+          "start": 79.72,
+          "end": 87.2,
+          "sp": "H",
+          "en": "And the way that this gets loaded up is with lots of hard stretch exercises, which do not have immediate answers.",
+          "zh": "这次集训安排了大量高难度的拓展练习，它们都没有现成的答案。"
+        },
+        {
+          "id": "c13012",
+          "start": 87.2,
+          "end": 95.54,
+          "sp": "H",
+          "en": "And so they come on to retreat — they arrive on retreat — with these kind of crescendo exercises that kind of force them to tolerate ambiguity.",
+          "zh": "所以他们来到集训时，会面对这些层层递进的练习，迫使他们去忍受模糊。"
+        },
+        {
+          "id": "c13013",
+          "start": 95.54,
+          "end": 100.21,
+          "sp": "H",
+          "en": "It takes us weeks to be able to get here without students, you know, kind of blowing out and losing their minds.",
+          "zh": "我们要花好几周才能走到这一步，而不让学生崩溃、抓狂。"
+        },
+        {
+          "id": "c13014",
+          "start": 100.21,
+          "end": 103.11,
+          "sp": "H",
+          "en": "But it's very — it's a reliable magic.",
+          "zh": "但这非常——这是一种可靠的魔法。"
+        },
+        {
+          "id": "c13015",
+          "start": 103.11,
+          "end": 105.7,
+          "sp": "H",
+          "en": "I love that term that you just named, that you just named.",
+          "zh": "我很喜欢你刚刚说出的这个词。"
+        },
+        {
+          "id": "c13016",
+          "start": 105.7,
+          "end": 114.44,
+          "sp": "H",
+          "en": "It's a reliable magic to be able to tolerate the ambiguity of not having the answers, and still find it maybe increasingly interesting.",
+          "zh": "能够忍受没有答案的模糊，而且也许还觉得它越来越有意思——这就是一种可靠的魔法。"
+        },
+        {
+          "id": "c13017",
+          "start": 114.44,
+          "end": 120.24,
+          "sp": "H",
+          "en": "So we're about to have a shared experience across these two schools of going on retreat together.",
+          "zh": "所以，这两个学院的学生马上就要一起去集训，共享一段经历。"
+        },
+        {
+          "id": "c13018",
+          "start": 120.24,
+          "end": 124.16,
+          "sp": "H",
+          "en": "They won't be, like, in labs together; they will be doing their kind of primary group work.",
+          "zh": "他们不会混在一起做小组，而是各自做主要的小组作业。"
+        },
+        {
+          "id": "c13019",
+          "start": 124.16,
+          "end": 128.32,
+          "sp": "H",
+          "en": "They will keep their work, but they'll have meals together.",
+          "zh": "他们各做各的，但会一起吃饭。"
+        },
+        {
+          "id": "c13020",
+          "start": 128.32,
+          "end": 130.67,
+          "sp": "H",
+          "en": "And some of the classes will be together.",
+          "zh": "有些课也会一起上。"
+        },
+        {
+          "id": "c13021",
+          "start": 130.67,
+          "end": 135.22,
+          "sp": "H",
+          "en": "And so they'll have opportunities to kind of see each other at work and get to know each other.",
+          "zh": "这样他们就有机会看到彼此怎么工作，并且互相认识。"
+        },
+        {
+          "id": "c13022",
+          "start": 135.22,
+          "end": 144.08,
+          "sp": "H",
+          "en": "Now, I think of the law school as a problem-framing degree, and I think of the management school as a problem-solving degree, to kind of vastly oversimplify it.",
+          "zh": "我把法学院看作“界定问题”的学位，把管理学院看作“解决问题”的学位——这当然是极度简化了。"
+        },
+        {
+          "id": "c13023",
+          "start": 144.08,
+          "end": 148.54,
+          "sp": "H",
+          "en": "But here's some of the interdisciplinary interaction.",
+          "zh": "不过，跨学科的互动就在这里发生。"
+        },
+        {
+          "id": "c13024",
+          "start": 148.54,
+          "end": 164.64,
+          "sp": "H",
+          "en": "And so part of what we get — and this is my question for you, finally — is this kind of inheriting, or sometimes overusing, the context, which is often kind of a stereotypical context, from their schools.",
+          "zh": "而我们会遇到的一部分情况——这也终于引出我要问你的问题——是学生继承、有时甚至过度使用了来自各自学院的语境，而这种语境往往带点刻板印象。"
+        },
+        {
+          "id": "c13025",
+          "start": 164.64,
+          "end": 176.64,
+          "sp": "H",
+          "en": "And so the problem framers from the law school, if they get stuck in conventional ways that don't help our interpersonal group dynamics, they kind of litigate and debate — highly rigorous forms of excellence,",
+          "zh": "于是，法学院那些“界定问题”的人，如果陷入对人际群体动力没有帮助的惯常方式，就会去辩论、去争讼——这是非常严谨的卓越形式，"
+        },
+        {
+          "id": "c13026",
+          "start": 176.64,
+          "end": 181.38,
+          "sp": "H",
+          "en": "not to be, like, you know, pooh-pooh it, but not always helpful when you're trying to connect with people.",
+          "zh": "我不是要贬低它，但当你想和人建立连接时，它并不总有帮助。"
+        },
+        {
+          "id": "c13027",
+          "start": 181.38,
+          "end": 190.05,
+          "sp": "H",
+          "en": "Yeah. And the problem solvers tend to overuse transactional methodologies that are kind of, like, about finding the answer and applying.",
+          "zh": "是的。而那些“解决问题”的人，往往会过度使用交易式的方法，就是找到答案、然后套用。"
+        },
+        {
+          "id": "c13028",
+          "start": 190.05,
+          "end": 199.12,
+          "sp": "H",
+          "en": "Again, a powerhouse skill set, but sometimes overutilized if we're trying to connect with people — and instead of working with them, we're problem solving.",
+          "zh": "同样，这是一套非常强大的技能，但如果我们想和人建立连接，它有时会被用过了头——我们不是在和对方一起努力，而是在“解决问题”。"
+        },
+        {
+          "id": "c13029",
+          "start": 199.12,
+          "end": 214.32,
+          "sp": "H",
+          "en": "And so what I'm curious about from you is: how much do you see, and how much do you pull out, some of the strengths and underbelly of some of the disciplines in thinking about teaching and learning?",
+          "zh": "所以我想请教你：在思考教与学时，你在多大程度上看到、并且发掘出各个学科的长处和软肋？"
+        },
+        {
+          "id": "c13030",
+          "start": 214.32,
+          "end": 216.82,
+          "sp": "H",
+          "en": "Because it feels to me like they both have shadow and light.",
+          "zh": "因为在我看来，它们都既有光明，也有阴影。"
+        },
+        {
+          "id": "c13031",
+          "start": 216.82,
+          "end": 222.84,
+          "sp": "H",
+          "en": "Excellence defined and overused becomes a kind of shadow, and kind of an underbelly.",
+          "zh": "被定义了的卓越一旦被过度使用，就会变成一种阴影，一种软肋。"
+        },
+        {
+          "id": "c13032",
+          "start": 222.84,
+          "end": 224.19,
+          "sp": "H",
+          "en": "So — long question.",
+          "zh": "嗯——问题有点长。"
+        },
+        {
+          "id": "c13033",
+          "start": 224.19,
+          "end": 228.42,
+          "sp": "H",
+          "en": "I hope that makes sense to you, but I'm excited to hear what you have to say.",
+          "zh": "希望你能听明白，我很期待听听你的看法。"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "short": "第14段",
+      "name": "命名与驯服",
+      "part": "c14",
+      "orig": "47:51–52:17",
+      "src": [
+        2870.75,
+        3137.31
+      ],
+      "title": {
+        "zh": "第 14 段 · 命名它、驯服它：让教学中心“不再必要”（原节目 47:51–52:17）",
+        "en": ""
+      },
+      "summary": {
+        "zh": "说出学科惯例才能驯服它；有觉察才有选择；把个人放回情境之中。Jenny 说，每个教学中心最大的梦想，是让自己不再必要，让每位师生都成为教育的主人。",
+        "en": ""
+      },
+      "start": 0,
+      "end": 266.56,
+      "sentences": [
+        {
+          "id": "c14001",
+          "start": 0.0,
+          "end": 1.19,
+          "sp": "J",
+          "en": "Let me dive in.",
+          "zh": "我直接说吧。"
+        },
+        {
+          "id": "c14002",
+          "start": 1.19,
+          "end": 4.21,
+          "sp": "J",
+          "en": "And if I'm answering something that you didn't ask, you can redirect.",
+          "zh": "如果我答非所问，你可以把我拉回来。"
+        },
+        {
+          "id": "c14003",
+          "start": 4.21,
+          "end": 14.45,
+          "sp": "J",
+          "en": "But I think it's very, very useful to help people name the disciplinary conventions that they are learning, because they do become routine.",
+          "zh": "我认为，帮助人们说出自己正在学习的学科惯例，是非常非常有用的，因为这些惯例确实会变成习惯。"
+        },
+        {
+          "id": "c14004",
+          "start": 14.45,
+          "end": 20.16,
+          "sp": "J",
+          "en": "They do become your go-tos — and helping people understand.",
+          "zh": "它们会变成你的“默认选项”——所以要帮助人们理解这一点。"
+        },
+        {
+          "id": "c14005",
+          "start": 20.16,
+          "end": 29.2,
+          "sp": "J",
+          "en": "I think if you name it, you can also be able to tame it, or set it aside, or say, \"Oh, I'm activating — like, I see that I'm doing this again.",
+          "zh": "我觉得，如果你能说出它的名字，你也就能驯服它，或者把它放到一边，或者对自己说：“哦，我又启动了——我看到自己又在这么做了。"
+        },
+        {
+          "id": "c14006",
+          "start": 29.2,
+          "end": 35.4,
+          "sp": "J",
+          "en": "And if I think about what we're collectively trying to do, this might not be our best — like, the best thing I can bring right now.\"",
+          "zh": "想想我们大家一起要做成的事，这可能不是最好的——不是我此刻能拿出来的最好的东西。”"
+        },
+        {
+          "id": "c14007",
+          "start": 35.4,
+          "end": 46.11,
+          "sp": "J",
+          "en": "So the naming it, I think, might be — I think is incredibly useful, because it also helps you see a little bit, like: what else is going on?",
+          "zh": "所以，我认为“说出名字”非常有用，因为它还能帮你看到更多一点：还有什么别的事情在发生？"
+        },
+        {
+          "id": "c14008",
+          "start": 46.11,
+          "end": 49.32,
+          "sp": "J",
+          "en": "And I've got these tools; what other tools are here?",
+          "zh": "我手上有这些工具，这里还有什么别的工具？"
+        },
+        {
+          "id": "c14009",
+          "start": 49.32,
+          "end": 52.31,
+          "sp": "J",
+          "en": "And maybe I put these aside and look for some other things.",
+          "zh": "也许我可以把这些先放下，找找别的东西。"
+        },
+        {
+          "id": "c14010",
+          "start": 52.31,
+          "end": 57.51,
+          "sp": "J",
+          "en": "And that might create some openness to what's being brought in other ways.",
+          "zh": "这也许会让人对别人以其他方式带来的东西，多一些开放。"
+        },
+        {
+          "id": "c14011",
+          "start": 57.51,
+          "end": 58.11,
+          "sp": "J",
+          "en": "Does that help?",
+          "zh": "这样回答有帮助吗？"
+        },
+        {
+          "id": "c14012",
+          "start": 58.11,
+          "end": 59.08,
+          "sp": "H",
+          "en": "I love that answer.",
+          "zh": "我太喜欢这个回答了。"
+        },
+        {
+          "id": "c14013",
+          "start": 59.08,
+          "end": 60.69,
+          "sp": "H",
+          "en": "Yeah, no, that's so wonderful.",
+          "zh": "是的，真的太好了。"
+        },
+        {
+          "id": "c14014",
+          "start": 60.69,
+          "end": 65.12,
+          "sp": "H",
+          "en": "You've got to name it, because naming gives us the awareness to then have choice.",
+          "zh": "你得说出它的名字，因为命名带给我们觉察，有了觉察才有选择。"
+        },
+        {
+          "id": "c14015",
+          "start": 65.12,
+          "end": 67.68,
+          "sp": "H",
+          "en": "It's hard to have choice without awareness.",
+          "zh": "没有觉察，就很难有选择。"
+        },
+        {
+          "id": "c14016",
+          "start": 67.68,
+          "end": 72.78,
+          "sp": "H",
+          "en": "Hard to have awareness, in some ways, without naming — at least to yourself, in reflective modes.",
+          "zh": "而在某种程度上，不命名也很难有觉察——至少要在反思时对自己说出来。"
+        },
+        {
+          "id": "c14017",
+          "start": 72.78,
+          "end": 73.36,
+          "sp": "J",
+          "en": "Right, right.",
+          "zh": "对，对。"
+        },
+        {
+          "id": "c14018",
+          "start": 73.36,
+          "end": 83.18,
+          "sp": "J",
+          "en": "And there's a version of this where people even — maybe you have done even some version of this exercise, where you kind of reflect on your own group dynamic behaviors,",
+          "zh": "这其实还有一个版本——也许你也做过类似的练习：让人们反思自己在群体中的行为，"
+        },
+        {
+          "id": "c14019",
+          "start": 83.18,
+          "end": 91.32,
+          "sp": "J",
+          "en": "just at the very human level of: \"I tend to be a storyteller, I tend to — I tend to shut down,\" or, like, constructive and deconstructive things.",
+          "zh": "就在最朴素的人性层面上，比如“我倾向于讲故事”“我容易——我容易沉默、退缩”，也就是那些有建设性和有破坏性的行为。"
+        },
+        {
+          "id": "c14020",
+          "start": 91.32,
+          "end": 94.98,
+          "sp": "J",
+          "en": "And then if you have people name the ways they help the group, and",
+          "zh": "然后，如果让大家说出自己是怎样帮助团队的，"
+        },
+        {
+          "id": "c14021",
+          "start": 94.98,
+          "end": 105.76,
+          "sp": "J",
+          "en": "name the ways they might tend to not help the group, this can give you tools to, like, get unstuck and move forward. So this is a disciplinary version of that approach.",
+          "zh": "再说出自己可能会怎样妨碍团队，这就能给你一些工具，让你摆脱困境、继续前进。所以，这是那种方法的“学科版”。"
+        },
+        {
+          "id": "c14022",
+          "start": 105.76,
+          "end": 112.34,
+          "sp": "H",
+          "en": "I love that. And so we're gonna be doing some of that in this retreat this weekend, about kind of what roles you tend to take up.",
+          "zh": "我太喜欢了。这个周末的集训里，我们就会做一些这样的练习：看看你通常会承担哪些角色。"
+        },
+        {
+          "id": "c14023",
+          "start": 112.34,
+          "end": 119.38,
+          "sp": "H",
+          "en": "The layer that I'll add, and what we can do on retreat at this kind of, like, you know, graduate level of advanced place in the course —",
+          "zh": "我会再加一层——这也是我们在集训时、在课程进入这种研究生阶段的高级部分时能做的——"
+        },
+        {
+          "id": "c14024",
+          "start": 119.38,
+          "end": 127.54,
+          "sp": "H",
+          "en": "because we're coming towards the end of the course, but it takes a long time to get ready to actually do this level of inquiry, really, especially collaborative inquiry —",
+          "zh": "因为课程快要结束了，而要真正做好准备、进行这种深度的探究，尤其是合作式的探究，需要很长时间——"
+        },
+        {
+          "id": "c14025",
+          "start": 127.54,
+          "end": 130.47,
+          "sp": "H",
+          "en": "is: what are the dynamics of the group?",
+          "zh": "那就是：这个群体的动力是什么？"
+        },
+        {
+          "id": "c14026",
+          "start": 130.47,
+          "end": 141.64,
+          "sp": "H",
+          "en": "Which, you know, kind of the subtext of which you've actually been a part in creating, that actually have you take up the roles that you're taking up. And so we're really putting the individual in context.",
+          "zh": "也就是那些你自己其实也参与塑造了的潜台词，正是它们让你承担起了你所承担的角色。所以，我们是在真正把个人放进情境之中。"
+        },
+        {
+          "id": "c14027",
+          "start": 141.64,
+          "end": 148.74,
+          "sp": "H",
+          "en": "So it's a person-in-context kind of way of looking at our experience together. And so: what does my behavior have to do with our behavior?",
+          "zh": "这是一种“情境中的人”的视角，来看待我们共同的经历：我的行为和我们的行为有什么关系？"
+        },
+        {
+          "id": "c14028",
+          "start": 148.74,
+          "end": 151.62,
+          "sp": "H",
+          "en": "And what does our behavior have to do with my behavior?",
+          "zh": "我们的行为又和我的行为有什么关系？"
+        },
+        {
+          "id": "c14029",
+          "start": 151.62,
+          "end": 164.57,
+          "sp": "H",
+          "en": "And so it's a fundamental assertion that we live in human context, and human context impacts us, and we impact it — something which I think we're actually losing touch with in our very kind of",
+          "zh": "这背后有一个根本的主张：我们生活在人的情境之中，人的情境影响着我们，我们也影响着它——而我觉得，我们其实正在和这一点失去联系，因为我们对学习如何发生，"
+        },
+        {
+          "id": "c14030",
+          "start": 164.57,
+          "end": 179.69,
+          "sp": "H",
+          "en": "individualized idea of how learning happens. And so I try to put us a little bit more back in context, and then name our chances and choices to be able to have some agency about what we're creating together.",
+          "zh": "有一种非常个体化的理解。所以我努力让我们重新回到情境里多一点，再说出我们拥有的机会和选择，好让我们对共同创造的东西有一些主动权。"
+        },
+        {
+          "id": "c14031",
+          "start": 179.69,
+          "end": 195.01,
+          "sp": "J",
+          "en": "Yeah, that sounds really hopeful. Like, that — really, the greatest dream, paradoxically, of every center for teaching and learning is to make itself obsolete, and to help every instructor, every student take ownership of the enterprise of",
+          "zh": "是啊，这听起来很有希望。说真的，每一个教学中心最大的梦想，说来矛盾，就是让自己变得不再必要：帮助每一位教师、每一个学生，主动承担起"
+        },
+        {
+          "id": "c14032",
+          "start": 195.01,
+          "end": 203.43,
+          "sp": "J",
+          "en": "education — really in the enlightening sense of, you know: what are we really trying to do here, and what does that mean for our experiences together?",
+          "zh": "“教育”这项事业——是“启迪”意义上的教育：我们在这里真正想做成什么？这对我们共同的经历又意味着什么？"
+        },
+        {
+          "id": "c14033",
+          "start": 203.43,
+          "end": 219.76,
+          "sp": "J",
+          "en": "Getting to that place, I think, would break down some of the divisions that we see between teaching and research, because really, it's awfully close if you start stripping away some of the things that we built up around teaching over time — and it's asking questions, it's being curious,",
+          "zh": "我认为，走到那一步，会打破我们看到的教学与科研之间的一些隔阂。因为说到底，如果你把这些年来我们围绕教学搭建起来的一些东西剥掉，两者其实非常接近：都是提出问题，都是保持好奇，"
+        },
+        {
+          "id": "c14034",
+          "start": 219.76,
+          "end": 223.14,
+          "sp": "J",
+          "en": "it's finding out new things — new to you, new to everybody.",
+          "zh": "都是发现新的东西——对你来说是新的，对所有人来说也是新的。"
+        },
+        {
+          "id": "c14035",
+          "start": 223.14,
+          "end": 233.84,
+          "sp": "H",
+          "en": "I mean, there's a fork in the road, but I think that I could see an institution like the one you're imagining, and the sooner it comes, the better for everyone involved.",
+          "zh": "我想，这里有一个岔路口，但我能想象出你所设想的那样一所机构，而且它来得越早，对所有相关的人就越好。"
+        },
+        {
+          "id": "c14036",
+          "start": 233.84,
+          "end": 242.48,
+          "sp": "H",
+          "en": "I too am probably not gonna bet on a short number of years, but one possible positive outcome of all the uncertainty in",
+          "zh": "我也不太会押注它在短短几年内实现，但这世上种种不确定性，可能带来的一个积极结果是："
+        },
+        {
+          "id": "c14037",
+          "start": 242.48,
+          "end": 266.56,
+          "sp": "H",
+          "en": "the world is: some of the inflections of the ways societies and groups behave may undermine some of the traditional organizations or institutions that we are so familiar with. So we may see experiments in this way, or there may be some growing trends that move in this direction. I'd love to see that.",
+          "zh": "社会和群体行为方式的一些转折，可能会动摇一些我们非常熟悉的传统组织或机构。所以我们也许会看到这方面的实验，或者出现一些朝这个方向发展的趋势。我很希望看到这一天。"
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "010-e0",
+      "phrase": "walk the talk",
+      "zh": "言行一致：说到做到",
+      "sid": "c01003",
+      "at": {
+        "t": 20.57,
+        "label": "第01段 0:21"
+      },
+      "snippet": "Part of what I want to point out is that I also hold myself accountable to the standard of also walking the talk.",
+      "keys": [
+        "walk the talk 言行一致",
+        "hold oneself accountable 要求自己负责"
+      ],
+      "collocations": [
+        "walk the talk",
+        "hold myself accountable to the standard"
+      ],
+      "context": {
+        "zh": "Heidi 说自己谈“在经历中学习”，也要求自己真的这样做。",
+        "en": ""
+      },
+      "example": {
+        "en": "If we teach shared decision-making, we should walk the talk on ward rounds.",
+        "zh": "如果我们教“共同决策”，查房时就该言行一致。"
+      }
+    },
+    {
+      "id": "010-e1",
+      "phrase": "geek out on",
+      "zh": "对某事钻研得津津有味",
+      "sid": "c04002",
+      "at": {
+        "t": 10.42,
+        "label": "第04段 0:10"
+      },
+      "snippet": "I like to geek out on words.",
+      "keys": [
+        "geek out on 痴迷于、深钻"
+      ],
+      "collocations": [
+        "geek out on words",
+        "geek out over data"
+      ],
+      "context": {
+        "zh": "Jenny 说她喜欢钻研词语，于是去查了 education 的释义。",
+        "en": ""
+      },
+      "example": {
+        "en": "Our team loves to geek out on survival curves.",
+        "zh": "我们组很爱钻研生存曲线。"
+      }
+    },
+    {
+      "id": "010-e2",
+      "phrase": "get down to brass tacks",
+      "zh": "谈正事；讲具体的",
+      "sid": "c04024",
+      "at": {
+        "t": 114.24,
+        "label": "第04段 1:54"
+      },
+      "snippet": "Let's just kind of get, like, a little bit brass tacks about: what is this place at Yale, and how do you think about it?",
+      "keys": [
+        "brass tacks 具体实际的问题"
+      ],
+      "collocations": [
+        "get down to brass tacks",
+        "a little bit brass tacks"
+      ],
+      "context": {
+        "zh": "Heidi 想让 Jenny 具体说说普尔武中心到底做什么。",
+        "en": ""
+      },
+      "example": {
+        "en": "Let's get down to brass tacks: who covers the night shift?",
+        "zh": "说正事吧：夜班谁来上？"
+      }
+    },
+    {
+      "id": "010-e3",
+      "phrase": "help-seeking behavior",
+      "zh": "求助行为",
+      "sid": "c04036",
+      "at": {
+        "t": 205.61,
+        "label": "第04段 3:26"
+      },
+      "snippet": "But we want to encourage help-seeking behavior and not stigmatize.",
+      "keys": [
+        "help-seeking 求助",
+        "stigmatize 污名化"
+      ],
+      "collocations": [
+        "encourage help-seeking behavior",
+        "not stigmatize"
+      ],
+      "context": {
+        "zh": "Jenny 说中心希望鼓励学生求助，而不是让求助带上污名。",
+        "en": ""
+      },
+      "example": {
+        "en": "Residents who show help-seeking behavior early make fewer errors.",
+        "zh": "早一点主动求助的住院医师，出错更少。"
+      }
+    },
+    {
+      "id": "010-e4",
+      "phrase": "the sky didn’t fall",
+      "zh": "天没塌下来：担心的坏事并没发生",
+      "sid": "c07019",
+      "at": {
+        "t": 141.47,
+        "label": "第07段 2:21"
+      },
+      "snippet": "that, that becomes — \"addictive\" might be a little bit of a strong word — but you realize, like, the sky didn't fall.",
+      "keys": [
+        "the sky didn’t fall 结果没那么可怕"
+      ],
+      "collocations": [
+        "you realize the sky didn’t fall",
+        "the sky won’t fall"
+      ],
+      "context": {
+        "zh": "Jenny 说教师试过两分钟的小改变后，发现天并没有塌。",
+        "en": ""
+      },
+      "example": {
+        "en": "We tried a flipped session, and the sky didn’t fall.",
+        "zh": "我们试了一次翻转课堂，天并没有塌下来。"
+      }
+    },
+    {
+      "id": "010-e5",
+      "phrase": "name it to tame it",
+      "zh": "说出来，才能驯服它",
+      "sid": "c14005",
+      "at": {
+        "t": 20.16,
+        "label": "第14段 0:20"
+      },
+      "snippet": "I think if you name it, you can also be able to tame it, or set it aside, or say, \"Oh, I'm activating — like, I see that I'm doing this again.",
+      "keys": [
+        "name 命名",
+        "tame 驯服"
+      ],
+      "collocations": [
+        "name it to tame it",
+        "set it aside"
+      ],
+      "context": {
+        "zh": "Jenny 说帮人们说出学科惯例，才能驯服或放下它。",
+        "en": ""
+      },
+      "example": {
+        "en": "When anxiety shows up before a procedure, name it to tame it.",
+        "zh": "操作前焦虑上来时，先把它说出来，才能把它驯服。"
+      }
+    }
+  ],
+  "ideas": [
+    {
+      "id": "i1",
+      "front": {
+        "zh": "教育不只是“传授知识的体系”，更是“一段启迪人的经历”",
+        "en": "Education as an enlightening experience."
+      },
+      "label": "speaker",
+      "quoteLabel": "Jenny 说：",
+      "quote": {
+        "zh": "But the second definition was \"an enlightening experience.\"",
+        "en": "但第二个释义是“一段启迪人的经历”。"
+      },
+      "at": {
+        "sid": "c04017",
+        "t": 83.57,
+        "label": "第04段 1:24"
+      },
+      "meaning": {
+        "zh": "她不愿把“教”与“学”拆成两个词，于是查了 education：第一个释义正式而有距离感，第二个释义才是她想要的。这也呼应了节目名《在经历中学习》：教学的本质，是为一群人创造一段共同的经历。",
+        "en": ""
+      },
+      "example": {
+        "zh": "设计一次带教时，先写下“这次我希望学生经历什么”，再写“我要讲哪些内容”。",
+        "en": ""
+      }
+    },
+    {
+      "id": "i2",
+      "front": {
+        "zh": "学习中的挣扎是常态，求助不是失败",
+        "en": "Normalize the struggle; destigmatize help-seeking."
+      },
+      "label": "speaker",
+      "quoteLabel": "Jenny 说：",
+      "quote": {
+        "zh": "This doesn't mean you don't belong here.",
+        "en": "这并不意味着你不属于这里。"
+      },
+      "at": {
+        "sid": "c04040",
+        "t": 235.78,
+        "label": "第04段 3:56"
+      },
+      "meaning": {
+        "zh": "普尔武中心把学习支持和教学支持放在同一个屋檐下：对学生说“这本来就在预料之中”，并聘请数百名学生做同伴支持。认知科学的“合意的困难”支持“吃力有价值”，但前提是有支持。",
+        "en": ""
+      },
+      "example": {
+        "zh": "开课第一周就告诉学生：卡住很正常，下面是三种求助渠道（答疑时间、同伴、助教）。",
+        "en": ""
+      }
+    },
+    {
+      "id": "i3",
+      "front": {
+        "zh": "为“惊奇”留出空间：一段体验可以只有两分钟",
+        "en": "Leave room for wonder — an experience can be two minutes."
+      },
+      "label": "analysis",
+      "quoteLabel": "Jenny 说：",
+      "quote": {
+        "zh": "But just leaving room for wonder to happen, and noticing when it does happen —",
+        "en": "但就是要为惊奇的发生留出空间，并且在它发生时留意到它——"
+      },
+      "at": {
+        "sid": "c08016",
+        "t": 87.69,
+        "label": "第08段 1:28"
+      },
+      "meaning": {
+        "zh": "开放式问题、与自己相关的内容、人与人的连接、动手做的实验，都可能触发“哇，我懂了”。她建议从极小的改变开始：两分钟安静书写、和邻座讨论、现场投票——“天并没有塌下来”。课程分析：这类小改变成本低、可逆，适合先在一节课里试。",
+        "en": ""
+      },
+      "example": {
+        "zh": "下次讲课前留两分钟，请大家写下“今天最让你意外的一点”，课后看看收集到什么。",
+        "en": ""
+      }
+    }
+  ],
+  "labels": {
+    "speaker": {
+      "zh": "嘉宾原意",
+      "en": "Speaker’s view"
+    },
+    "analysis": {
+      "zh": "课程分析",
+      "en": "Our analysis"
+    },
+    "open": {
+      "zh": "尚无共识",
+      "en": "No consensus"
+    }
+  },
+  "claims": [
+    {
+      "said": {
+        "zh": "学生评教可以说明老师教得好不好吗？",
+        "en": "when we ask students in kind of conventional ways about how did the faculty member do"
+      },
+      "at": {
+        "sid": "c05032",
+        "t": 184.86,
+        "label": "第05段 3:05"
+      },
+      "kind": {
+        "zh": "主持人的担忧，涉及教学评价制度。",
+        "en": ""
+      },
+      "support": {
+        "zh": "Uttl 2017：评教分数与学生学习的相关在校正后接近零；Deslauriers 2019：主动学习“感觉”学得少、实际学得多。",
+        "en": ""
+      },
+      "counter": {
+        "zh": "评教仍能反映课堂氛围、尊重与公平感等真实体验，问题出在把它当成唯一或主要的“教学效果”指标。",
+        "en": ""
+      },
+      "judge": {
+        "zh": "评教 = 学生体验的证据；学习效果需要另外的证据（前后测、同行听课、教学档案）。",
+        "en": ""
+      },
+      "evidence": [
+        {
+          "zh": "Uttl 等 2017：97 项多班级研究。",
+          "src": "uttl"
+        },
+        {
+          "zh": "Deslauriers 等 2019：随机分组的大学物理课。",
+          "src": "deslauriers"
+        }
+      ]
+    },
+    {
+      "said": {
+        "zh": "以学生为中心的主动学习，真的更有效吗？",
+        "en": "teaching in general has gotten a lot more student-centered"
+      },
+      "at": {
+        "sid": "c06011",
+        "t": 72.2,
+        "label": "第06段 1:12"
+      },
+      "kind": {
+        "zh": "嘉宾的趋势观察 + 有大量研究支持的教学法。",
+        "en": ""
+      },
+      "support": {
+        "zh": "Freeman 2014：225 项研究，考试成绩约提高 6%，讲授班不及格风险约为 1.5 倍。",
+        "en": ""
+      },
+      "counter": {
+        "zh": "研究集中在本科理工科，实施质量差异大；“主动”不等于形式热闹，设计不当也会无效。",
+        "en": ""
+      },
+      "judge": {
+        "zh": "方向可靠；落地时看是否真的让学生动脑、并给予及时反馈。",
+        "en": ""
+      },
+      "evidence": [
+        {
+          "zh": "Freeman 等 2014，PNAS。",
+          "src": "freeman"
+        }
+      ]
+    },
+    {
+      "said": {
+        "zh": "学得吃力是坏事吗？",
+        "en": "everyone struggles to learn at some point, and in fact that is an essential ingredient of learning"
+      },
+      "at": {
+        "sid": "c04037",
+        "t": 212.75,
+        "label": "第04段 3:33"
+      },
+      "kind": {
+        "zh": "嘉宾观点，与认知心理学研究一致。",
+        "en": ""
+      },
+      "support": {
+        "zh": "Bjork“合意的困难”：间隔、交错、自我测试让学习更费力，却更持久。",
+        "en": ""
+      },
+      "counter": {
+        "zh": "困难要“合意”：超出能力范围、缺乏支持的困难只会打击信心。",
+        "en": ""
+      },
+      "judge": {
+        "zh": "把吃力视为常态，同时提供求助渠道——这正是普尔武中心“去污名化求助”的用意。",
+        "en": ""
+      },
+      "evidence": [
+        {
+          "zh": "Bjork & Bjork 2011。",
+          "src": "bjork"
+        }
+      ]
+    }
+  ],
+  "debate": {
+    "q": {
+      "zh": "学生评教，该不该作为评价教学的主要依据？",
+      "en": ""
+    },
+    "pro": {
+      "zh": "该保留：学生是课堂的亲历者，评教能发现不尊重、不公平、讲不清等真实问题。",
+      "en": "Keep it: students are the ones who live the classroom."
+    },
+    "con": {
+      "zh": "不该当主要依据：研究显示评教与实际学习几乎无关，还可能惩罚让学生“吃力”的好教法。",
+      "en": "Not as the main measure: ratings track feelings, not learning."
+    }
+  },
+  "reflect": {
+    "english": {
+      "prompt": {
+        "zh": "用两三句英语说明：最近一次让你“哇，我懂了”的学习经历是什么？是什么让它发生的？",
+        "en": "Describe a recent “wow, I get it now” moment in your learning. What made it happen?"
+      },
+      "starters": [
+        "The moment I finally got it was when …",
+        "What made the difference was …",
+        "Next time I teach, I will leave room for wonder by …"
+      ]
+    },
+    "prompt": {
+      "title": {
+        "zh": "继续和 AI 练英语",
+        "en": ""
+      },
+      "text": "Act as my English tutor. I just studied a Yale podcast episode, \"Cultivating Wonderment in Teaching and Learning\" (Heidi Brooks with Jenny Frederick, 2024). Ask me five open-ended questions about teaching and learning in [your field], one at a time. After each answer, correct my grammar, suggest one more natural phrase (for example: walk the talk, help-seeking behavior, name it to tame it), and ask a follow-up question that pushes me to stay with ambiguity instead of giving a quick answer."
+    },
+    "quiz": [
+      {
+        "q": {
+          "zh": "Jenny 查到的 education 第二个释义是什么？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "一种推进知识的正式体系",
+            "en": ""
+          },
+          {
+            "zh": "一段启迪人的经历",
+            "en": ""
+          },
+          {
+            "zh": "学校颁发的学位",
+            "en": ""
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "第一个释义正式、有距离感；她更想用第二个——“an enlightening experience”。",
+          "en": ""
+        }
+      },
+      {
+        "q": {
+          "zh": "关于“学生评教”，下列哪种说法最符合研究证据？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "评教分数越高，学生学到的越多",
+            "en": ""
+          },
+          {
+            "zh": "评教反映学生体验，但与实际学习几乎无关",
+            "en": ""
+          },
+          {
+            "zh": "评教完全没有价值，应该取消",
+            "en": ""
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "Uttl 2017 的荟萃分析显示评教与学习几乎无关；但评教仍能反映课堂体验，问题在于不宜单独当作教学效果的证据。",
+          "en": ""
+        }
+      },
+      {
+        "q": {
+          "zh": "Jenny 建议教师怎样开始改变课堂？",
+          "en": ""
+        },
+        "options": [
+          {
+            "zh": "先彻底重新设计整门课",
+            "en": ""
+          },
+          {
+            "zh": "从两分钟这样的小体验开始，看学生的反应",
+            "en": ""
+          },
+          {
+            "zh": "先等学校出台新的评价制度",
+            "en": ""
+          }
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "“一段体验可以只有两分钟”；试过之后会发现“天并没有塌下来”，再根据学生反馈继续。",
+          "en": ""
+        }
+      }
+    ]
+  },
+  "medical": {
+    "title": {
+      "zh": "医学视角 · 写给临床带教老师与医学生",
+      "en": ""
+    },
+    "author": {
+      "zh": "aiai 学院 · AI 辅助整理，仅作学习讨论，不构成职业或诊疗建议。每条标注【事实】【关联】【推测】。",
+      "en": ""
+    },
+    "points": [
+      {
+        "zh": "【关联】Jenny 说“每个人都会学得吃力，这是学习的必要成分”，并强调“鼓励求助、不污名化”。这和医学教育里的心理安全概念相通：住院医师若担心求助显得无能，就更可能在值班时硬扛。带教中把“卡住很正常、这是求助渠道”说在前面，成本很低。",
+        "en": ""
+      },
+      {
+        "zh": "【事实】“合意的困难”（Bjork）在医学教育中常见的落地方式是间隔复习和自我测试：比起反复重读讲义，定期做病例题、闪卡自测，长期保留更好；但前提是题目难度在学习者可应对的范围内。",
+        "en": ""
+      },
+      {
+        "zh": "【事实】评教与学习效果的关系值得临床教学管理者注意：荟萃分析显示学生评教分数与实际学习几乎无关；主动学习的随机研究还发现，学生会把“费力”误读为“学得少”。评价带教老师时，评教宜与客观考核、同行观察结合。",
+        "en": ""
+      },
+      {
+        "zh": "【关联】Jenny 观察到“有人理论课吃力，一进实验室动手就全串起来了”。临床技能教学也常见这种差异：模拟训练、床旁操作能让概念“活起来”，不宜只凭笔试判断一个学生的能力。",
+        "en": ""
+      },
+      {
+        "zh": "【推测】Heidi 说的“先体验，才敢给学生同样的体验”，放到住院医师培训里，意味着带教老师自己最好先在教师发展工作坊里体验过反馈对话、病例讨论式教学，再带进病房。",
+        "en": ""
+      },
+      {
+        "zh": "【关联】“说出学科惯例才能驯服它”（name it to tame it）：多学科会诊时，外科“先解决问题”、内科“先把问题界定清楚”的习惯各有长处，也各有盲区；先把这些惯例说出来，团队更容易换位合作。",
+        "en": ""
+      }
+    ]
+  },
+  "sources": [
+    "episode",
+    "youtube",
+    "rss",
+    "provost",
+    "poorvu",
+    "alumni",
+    "heidi",
+    "milkova",
+    "mw",
+    "freeman",
+    "deslauriers",
+    "uttl",
+    "bjork",
+    "bls"
+  ],
+  "sourceMap": {
+    "episode": {
+      "title": "Yale Insights · Learning Through Experience S3E6《Cultivating Wonderment in Teaching and Learning》（主持 Heidi Brooks，嘉宾 Jenny Frederick，2024-12-06，52:18）",
+      "url": "https://insights.som.yale.edu/podcasts/learning-through-experience/cultivating-wonderment-in-teaching-and-learning",
+      "note": {
+        "zh": "本课音频取自节目官方 RSS（Libsyn）发布的 MP3，完整收录 0:00–52:17，按话题切成 14 段、首尾相接、不删任何句子；画面为 aiai 学院自制的章节卡片与中英字幕，未使用节目方图片。",
+        "en": ""
+      }
+    },
+    "youtube": {
+      "title": "YouTube · 本期视频版（Yale School of Management 频道）",
+      "url": "https://www.youtube.com/watch?v=k-7Xe61PcdE"
+    },
+    "rss": {
+      "title": "Learning Through Experience 播客 RSS 节目源（Libsyn，MP3 音频）",
+      "url": "https://insights.som.yale.edu/podcasts/learning-through-experience"
+    },
+    "provost": {
+      "title": "Yale Office of the Provost · Jennifer Frederick 简介（学术计划副教务长；2014 年起任普尔武教学中心创始执行主任）",
+      "url": "https://provost.yale.edu/people/jennifer-frederick"
+    },
+    "poorvu": {
+      "title": "Poorvu Center for Teaching and Learning · Jenny Frederick 简介（2022 年 7 月起任副教务长；康奈尔化学学士、耶鲁化学博士）",
+      "url": "https://poorvucenter.yale.edu/profile/jenny-frederick"
+    },
+    "alumni": {
+      "title": "Yale Sterling Chemistry Laboratory 校友简讯 · Jennifer Frederick ’99 Ph.D.（曾任教布里奇波特大学、西康涅狄格州立大学，2007 年回到耶鲁）",
+      "url": "https://sclcelebration.yale.edu/alumni-notes"
+    },
+    "heidi": {
+      "title": "Yale School of Management · Heidi Brooks 教师主页（《人际与群体动力学》任教 20 余年，本播客主持人）",
+      "url": "https://som.yale.edu/faculty-research/faculty-directory/heidi-brooks"
+    },
+    "milkova": {
+      "title": "Yale Insights · Learning Through Experience S3E3《What If Art Could Transform How You Learn and Experience Life?》（嘉宾 Liliana Milkova，耶鲁大学美术馆，2024-10-18）",
+      "url": "https://insights.som.yale.edu/podcasts/learning-through-experience/what-if-art-could-transform-how-you-learn-and-experience-life"
+    },
+    "mw": {
+      "title": "Merriam-Webster · wonderment（名词，15 世纪起就有记载：惊奇之事、惊讶、好奇）",
+      "url": "https://www.merriam-webster.com/dictionary/wonderment"
+    },
+    "freeman": {
+      "title": "Freeman S, et al. PNAS 2014 · Active learning increases student performance in science, engineering, and mathematics（225 项研究的荟萃分析）",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1319030111"
+    },
+    "deslauriers": {
+      "title": "Deslauriers L, et al. PNAS 2019 · Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1821936116"
+    },
+    "uttl": {
+      "title": "Uttl B, White CA, Wong Gonzalez D. Studies in Educational Evaluation 2017;54:22–42 · 学生评教分数与学生学习无关（97 项多班级研究的荟萃分析）",
+      "url": "https://doi.org/10.1016/j.stueduc.2016.08.007"
+    },
+    "bjork": {
+      "title": "Bjork EL, Bjork RA. 2011 · Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning（“合意的困难”）",
+      "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf"
+    },
+    "bls": {
+      "title": "U.S. Bureau of Labor Statistics（2025-08-26，2026-07 更正重发）· 1957–64 年出生者 18–58 岁平均做过 12.9 份工作",
+      "url": "https://www.bls.gov/news.release/nlsoy.nr0.htm"
+    }
+  },
+  "further": [
+    {
+      "title": "Yale Insights · 本期节目页",
+      "url": "https://insights.som.yale.edu/podcasts/learning-through-experience/cultivating-wonderment-in-teaching-and-learning",
+      "zh": "收听原节目、查看官方章节"
+    },
+    {
+      "title": "Learning Through Experience S3E3 · Liliana Milkova",
+      "url": "https://insights.som.yale.edu/podcasts/learning-through-experience/what-if-art-could-transform-how-you-learn-and-experience-life",
+      "zh": "节目中提到的“基于实物的学习”"
+    },
+    {
+      "title": "Deslauriers 等 2019，PNAS",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1821936116",
+      "zh": "“感觉学到的”与“实际学到的”"
+    }
+  ],
+  "editor": {
+    "zh": "aiai 学院整理的双语文稿、事实核查与练习；音频取自节目官方 RSS 发布的原版 MP3，完整收录，仅作非商业学习预览。课程与 Yale School of Management、Yale Insights 及两位讲者无隶属或背书关系；内容不构成职业、医疗或教育管理建议。",
+    "en": ""
+  },
+  "revisions": [
+    {
+      "v": "1.0.0",
+      "date": "2026-12-29",
+      "note": {
+        "zh": "预览版：完整 52 分钟节目按话题切成 14 段自托管 HLS（自制章节卡片 + 内嵌中英字幕），450 句中英逐句同步并标注说话人；事实核查 11 条与医学视角。",
+        "en": ""
+      }
+    }
+  ],
+  "layout": "deck",
+  "cover": {
+    "series": {
+      "zh": "AI VOICES · AI 大师访谈与思想课",
+      "en": "Watch in English. Think in depth. Learn with AI."
+    },
+    "issue": {
+      "zh": "第 10 期",
+      "no": "AI VOICES 010"
+    },
+    "theme": {
+      "zh": "本期主题：教与学中的“惊奇感”",
+      "en": ""
+    },
+    "extra": {
+      "zh": "完整 52 分钟 · 中英逐句同步",
+      "en": ""
+    },
+    "titleLines": [
+      "怎样让教与学",
+      "成为一段",
+      "[启迪人的经历]？"
+    ],
+    "who": {
+      "zh": "耶鲁管理学院 Heidi Brooks 对话耶鲁普尔武教学中心创始主任 Jenny Frederick：“教与学”这两个词、求助为什么不丢人、两分钟的小体验、为惊奇留出空间、与没有答案的难题相处，以及教学中心最大的梦想。",
+      "en": ""
+    },
+    "dateline": {
+      "zh": "节目：2024-12-06 · Yale Insights《Learning Through Experience》S3E6｜课程整理：2026-12-29",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/voices010-coverv1.0.webp",
+      "fallback": "../assets/voices/voices010-coverv1.0.webp",
+      "alt": "AI VOICES 010 封面：Cultivating Wonderment in Teaching and Learning（aiai 学院自制）",
+      "credit": {
+        "zh": "封面为 aiai 学院自制设计，未使用节目方图片。",
+        "en": ""
+      }
+    },
+    "honesty": {
+      "zh": "这是一档播客对谈，两位嘉宾分享的是从业经验与个人观点，不是研究结论；我们把其中可核查的说法放到第 4 章，和原始研究对照。音频完整收录、未做删减。",
+      "en": ""
+    },
+    "background": {
+      "zh": "先按片段听完整节目（14 段，可自动连播），再在第 4 章把每个说法分成：证据支持 / 关联·部分成立 / 观点·推测。",
+      "en": ""
+    },
+    "facts": [
+      {
+        "n": "14 段",
+        "zh": "完整节目 · 约 52 分钟，不删减"
+      },
+      {
+        "n": "450 句",
+        "zh": "中英逐句同步，标注说话人"
+      },
+      {
+        "n": "11 条",
+        "zh": "事实核查，附来源与日期"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "no": 1,
+      "zh": "一个问题",
+      "en": "THE QUESTION"
+    },
+    {
+      "no": 2,
+      "zh": "原声与逐句文稿",
+      "en": "WATCH & LISTEN",
+      "h2": "完整对话：14 段，从开场到结尾",
+      "dek": "上方是按话题切分、首尾相接的 14 段（左右滑动选择），覆盖完整 52 分钟，没有删减。左边是播放器（自制章节卡片，画面底部内嵌中英字幕），右边是随原声高亮的逐句文稿，标出 Heidi（主持）与 Jenny（嘉宾）；点任一句跳转回听，可切换中英显示。"
+    },
+    {
+      "no": 3,
+      "zh": "三个大想法",
+      "en": "THREE BIG IDEAS",
+      "h2": "把一场对话变成可以带走的想法",
+      "dek": "翻开卡片：看嘉宾原话、课程解读，以及一个能落到课堂或带教里的小例子。"
+    },
+    {
+      "no": 4,
+      "zh": "事实核查台",
+      "en": "THINK & VERIFY",
+      "h2": "他们说了什么，证据说到哪里",
+      "dek": "每个说法都标为：证据支持 / 关联·部分成立 / 观点·推测，并附可点开的原始来源。"
+    },
+    {
+      "no": 5,
+      "zh": "课堂与医学视角",
+      "en": "REFLECT & PRACTICE",
+      "h2": "动手练：从听懂到会用",
+      "dek": "先改写三个“坏提示”，再做小测和英语练笔；最后读医学视角，看这对临床带教意味着什么。"
+    }
+  ],
+  "glossary": {
+    "2": [
+      {
+        "t": "Poorvu Center",
+        "d": "耶鲁普尔武教学中心"
+      },
+      {
+        "t": "office hours",
+        "d": "教师答疑时间"
+      },
+      {
+        "t": "TA",
+        "d": "助教"
+      }
+    ],
+    "4": [
+      {
+        "t": "SET",
+        "d": "学生评教（student evaluation of teaching）"
+      },
+      {
+        "t": "active learning",
+        "d": "主动学习"
+      },
+      {
+        "t": "desirable difficulty",
+        "d": "合意的困难"
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "zh": "完整节目导航",
+      "en": ""
+    },
+    "note": {
+      "zh": "本课收录完整节目 0:00–52:17（官方标注 52:18），按话题切成 14 段、首尾相接，开场、对谈和结尾都没有删减。下面是各段起点与原节目时间。",
+      "en": ""
+    },
+    "items": [
+      {
+        "at": {
+          "sid": "c01001",
+          "t": 0,
+          "label": "第01段 0:00"
+        },
+        "zh": "第 01 段 · 开场：既是讲者，也是学习者（原节目 0:00–3:46）"
+      },
+      {
+        "at": {
+          "sid": "c02001",
+          "t": 0,
+          "label": "第02段 0:00"
+        },
+        "zh": "第 02 段 · 爱上学校的孩子：化学、法语与一份意外的教职（原节目 3:46–7:15）"
+      },
+      {
+        "at": {
+          "sid": "c03001",
+          "t": 0,
+          "label": "第03段 0:00"
+        },
+        "zh": "第 03 段 · 宽广的兴趣，结构与功能（原节目 7:15–9:51）"
+      },
+      {
+        "at": {
+          "sid": "c04001",
+          "t": 0,
+          "label": "第04段 0:00"
+        },
+        "zh": "第 04 段 · “教与学”这个名字，与一扇门（原节目 9:51–14:18）"
+      },
+      {
+        "at": {
+          "sid": "c05001",
+          "t": 0,
+          "label": "第05段 0:00"
+        },
+        "zh": "第 05 段 · 共同创造的课堂与课程评价（原节目 14:18–17:49）"
+      },
+      {
+        "at": {
+          "sid": "c06001",
+          "t": 0,
+          "label": "第06段 0:00"
+        },
+        "zh": "第 06 段 · 二十年的变化：以学生为中心（原节目 17:49–20:12）"
+      },
+      {
+        "at": {
+          "sid": "c07001",
+          "t": 0,
+          "label": "第07段 0:00"
+        },
+        "zh": "第 07 段 · 让教师先体验：两分钟也能改变课堂（原节目 20:12–23:34）"
+      },
+      {
+        "at": {
+          "sid": "c08001",
+          "t": 0,
+          "label": "第08段 0:00"
+        },
+        "zh": "第 08 段 · 为“惊奇”留出空间（原节目 23:34–28:05）"
+      },
+      {
+        "at": {
+          "sid": "c09001",
+          "t": 0,
+          "label": "第09段 0:00"
+        },
+        "zh": "第 09 段 · 共同经历与“可靠的魔法”（原节目 28:05–33:05）"
+      },
+      {
+        "at": {
+          "sid": "c10001",
+          "t": 0,
+          "label": "第10段 0:00"
+        },
+        "zh": "第 10 段 · 面向未来：与“没有答案”相处（原节目 33:05–36:43）"
+      },
+      {
+        "at": {
+          "sid": "c11001",
+          "t": 0,
+          "label": "第11段 0:00"
+        },
+        "zh": "第 11 段 · 跨学科的房间，和“想要答案”的时代（原节目 36:43–40:47）"
+      },
+      {
+        "at": {
+          "sid": "c12001",
+          "t": 0,
+          "label": "第12段 0:00"
+        },
+        "zh": "第 12 段 · 留在“搏斗区”（原节目 40:47–44:02）"
+      },
+      {
+        "at": {
+          "sid": "c13001",
+          "t": 0,
+          "label": "第13段 0:00"
+        },
+        "zh": "第 13 段 · 法学院与管理学院：学科的光与影（原节目 44:02–47:51）"
+      },
+      {
+        "at": {
+          "sid": "c14001",
+          "t": 0,
+          "label": "第14段 0:00"
+        },
+        "zh": "第 14 段 · 命名它、驯服它：让教学中心“不再必要”（原节目 47:51–52:17）"
+      }
+    ]
+  },
+  "ideaLabels": {
+    "speaker": {
+      "zh": "嘉宾观点",
+      "d": "对节目内容的有来源概括，附原声时间点。"
+    },
+    "analysis": {
+      "zh": "课程分析",
+      "d": "结合文献的解读与应用，不是嘉宾原话。"
+    },
+    "open": {
+      "zh": "待检验",
+      "d": "超出现有共识，需要更多证据。"
+    }
+  },
+  "contrast": {
+    "title": {
+      "zh": "学生评教：测到的是“体验”，还是“学习”？",
+      "en": ""
+    },
+    "left": {
+      "k": "节目中的担忧",
+      "zh": "Heidi：评教分量很重、最后变成数字；学生有亲身经历，却没机会想清楚老师应该做什么。"
+    },
+    "right": {
+      "k": "证据能说到哪",
+      "zh": "荟萃分析显示评教与实际学习几乎无关；随机研究发现主动学习“感觉”学得少、实际学得多。评教适合看体验，不宜单独当教学效果。"
+    },
+    "at": {
+      "sid": "c05031",
+      "t": 179.78,
+      "label": "第05段 3:00"
+    },
+    "note": {
+      "zh": "左栏转述节目观点，右栏为课程核对（Uttl 2017；Deslauriers 2019）。",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/voices010-feelingv1.0.svg",
+      "alt": "示意图：被动听讲与主动学习中，学生感觉学到的与实际测验成绩方向相反",
+      "cap": {
+        "zh": "“觉得学得多”和“真的学得多”可以方向相反。",
+        "en": ""
+      },
+      "credit": "课程原创示意图"
+    }
+  },
+  "factcheck": {
+    "stamp": {
+      "en": "THINK & VERIFY",
+      "zh": "来源与判断"
+    },
+    "filters": [
+      {
+        "id": "all",
+        "zh": "全部"
+      },
+      {
+        "id": "ok",
+        "zh": "证据支持"
+      },
+      {
+        "id": "open",
+        "zh": "关联·部分成立"
+      },
+      {
+        "id": "view",
+        "zh": "观点·推测"
+      }
+    ],
+    "items": [
+      {
+        "tag": "ok",
+        "sub": "身份 · 属实",
+        "said": {
+          "zh": "（主持人介绍）Jenny Frederick 自 2022 年 7 月起任耶鲁负责学术计划的副教务长，是普尔武教学中心的创始主任。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "属实。耶鲁教务长办公室与普尔武中心的官方简介都写明：她 2022 年 7 月 1 日起任 Associate Provost for Academic Initiatives，2014 年起任普尔武教学中心创始执行主任；目前也牵头耶鲁的 AI 战略工作（录音时间为 2024 年，节目里没有提到这一点）。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c01017",
+            "t": 115.65,
+            "label": "第01段 1:56"
+          },
+          {
+            "sid": "c01019",
+            "t": 137.05,
+            "label": "第01段 2:17"
+          }
+        ],
+        "src": "provost"
+      },
+      {
+        "tag": "ok",
+        "sub": "经历 · 基本属实",
+        "said": {
+          "zh": "她读完化学研究生、做完生物技术博士后，第一份工作是“意外得来的”布里奇波特大学有机化学助理教授。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "与公开资料一致：她是耶鲁化学博士（1999 届），之后先后在布里奇波特大学和西康涅狄格州立大学任教，2007 年回到耶鲁，从帮助研究生和博士后学教学做起。补一句：官方简介写的是康奈尔大学化学学士，没有提到她口中的法语第二专业——这属于官方简介未列出，不代表说法有误。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c02018",
+            "t": 131.3,
+            "label": "第02段 2:11"
+          },
+          {
+            "sid": "c02008",
+            "t": 52.2,
+            "label": "第02段 0:52"
+          }
+        ],
+        "src": "alumni"
+      },
+      {
+        "tag": "ok",
+        "sub": "词语 · 是真正的词",
+        "said": {
+          "zh": "（Heidi）“wonderment——我不知道这是不是一个真正存在的词，但我很喜欢。”",
+          "en": ""
+        },
+        "orig": {
+          "zh": "是真正的英语词。Merriam-Webster 收录 wonderment 为名词，释义是“引起惊奇的事物；惊讶；对某事的好奇”，最早用例可追溯到 15 世纪。它比 wonder 更强调“惊奇的状态或体验”。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c09012",
+            "t": 47.33,
+            "label": "第09段 0:47"
+          }
+        ],
+        "src": "mw"
+      },
+      {
+        "tag": "ok",
+        "sub": "属实",
+        "said": {
+          "zh": "（Heidi）几周前那期节目里，耶鲁大学美术馆的莉莉安娜谈过“基于实物的学习”。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "属实：本播客第 3 季第 3 集（2024-10-18）嘉宾是耶鲁大学美术馆教育策展人 Liliana Milkova，主题正是用艺术品做“基于实物的学习”。本期发布于 2024-12-06，“几周前”的说法吻合。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c09001",
+            "t": 0.0,
+            "label": "第09段 0:00"
+          }
+        ],
+        "src": "milkova"
+      },
+      {
+        "tag": "ok",
+        "sub": "趋势观察 · 有证据支持",
+        "said": {
+          "zh": "（Jenny）二十多年来，教学总体上变得更以学生为中心了。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是她的从业观察；“以学生为中心的主动学习效果更好”有较强证据：Freeman 等 2014 年分析了 225 项本科理工科研究，主动学习使考试成绩平均提高约 6%，传统讲授班的不及格风险约为主动学习班的 1.5 倍。至于“现在有多普及”，节目中没有给出数据，她本人也说“也许还算不上常态”。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c06011",
+            "t": 72.2,
+            "label": "第06段 1:12"
+          },
+          {
+            "sid": "c06018",
+            "t": 131.14,
+            "label": "第06段 2:11"
+          }
+        ],
+        "src": "freeman"
+      },
+      {
+        "tag": "open",
+        "sub": "方向成立 · 需加条件",
+        "said": {
+          "zh": "（Jenny）每个人都会学得吃力，这正是学习必不可少的部分；学得太轻松，不一定持久、也不一定深入。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "与认知心理学的“合意的困难”（desirable difficulties，Bjork）一致：间隔练习、交错练习、用测试代替重读，过程更费力，长期记忆和迁移却更好。但 Bjork 强调关键词是“合意的”：如果学习者缺乏应对这种困难的背景知识，困难就变成“不合意的”。所以“吃力”不等于“学得好”，要配合支持——这也正是她说的“鼓励求助”。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c04037",
+            "t": 212.75,
+            "label": "第04段 3:33"
+          },
+          {
+            "sid": "c04038",
+            "t": 217.74,
+            "label": "第04段 3:38"
+          }
+        ],
+        "src": "bjork"
+      },
+      {
+        "tag": "ok",
+        "sub": "有研究支持",
+        "said": {
+          "zh": "（Heidi）学生评教分量很重，但学生没机会想清楚老师该做什么——他们有亲身经历，却缺少关于教学的专业判断。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "研究支持她的担忧：Uttl 等 2017 年对 97 项多班级研究做荟萃分析，校正小样本偏倚并考虑学生原有水平后，评教分数与学生实际学到多少几乎无关。Deslauriers 等 2019 年的随机对照研究还发现：主动学习班学生学得更多，却“感觉”学得更少。评教可以反映学生体验，但不宜单独作为教学效果的证据。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c05031",
+            "t": 179.78,
+            "label": "第05段 3:00"
+          },
+          {
+            "sid": "c05033",
+            "t": 197.27,
+            "label": "第05段 3:17"
+          }
+        ],
+        "src": "uttl"
+      },
+      {
+        "tag": "ok",
+        "sub": "属实 · 有统计",
+        "said": {
+          "zh": "（Jenny、Heidi）人们不再上完学、找份工作、一干四五十年；“在一家公司干四十年”早已不能指望。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "美国劳工统计局追踪 1957–64 年出生的一代人：18 到 58 岁平均做过 12.9 份工作（这里“一份工作”指在同一雇主处连续工作的一段时间），其中四成多在 25 岁前。Heidi 自己也说“不确定最近几代人到底有多少能指望得上”——连婴儿潮一代也很少一辈子只干一份工作。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c12015",
+            "t": 140.23,
+            "label": "第12段 2:20"
+          },
+          {
+            "sid": "c12017",
+            "t": 167.7,
+            "label": "第12段 2:48"
+          }
+        ],
+        "src": "bls"
+      },
+      {
+        "tag": "view",
+        "sub": "个人观察 · 未见统计",
+        "said": {
+          "zh": "（Jenny）我遇到的教学中心主任里，有很多人是化学出身。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是她的个人观察，我们没有找到教学中心主任学科背景的系统统计，不宜当作事实引用。可以确认的是：她自己就是化学博士，并长期参与理工科教学改革（如“科学教学”暑期研修）。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c03007",
+            "t": 45.2,
+            "label": "第03段 0:45"
+          }
+        ],
+        "src": "poorvu"
+      },
+      {
+        "tag": "view",
+        "sub": "主持人自称“极度简化”",
+        "said": {
+          "zh": "（Heidi）法学院是“界定问题”的学位，管理学院是“解决问题”的学位。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是 Heidi 为了引出问题而做的类比，她当场说明是“极度简化”。它适合作为讨论各学科“光与影”的起点，不是对两类学生的研究结论。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c13022",
+            "t": 135.22,
+            "label": "第13段 2:15"
+          }
+        ],
+        "src": "heidi"
+      },
+      {
+        "tag": "view",
+        "sub": "愿景 · 观点",
+        "said": {
+          "zh": "（Jenny）每个教学中心最大的梦想，说来矛盾，是让自己变得不再必要。",
+          "en": ""
+        },
+        "orig": {
+          "zh": "这是一种愿景表述，不是可核查的事实。它的意思是：当每位教师和学生都能主动承担“教育”时，专门的支持机构就可以退到幕后。现实中，教学中心仍承担培训、评估和资源协调等工作。",
+          "en": ""
+        },
+        "at": [
+          {
+            "sid": "c14031",
+            "t": 179.69,
+            "label": "第14段 3:00"
+          }
+        ],
+        "src": "episode"
+      }
+    ],
+    "evidenceTitle": {
+      "zh": "深读三组：说法背后的研究",
+      "en": ""
+    },
+    "takeaway": {
+      "zh": "听播客里的经验之谈，先分清三件事：这是亲身经历、个人观察，还是有研究支持的结论？它适用于什么场景？有没有反方证据？",
+      "en": ""
+    }
+  },
+  "practice": {
+    "pairs": [
+      {
+        "bad": "帮我总结一下这期播客。",
+        "good": "我听完了一期关于教学的播客。请先问我三个开放式问题，检查我是否真的理解了“为惊奇留出空间”；等我回答后，再指出我遗漏的要点，不要直接给我总结。",
+        "why": "先让自己“搏斗”一下，再让 AI 补充——这就是节目说的不急于下结论。"
+      },
+      {
+        "bad": "给我列五条提高教学的方法。",
+        "good": "我教的是[科目]，学生是[对象]。请帮我设计一个只占两分钟的课堂小体验（安静书写、邻座讨论或现场投票任选一种），说明它想引发什么，以及我课后该看什么证据判断它是否有用。",
+        "why": "把“五条清单”换成一个可以马上试、可以检验的小改变。"
+      },
+      {
+        "bad": "学生评教分数低，帮我写个解释。",
+        "good": "这是我的评教意见原文（已去标识）。请把意见分成“学生体验”“教学设计”“与学习效果无关的因素”三类，并为每类提出一个我能做的具体改进，同时提醒我还需要哪些其他证据。",
+        "why": "评教反映的是体验；先分类，再找别的证据，而不是急着辩解。"
+      }
+    ]
+  },
+  "discussion": [
+    {
+      "zh": "回想一次你在课堂或带教中真正“哇，我懂了”的时刻。是内容本身、和自己相关、身边的人，还是动手做？哪一种最常在你身上起作用？",
+      "en": ""
+    },
+    {
+      "zh": "你所在的学科有哪些“惯例”（比如先下结论、先找答案、先辩论）？在什么场合它是长处，在什么场合它变成了阴影？",
+      "en": ""
+    }
+  ],
+  "closing": {
+    "line": {
+      "zh": "教育不只是传递答案，更是为惊奇留出空间：一起经历、一起与难题搏斗。",
+      "en": ""
+    },
+    "homework": {
+      "zh": "本周在一次课或一次带教里，试一个两分钟的小体验（安静书写、邻座讨论或现场投票），课后记下：学生有什么反应？天塌下来了吗？",
+      "en": ""
+    },
+    "image": {
+      "src": "../assets/voices/learning-cycle.svg",
+      "alt": "从听到理解的学习循环示意",
+      "credit": "课程原创示意图"
+    }
+  },
+  "aiImageNote": {
+    "zh": "封面与章节卡片为 aiai 学院自制设计；示意图为课程原创 SVG；未使用节目方图片。",
+    "en": ""
+  },
+  "learningMode": "transcript",
+  "blindPrompt": "先不看文稿听第 04 段的前两分钟：Jenny 查到的 education 有哪两个释义？她更喜欢哪一个？",
+  "syncedParaphrase": false,
+  "captionLanguage": "en"
+}

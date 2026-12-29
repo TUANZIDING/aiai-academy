@@ -1,0 +1,5 @@
+/* AI VOICES · speaker tags v1.0 (two-speaker podcasts; used with voicesv1.4.js when sentences carry sp) */
+.vx-sp{display:inline-block;margin:0 0 3px;padding:1px 8px;border-radius:999px;font:600 .68rem/1.5 var(--vx-mono);letter-spacing:.04em;background:var(--vx-paper2);color:var(--vx-ink2);border:1px solid var(--vx-line)}
+.vx-sp-host{background:#eef3f8;color:#2d4a6b;border-color:#d6e1ec}
+.vx-sp-guest{background:#f8efe8;color:#8a4420;border-color:#ecd9cb}
+.vx-s .vx-sp{display:table;margin-bottom:4px}

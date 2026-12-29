@@ -269,6 +269,36 @@
         "AI",
         "Medicine"
       ]
+    },
+    {
+      "no": "AI VOICES 010",
+      "num": 10,
+      "speaker": "Jenny Frederick × Heidi Brooks",
+      "speakerZh": "珍妮·弗雷德里克 × 海蒂·布鲁克斯",
+      "title": "Cultivating Wonderment in Teaching and Learning",
+      "question": {
+        "zh": "怎样让教与学成为“启迪人的经历”？",
+        "en": "How can teaching and learning become an enlightening experience?"
+      },
+      "href": "voices/voices-010v1.0.html",
+      "data": "data/voices/voices-010v1.0.json",
+      "thumb": "assets/voices/voices010-coverv1.0.webp",
+      "thumbNote": "aiai 学院自制封面 · Yale Insights 播客",
+      "status": "preview",
+      "verifiedAt": "2026-12-29",
+      "minutes": {
+        "zh": "约 60 分钟",
+        "note": "完整 52 分钟播客 14 段，中英逐句同步"
+      },
+      "level": {
+        "zh": "进阶",
+        "en": "Intermediate"
+      },
+      "dims": [
+        "English",
+        "Evidence",
+        "Medicine"
+      ]
     }
   ],
   "also": []

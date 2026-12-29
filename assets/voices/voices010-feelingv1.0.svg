@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-label="示意图：被动听讲与主动学习中，感觉学到的与实际学到的">
+<rect width="1200" height="670" rx="30" fill="#f4f1ea"/>
+<text x="70" y="92" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#8a6d3b">AI VOICES 010 · 示意图（非原始数据）</text>
+<text x="70" y="158" font-family="Arial,'Noto Sans SC',sans-serif" font-weight="bold" font-size="42" fill="#1f2633">学生“感觉学到的”≠“实际学到的”</text>
+<text x="70" y="205" font-family="Arial,'Noto Sans SC',sans-serif" font-size="22" fill="#4b5565">Deslauriers 等，PNAS 2019：同样内容、随机分组的大学物理课</text>
+<g font-family="Arial,'Noto Sans SC',sans-serif">
+ <line x1="110" y1="560" x2="1110" y2="560" stroke="#b9b1a3" stroke-width="2"/>
+ <text x="330" y="610" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2633">被动听讲（明星讲师）</text>
+ <text x="870" y="610" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2633">主动学习</text>
+ <rect x="215" y="300" width="100" height="260" rx="10" fill="#d7c9b0"/>
+ <rect x="345" y="390" width="100" height="170" rx="10" fill="#1f2633"/>
+ <rect x="755" y="370" width="100" height="190" rx="10" fill="#d7c9b0"/>
+ <rect x="885" y="290" width="100" height="270" rx="10" fill="#b4542a"/>
+ <text x="265" y="285" text-anchor="middle" font-size="20" fill="#6b5a3e">感觉学到</text>
+ <text x="395" y="375" text-anchor="middle" font-size="20" fill="#1f2633">实际测验</text>
+ <text x="805" y="355" text-anchor="middle" font-size="20" fill="#6b5a3e">感觉学到</text>
+ <text x="935" y="275" text-anchor="middle" font-size="20" fill="#b4542a">实际测验</text>
+</g>
+<text x="1110" y="645" text-anchor="end" font-family="Arial,'Noto Sans SC',sans-serif" font-size="16" fill="#7a8090">柱高仅示意方向，不代表论文中的具体数值 · aiai 学院原创示意图</text>
+</svg>
