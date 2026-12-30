@@ -1,0 +1,183 @@
+{
+ "candidates": [
+  "重庆人形机器人值守30分钟腹腔气雾化疗，仅1例、医生仍掌决策 https://interestingengineering.com/ai-robotics/china-humanoid-robot-chemotherapy-watch",
+  "名古屋大学同细胞关联线粒体形态与单细胞表达，仍为体外神经细胞 https://zakynews.com/article/0c4c896b-322a-4209-8688-e69584e46b23",
+  "信达玛仕度肽三期头对头司美格鲁肽报肝脂与体重数据，9mg未获批 https://app.punitdhillon.com/briefs/biotech/editions/2026-12-29/entries/biotech-2026-12-29-five-things-02",
+  "猴痘口服药NV-387完成IIa期安全性阶段，未按疗效设计、未获批 https://www.morningstar.com/news/accesswire/1566104msn/as-mpox-clade-ib-cases-rise-in-the-usa-treatment-with-nv-387-oral-gummies-shows-promise-in-a-phase-ii-clinical-trial-phase-iia-stage-is-successfully-completed-with-demonstration-of-safety-and-tolerability",
+  "Lotus卡博替尼片获FDA批准走505(b)(2)路径，属已有成分新申报 https://www.biospectrumasia.com/news/25/28852/lotus-pharmas-first-oral-oncology-product-receives-us-fda-approval-under-505b2-regulatory-pathway.html",
+  "Orlando Health确认AI工具相关网络攻击扰动病历系统，恢复仍在进行 https://cybersecuritynews.com/orlando-health-artex-cyberattack/"
+ ],
+ "date": "2026-12-30",
+ "lede": "语音操控电脑进内测，病历预警被收购；三款新药报临床数据。",
+ "matrix": [
+  {
+   "action": "挑一个非敏感重复任务，试语音操控并保留随时打断",
+   "kind": "机会",
+   "strength": "中",
+   "text": "语音操控与病历内预警把AI放进日常流程"
+  },
+  {
+   "action": "给AI工具设审批门：发消息、改文件前先人工确认",
+   "kind": "风险",
+   "strength": "强",
+   "text": "智能体能动手后，误发与越权风险同步上升"
+  },
+  {
+   "action": "用开源模型测一段自己的录音，先看术语识别再决定",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "开源小模型与只读数据接口方便自己复现核查"
+  },
+  {
+   "action": "看新药新闻先问三句：几期、有无对照、是否获批",
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "三款新药数据好看，但阶段与对照各不相同"
+  }
+ ],
+ "risk_note": "本期多条为厂商公布与二手报道，数字未独立验证；II期、单臂中期、III期顶线与收购完成都不等于获批或临床可用，请以原文为准。",
+ "signals": [
+  {
+   "date": "2026-12-29",
+   "headline": "HandsFree语音操控电脑开启免费内测",
+   "limits": "二手实测报道；复杂决策仍弱，不能无人值守处理病历或发送消息。",
+   "no": 1,
+   "org": "Today AI",
+   "region": "中国",
+   "source_name": "虎嗅/智东西",
+   "source_type": "媒体",
+   "source_url": "https://www.huxiu.com/article/4918178.html?f=rss",
+   "try_it": "可下载内测版，只用非敏感任务试，先看权限设置",
+   "what": "12月29日报道，前豆包PC负责人齐俊元创办的Today AI推出HandsFree并开启免费内测。它搭载全双工模型Today Tango，即能边听边说、随时被打断改指令。实测基础操控较快，复杂任务判断不足。",
+   "why_doctors": "查资料、整理教学文件这类重复操作，今后可能动嘴完成。关键设计是可打断、可改指令，医生始终能接管。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "UpToDate母公司完成收购病历预警AI",
+   "limits": "收购完成不等于整合产品上线；无整合日期、价格与合并后改善结局的证据，金额含或有付款。",
+   "no": 2,
+   "org": "Wolters Kluwer / AgileMD",
+   "region": "美国",
+   "source_name": "GEroundtable",
+   "source_type": "媒体",
+   "source_url": "https://geroundtable.com/wolters-kluwer-completes-agilemd-acquisition-uptodate/",
+   "try_it": "暂不可用",
+   "what": "12月29日，Wolters Kluwer Health宣布完成收购AgileMD，最高约1亿美元。AgileMD的eCART持续评估住院患者病情恶化风险，Clinical Pathways把指南做进电子病历流程。公司计划与UpToDate Expert AI结合。",
+   "why_doctors": "医疗AI的价值正从单独问答转向嵌入病历：在下医嘱的位置提醒，比另开一个窗口更可能被用上。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "MiniCPM-o 5.5开源，能听音看图调工具",
+   "limits": "发布日志转述，参数口径为厂商自述未独立验证；不能替代临床判断。",
+   "no": 3,
+   "org": "ModelBest / OpenBMB",
+   "region": "中国/开源",
+   "source_name": "New AI Models发布日志",
+   "source_type": "媒体",
+   "source_url": "https://newaimodels.org/releases/2026-12",
+   "try_it": "有显卡者可按模型卡本地部署，先测中文医学术语识别",
+   "what": "12月29日宣布开源MiniCPM-o 5.5，总参数350亿、激活约30亿，Apache 2.0权重。它支持音视频连续交互中调用工具，即边对话边查资料或执行小任务。",
+   "why_doctors": "小激活参数适合本地试语音记录整理与文献初筛，数据不必先上云。适合教学演示多模态模型如何工作。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "CAR-T淋巴瘤中期数据：86%肿瘤缩小",
+   "limits": "单臂中期试验无对照组，约3个月时点评估；本批安全性数据未披露，未同行评议、未获批，数字为厂商公布。",
+   "no": 4,
+   "org": "AbClon",
+   "region": "韩国",
+   "source_name": "Biohack",
+   "source_type": "媒体",
+   "source_url": "https://biohack8.com/news/maker-says-modified-immune-cells-cleared-lymphoma-67-percent-79-patien/",
+   "try_it": "暂不可用",
+   "what": "12月29日披露，CAR-T疗法Nespe-cel在79例复发或难治大B细胞淋巴瘤中，68例肿瘤缩小或消失，53例检测不到癌。CAR-T是把患者T细胞取出改造后再回输。公司计划在韩国申请批准。",
+   "why_doctors": "难治淋巴瘤多一个候选方案，且用了人源化抗体抓CD19的不同位点。值得血液科与细胞治疗同行跟踪。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "口服NLRP3抑制剂II期降炎症指标",
+   "limits": "II期阶段，终点是炎症标志物不是心血管事件；未获批，数字为厂商公布未独立验证。",
+   "no": 5,
+   "org": "BioAge Labs",
+   "region": "美国",
+   "source_name": "Biopharma Asia",
+   "source_type": "媒体",
+   "source_url": "https://biopharma-asia.com/sections/bioages-bge-102-meets-primary-endpoint-across-all-doses-in-phase-ii-inflammation-trial/",
+   "try_it": "暂不可用",
+   "what": "12月29日公布，口服小分子BGE-102的II期QUELL-CV试验纳入156名肥胖且炎症升高者。三剂量12周时hsCRP中位下降71%到78%，安慰剂降10%。NLRP3是炎症信号通路的一个开关。",
+   "why_doctors": "肥胖、心血管风险与慢性炎症常一起出现，口服抗炎药若成立，适用面广。先看它能否走到硬终点。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "MT1013三期头对头胜西那卡塞",
+   "limits": "III期顶线结果，完整数据未发表；未获批，骨密度是替代终点，不等于已证明减少骨折，厂商自述未独立验证。",
+   "no": 6,
+   "org": "Micot",
+   "region": "中国",
+   "source_name": "JCN Newswire",
+   "source_type": "官方发布",
+   "source_url": "https://www.jcnnewswire.com/pressrelease/112578/3/Dual-Primary-Endpoint-Superiority!-Micots(02335HK)-First-in-Class-Dual-Target-Peptide-Drug-MT1013-Ac",
+   "try_it": "暂不可用",
+   "what": "12月29日宣布，双靶点多肽MT1013在中国435例血液透析继发性甲旁亢III期中，两个主要终点均优于西那卡塞。26周骨密度也显著改善。公司预计2027年上半年提交上市申请。",
+   "why_doctors": "透析患者降甲状旁腺激素的同时还要护骨，现有药难兼顾。双靶点思路值得肾内科关注。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Flywheel开源：按KPI管长程智能体团队",
+   "limits": "新闻稿级发布，效果未独立验证；开源不等于可直接处理敏感医疗数据。",
+   "no": 7,
+   "org": "Hindsight AI",
+   "region": "美国/开源",
+   "source_name": "GlobeNewswire",
+   "source_type": "官方发布",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html",
+   "try_it": "开发者可从GitHub试用，先给一个小任务写3条验收标准",
+   "what": "12月29日宣布开源Flywheel，以持久记忆编排长程智能体团队。用户先定KPI，即衡量成败的指标，再让智能体围绕结果持续工作。",
+   "why_doctors": "科室做文献追踪、教学更新这类长期任务时，先定验收标准再让AI跑，比只下一次性指令更可控。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "MS-Agent 1.7.1：审批拿不准就问人",
+   "limits": "二手转述发布说明，未独立实测；技能安装的静态审查被移除，装第三方技能仍须自己审。",
+   "no": 8,
+   "org": "ModelScope MS-Agent",
+   "region": "中国/开源",
+   "source_name": "MS-Agent发布说明转述",
+   "source_type": "媒体",
+   "source_url": "http://openai-codex-ambassador.blogspot.com/2026/12/ms-agent-171-improves-agent-steering.html",
+   "try_it": "开发者可在隔离测试环境试审批与转向功能",
+   "what": "12月29日发布MS-Agent 1.7.1，改进排队请求重排、运行中转向与长程上下文。自动审批拿不准时问人，无人可问则拒绝执行。",
+   "why_doctors": "这种默认拒绝的设计适合医疗场景：证据不足时留空或上报，而不是自动补全。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "SMA多组学图谱上线开放API与MCP",
+   "limits": "官方自述数字未独立验证；页面明示研究用途、非临床疗效证据，SMA内容不等于通用结论。",
+   "no": 9,
+   "org": "Open-SMA-Atlas",
+   "region": "开源",
+   "source_name": "SMA Research Platform",
+   "source_type": "官方发布",
+   "source_url": "https://sma-research.info/news/open-sma-atlas-live-database-open-api-mcp-2026-12-29/",
+   "try_it": "研究者可直接用网页探索器或API查询，无需密钥",
+   "what": "12月29日宣布Open-SMA-Atlas上线多队列数据库、开放REST API与只读MCP服务器。MCP是让AI智能体按标准查外部数据的接口。官方称含46万单细胞与70.4万脊髓空间点。",
+   "why_doctors": "可迁移的是形态：只读接口让AI查证数据而非凭记忆回答。做单细胞与空间组学的人可借鉴。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "27个数据集重分析：肌萎缩的甲状腺信号",
+   "limits": "RNA层面关联，未直接测肌肉内T3或酶活；不能据此用甲状腺激素治肌萎缩。",
+   "no": 10,
+   "org": "Cells论文团队",
+   "region": "美国",
+   "source_name": "MDPI Cells",
+   "source_type": "论文",
+   "source_url": "https://www.mdpi.com/2073-4409/16/1/67",
+   "try_it": "做转录组者可对照其逐数据集标注分母与校正家族的做法",
+   "what": "12月29日发表的比较转录组分析，逐个重分析27个公开小鼠与人数据集。去神经一致升Slc16a2、降Thra等；废用恢复期DIO2升、DIO3降。",
+   "why_doctors": "它示范了跨数据集不硬合并、逐集保留校正的方法。做公共数据再分析与肌少症研究都可借。"
+  }
+ ],
+ "title": "动嘴操控，病历预警",
+ "verdict": "今天AI的主线是进入工作流：动嘴操控电脑、病历内预警、开源模型听音看图。生物医药三条临床数据齐报，但分别在II期、单臂中期和III期顶线阶段，均未获批。生物医药、医疗AI、开源条目齐全。"
+}
