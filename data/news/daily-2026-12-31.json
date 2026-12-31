@@ -1,0 +1,168 @@
+{
+ "candidates": [
+  "Enliven慢粒新药relcobatinib三期首例入组，结果预计2029年上半年 https://www.prnewswire.com/news-releases/enliven-therapeutics-announces-first-patient-dosed-in-the-enable-2-pivotal-phase-3-trial-of-relcobatinib-elvn-001-in-patients-with-previously-treated-chronic-myeloid-leukemia-302976651.html",
+  "DFP-10917单药治复发难治AML三期未优于挽救治疗，因无效提前停 https://www.hematologyadvisor.com/reports/acute-myeloid-leukemia-dfp10917-monotherapy-remission-rates-teratment/",
+  "奥妥珠单抗狼疮三期报缓解率33.8%对13.8%，细节待完整数据 https://medclarion.com/story/20261231-obinutuzumab-allegory-lupus-remission",
+  "丹诺利福喹酮关节腔注射IIa期仅10例，早期患者成功率报100% https://finance.sina.cn/2026-12-29/detail-inkfvnte1720519.d.html",
+  "信达眼科双靶药efdamrofusp alfa上市申请获受理，三期达主要终点、未获批 https://www.wyomingnews.com/online_features/press_releases/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfr-cr1-a/article_f435c1c6-7297-540c-8e03-9c31efa16210.html"
+ ],
+ "date": "2026-12-31",
+ "lede": "Kimi 把约20个科研技能打包，子宫内膜癌新药三期报阳性。",
+ "matrix": [
+  {
+   "action": "用公开数据试一个已知结论，看它漏不漏样本结构",
+   "kind": "机会",
+   "strength": "中",
+   "text": "科研技能与生物医学库被打包成一键套件"
+  },
+  {
+   "action": "给AI工具设审批与回滚，装技能前先看预览",
+   "kind": "风险",
+   "strength": "强",
+   "text": "智能体能自写技能后，权限可能悄悄变大"
+  },
+  {
+   "action": "给自己的自动化加一页将改什么、如何撤销",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "开源智能体把监督、回滚做成默认功能"
+  },
+  {
+   "action": "看新药新闻先问：主要终点达没达、是否获批",
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "新药三期一阳一阴，终点定义决定读法"
+  }
+ ],
+ "risk_note": "本期多条为厂商发布与二手转述，数字未独立验证；三期阳性、预印本与小鼠结果都不等于获批或临床可用，请以原文为准。",
+ "signals": [
+  {
+   "date": "2026-12-30",
+   "headline": "Kimi Life Sciences上线：约20个科研技能连10多个生物医学库",
+   "limits": "早期版，厂商与合作方数字未独立验证；71.8%是专门后训练模型的成绩，不是公开套件开箱表现。未发表数据与服务器权限须先隔离。",
+   "no": 1,
+   "org": "Moonshot AI / Kimi",
+   "region": "中国",
+   "source_name": "SumTok转述Moonshot发布",
+   "source_type": "媒体",
+   "source_url": "https://www.sumtok.com/en/news/moonshot-kimi-life-sciences-suite-20-research-skills-biomedical-databases",
+   "try_it": "在Kimi Work插件的行业方案里安装，先只用公开数据试跑",
+   "what": "12月30日，Moonshot在Kimi Work与Kimi.com推出早期版生命科学套件。一次安装启用约20个科研技能，连接PubMed、Open Targets、ClinicalTrials.gov、ChEMBL等10多个库，覆盖靶点评估、组学分析、蛋白设计与论文写作。技能还能连研究者自己的服务器与Slurm集群，Slurm是实验室常用的算力调度系统。",
+   "why_doctors": "做单细胞、空间转录组或靶点调研的医生，第一次能在一个入口里查库加跑分析。适合当第二分析入口复核结论，也适合教学演示科研智能体怎么调工具。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "子宫内膜癌新药三期：进展风险比化疗低41%",
+   "limits": "III期结果经媒体转述，完整数据未见于本报道；未获批，副作用仅称可控，数字待同行评议全文核对。",
+   "no": 2,
+   "org": "Merck / NYU Langone",
+   "region": "美国",
+   "source_name": "Good News America转述Medical Dialogues",
+   "source_type": "媒体",
+   "source_url": "https://www.goodnewsamerica.news/story/178-41-lower-risk-of-their-cancer-progressing-a-new-drug-helped-women-in/",
+   "try_it": "暂不可用",
+   "what": "12月30日报道，一项国际III期试验测试sacituzumab tirumotecan，用于化疗和免疫治疗后进展的晚期或复发子宫内膜癌。386名用药女性中，疾病进展风险比标准治疗低41%，死亡风险低32%，肿瘤缩小者多一倍以上。药物是抗体偶联药，即抗体带化疗药精准送到肿瘤细胞。试验由厂商Merck资助。",
+   "why_doctors": "这类患者后线选择很少，若数据成立是重要候选。妇科肿瘤与肿瘤内科值得跟踪完整发表与监管进展。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Qwen Code 0.35.0：多智能体受监督，自学技能可回滚",
+   "limits": "Swarm仍是实验功能、默认关闭；发布说明转述，未独立实测。开源不等于可直接处理敏感医疗数据。",
+   "no": 3,
+   "org": "Qwen Code",
+   "region": "中国/开源",
+   "source_name": "Linkora据官方发布说明",
+   "source_type": "媒体",
+   "source_url": "https://www.linkora.top/news/qwen-code-0-35-0-swarm-orchestration-reversible-skills-december-2026",
+   "try_it": "开发者可升级后在隔离项目试Swarm面板，先别碰正式数据",
+   "what": "12月30日，开源编程智能体Qwen Code发布0.35.0。一个守护进程同时跑多个会话，面板可实时观看，功能默认关闭。智能体自写的SKILL.md技能文件，安装须审核、装错可回滚，并有安全拦截。",
+   "why_doctors": "医生用AI做文献追踪、数据整理时，最怕工具悄悄改规则。可审核、可撤销的技能管理，是把AI用进科研流程的前提。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "OpenClaw新版：升级失败可回滚，支持中文工具检索",
+   "limits": "二手转述官方发布，未独立实测；692个PR是贡献记录口径，不等于692个新功能。",
+   "no": 4,
+   "org": "OpenClaw",
+   "region": "开源",
+   "source_name": "AICoder据官方GitHub发布",
+   "source_type": "媒体",
+   "source_url": "https://aicoder.com/news/news-20261230-openclaw-v2026-12-24-swarm-project-tool-search-rollback",
+   "try_it": "开发者可经GitHub Releases升级，先备份再试回滚",
+   "what": "12月30日，开源智能体平台OpenClaw在GitHub发布v2026.12.24，含692个PR。升级失败回滚时保留聊天记录，装插件或技能前先显示可审阅的安装卡。工具检索新增中文关键词匹配，可按智能体开关。",
+   "why_doctors": "常驻型个人智能体要长期跑后台任务，可信度先看回滚与安装治理，而不是跑分。中文检索对国内用户是实际门槛的降低。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "眼科基因治疗三期未达主要终点，次要指标有改善",
+   "limits": "III期主要终点未达显著，未获批；次要指标为支持性证据，不能替代主要终点结论。",
+   "no": 5,
+   "org": "MeiraGTx / Ophthalmology",
+   "region": "美国",
+   "source_name": "Eyewire+",
+   "source_type": "媒体",
+   "source_url": "https://eyewire.news/news/phase-3-gene-therapy-trial-of-botaretigene-sparoparvovec-misses-primary-endpoint-for-xlrp-shows-improvements-in-secondary-measures",
+   "try_it": "暂不可用",
+   "what": "12月30日报道，botaretigene sparoparvovec治疗RPGR相关X连锁视网膜色素变性的III期研究发表于Ophthalmology。85人疗效分析中，52周视觉引导移动应答率治疗组27.3%、对照13.3%，差异未达统计显著。视网膜敏感度与低亮度视力等次要指标偏向治疗组，严重不良事件占13.8%。",
+   "why_doctors": "这是读临床试验的好教材：主要终点阴性时，次要指标再好看也不能直接当获批依据。眼科与基因治疗同行值得看全文的终点设计。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "CASAGE：从H&E切片图预测单细胞基因表达",
+   "limits": "预印本未同行评议；预测表达不等于实测表达，更不能证明蛋白活性或临床可用。",
+   "no": 6,
+   "org": "CASAGE团队",
+   "region": "开源",
+   "source_name": "AI Wiki转述arXiv cs.CV",
+   "source_type": "论文",
+   "source_url": "http://aiwiki.equalexperts.ai/entries/casage-cell-adaptive-spatial-aggregation-for-single-cell-gen",
+   "try_it": "研究者可从GitHub代码入手，只作假说生成并与实测对照",
+   "what": "12月29日arXiv预印本提出CASAGE，用常规H&E染色切片图预测单细胞基因表达。模型在586万细胞上训练、约300万细胞上测试，覆盖12个器官，报告基因相关性优于既有模型CELLO。代码已开源。",
+   "why_doctors": "病理科存量切片若能生成空间表达假说，可帮研究者先筛样本再做昂贵测序。适合空间组学与数字病理方向跟踪。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "腾讯云AI Gateway新版：模型、工具与智能体统一治理",
+   "limits": "厂商发布转述，治理效果未独立验证；接医疗数据前须过本院数据与伦理审查。",
+   "no": 7,
+   "org": "腾讯云",
+   "region": "中国",
+   "source_name": "AIToolMaps转述腾讯云发布",
+   "source_type": "媒体",
+   "source_url": "https://aitoolmaps.com/news/tencent-cloud-ai-gateway-new-version-dec-2026",
+   "try_it": "有云上部署需求者可评估托管版或私有部署，先列工具清单分级",
+   "what": "12月30日，腾讯云发布AI Gateway新版，把模型调用、MCP工具转换与多平台智能体注册放进同一入口。MCP是让智能体按标准调用外部工具的接口。网关代管密钥，并做提示注入防护、内容审核与个人数据脱敏，还按使用者分摊费用。",
+   "why_doctors": "医院或课题组接多个AI工具时，密钥散落、权限不清是真实风险。统一入口方便分级授权：文献只读、数据可写、发送需批准。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "运动缓解肌少性肥胖小鼠的miR-690压制信号",
+   "limits": "小鼠与细胞模型，临床前阶段；不能据此给患者开miRNA相关治疗，运动处方仍按现有指南。",
+   "no": 8,
+   "org": "武汉体育学院团队",
+   "region": "中国",
+   "source_name": "MDPI期刊页面",
+   "source_type": "论文",
+   "source_url": "https://www.mdpi.com/2218-273X/17/1/44",
+   "try_it": "暂不可用",
+   "what": "12月29日发表的研究用高脂喂养小鼠与C2C12细胞模型，发现miR-690升高、MEF2D与MyoD降低，肌纤维变小。有氧与抗阻运动8周后，该分子模式被逆转，抗阻组降miR-690更明显。miRNA是调控基因表达的小分子RNA。",
+   "why_doctors": "肌少性肥胖在门诊越来越多，这项工作给出运动改善肌肉的分子线索。康复、老年与内分泌同行可关注，但先看清是动物证据。"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "细胞衰老综述：先分清衰老类型，再谈精准干预",
+   "limits": "综述无新实验数据；人体证据多支持可行性与初步生物活性，尚不能证明改病程疗效。",
+   "no": 9,
+   "org": "西南医科大学团队",
+   "region": "中国",
+   "source_name": "Longevity Papers转述论文摘要",
+   "source_type": "论文",
+   "source_url": "https://longevitypapers.com/papers/pubmed-43250962",
+   "try_it": "读综述的senotype清单，核对自己稿件里单标志物定性的句子",
+   "what": "12月29日综述把细胞衰老看作异质性的应激适应状态，提出senotype框架，即按多模态特征给衰老细胞分类。作者整合检测方法与senolytic等治疗策略，并承认该框架的增量预测价值待前瞻验证。senolytic是清除衰老细胞的药物策略。",
+   "why_doctors": "提醒临床与科研：单个标志物升高不等于衰老定性，更不等于该用清除衰老细胞的药。做衰老相关研究与教学都可借这套分级护栏。"
+  }
+ ],
+ "title": "科研套件与新药三期",
+ "verdict": "今天AI的主线是把工具打包并管起来：生命科学套件、开源智能体的回滚与监督、统一网关。生物医药有三期阳性也有三期未达主要终点，看结果先分清终点与阶段。生物医药、医疗AI、开源条目齐全。"
+}
