@@ -1,0 +1,168 @@
+{
+ "candidates": [
+  "Silexion 胰腺癌 SIL204 II/III 期首队列完成给药，未见剂量限制毒性，仍处剂量爬坡阶段 https://www.morningstar.com/news/globe-newswire/1001330365/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-23-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer",
+  "IMVARIA 肺结节 AI Bronchosolve 获 FDA 510(k) 许可，12 月 30 日报道 https://www.mobihealthnews.com/news/imvaria-gains-fda-clearance-lung-nodule-detection-tool",
+  "上海发布医学影像长程智能体测试基准，12 月 30 日多家单位联合发布 https://www.ceweekly.cn/economic/industry/2026/1231/505385.html",
+  "a2z Radiology AI 两款 CT 分诊工具获 FDA 许可，套件扩至 38 项急症发现 https://healthcarequant.com/news/a2z-radiology-ai-fda-clears-head-chest-ct-triage-38-findings-2026/",
+  "MiTAC2 把自噬蛋白 LC3 招募到线粒体，改善衰老成肌细胞代谢，属细胞层面研究 https://www.cell.com/cell-chemical-biology/abstract/S2451-9456(26)00448-4"
+ ],
+ "date": "2027-01-01",
+ "lede": "Grok 5 开测，丁肝首药获批，胃癌三期收益随访变弱。",
+ "matrix": [
+  {
+   "action": "把一条重复的文献整理交给智能体，并保留人工复核",
+   "kind": "机会",
+   "strength": "中",
+   "text": "常驻智能体首响提速，后台任务更可用"
+  },
+  {
+   "action": "看新闻先问：谁测的、随访多久、是否获批",
+   "kind": "风险",
+   "strength": "强",
+   "text": "厂商跑分与早期试验结果容易被读过头"
+  },
+  {
+   "action": "给自己的自动化流程标出必须人工批准的那一步",
+   "kind": "值得学",
+   "strength": "中",
+   "text": "稀疏视觉只看变化处，省算力的思路可迁移"
+  },
+  {
+   "action": "更新科室新药清单时同时写明获批状态与证据阶段",
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "丁肝首药获批，胃癌三期优势随随访减弱"
+  }
+ ],
+ "risk_note": "本期多条数字为厂商自述或作者自报，未独立验证；新药与医疗 AI 条目请按获批状态与证据阶段理解，不可直接用于临床决策。",
+ "signals": [
+  {
+   "date": "2026-12-31",
+   "headline": "Grok 5 beta 开放，首响约快 60%",
+   "limits": "跑分与提速均为厂商自述、未独立验证；beta 阶段不适合托付不可撤销的操作。",
+   "no": 1,
+   "org": "SpaceX / Grok",
+   "region": "美国",
+   "source_name": "9to5Mac",
+   "source_type": "媒体",
+   "source_url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+   "try_it": "已有 Ultra 可直接试；没有则在 Grok beta 页申请受邀测试。",
+   "what": "SpaceX 于 12 月 31 日把 Grok 5 beta 开放给 Ultra 订阅者与受邀测试者。厂商称其在 Artificial Analysis 指数得 60 分，高于 Grok 4.7 的 34 分，Grok Bot 首条回复约快 60%。",
+   "why_doctors": "常驻智能体就是能长期在后台替你跑任务的 AI。首响变快，意味着查文献、整理表格这类等待感会下降，但权限与审计仍是关键。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "丁肝首个获批药 Hepcludex 获 FDA 加速批准",
+   "limits": "加速批准不等于长期结局已证实；疗效细节来自厂商宣布，完整数据与说明书需另行核对。",
+   "no": 2,
+   "org": "Gilead / Hepcludex",
+   "region": "美国",
+   "source_name": "MarketDepth",
+   "source_type": "媒体",
+   "source_url": "https://marketdepth.com/gilead-sciences-receives-fda-approval-for-first-treatment-for-hepatitis-delta-virus-in-the-united-states/",
+   "try_it": "暂不可用（国内可用性未见报道）；接诊乙肝合并丁肝患者时可先核对本地指南与可及性。",
+   "what": "吉利德宣布 FDA 加速批准 Hepcludex（bulevirtide-gmod），成为美国首个获批的慢性丁型肝炎治疗药。批准主要基于 III 期 MYR301 研究，第 48 周病毒学与生化学联合应答显著优于对照。",
+   "why_doctors": "丁肝只发生在乙肝感染者身上，进展快、过去无药可用。现在有了可讨论的治疗选项，但要看清是加速批准。"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "River-1-Base 开放权重：2.66 万亿参数",
+   "limits": "性能对比全部是厂商自测、未独立复现；成本数字按厂商选的市场价折算。",
+   "no": 3,
+   "org": "River AI",
+   "region": "开源",
+   "source_name": "LLMs Blog",
+   "source_type": "媒体",
+   "source_url": "https://www.llms.blog/posts/four-people-60-days-7-5-million-river-ships-a-2-66-trillion-parameter-open-model",
+   "try_it": "可在 Hugging Face 下载权重；该规模无法在个人电脑本地运行，需云端算力。",
+   "what": "River AI 于 12 月 31 日发布开放权重基础模型 River-1-Base，总参数 2.66 万亿、每 token 激活 528 亿，上下文 100 万 token。厂商称四人约 60 天建成，权重已上 Hugging Face。",
+   "why_doctors": "开放权重就是模型参数可下载自用。对科研的意义在后训练与数据归属：用自有数据训出的模型归谁，许可证里写得清楚。"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "XeeAGI 稀疏视觉发布，电脑操作智能体同步亮相",
+   "limits": "跑分与演示均为厂商披露、未独立验证；电脑操作涉及权限边界，临床系统不可直接套用。",
+   "no": 4,
+   "org": "晰见科技 XeeAGI",
+   "region": "中国",
+   "source_name": "机器之心（转述）",
+   "source_type": "媒体",
+   "source_url": "https://yetianai.cn/news/36812",
+   "try_it": "官方称后续将在 Hugging Face 开源，目前主页已上线，可先收藏等待权重。",
+   "what": "晰见科技 12 月 31 日发布 9B 时空稀疏视觉模型 XeeAGI-Vision 与实时电脑操作智能体 Xeedive。厂商称其在 21 项视频评测中综合 66.6 分、开源模型第一，视觉 token 消耗减少近九成。",
+   "why_doctors": "稀疏视觉就是只盯画面变化处、不逐帧全看。推测：这能让 AI 长时间盯屏幕或视频的成本明显下降，适合需要持续监测的场景。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "医疗世界模型 LYNIC：用 5 亿临床事件学病程",
+   "limits": "预印本未同行评议；结果为作者自报、回顾性数据，仅两个医院队列，未经前瞻临床验证，不得当作临床工具。",
+   "no": 5,
+   "org": "AntHealth LYNIC",
+   "region": "中国",
+   "source_name": "AI Polix（转述 arXiv）",
+   "source_type": "论文",
+   "source_url": "https://aipolix.com/en-us/news/anthealth-introduces-lynic-medical-world-model-inpatient-clinical-trajectories",
+   "try_it": "暂不可用；可先读 arXiv 原文的方法与任务定义，评估自有数据能否对齐。",
+   "what": "AntHealth 团队 12 月 30 日在 arXiv 发布 LYNIC，用 209 万次住院、5.064 亿个临床事件预训练，学习住院病程如何随时间展开。作者报告其在 606 个预测与检索任务上表现优于多个基线，院内死亡预测 AUROC 0.934。",
+   "why_doctors": "它把化验、用药、病程记录按时间顺序一起学，而不是只看一张静态表。对风险预警与相似病例检索的研究设计有参考价值。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Qwen-Audio-4 三件套：边听边说、153 语种识别",
+   "limits": "榜单与错误率均为厂商口径、未独立验证；声音复刻涉及肖像与授权，勿用于冒充他人。",
+   "no": 6,
+   "org": "阿里 Qwen-Audio-4",
+   "region": "中国",
+   "source_name": "IT之家",
+   "source_type": "媒体",
+   "source_url": "https://www.ithome.com/1/049/674.htm",
+   "try_it": "三款模型均通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元（厂商定价）。",
+   "what": "阿里 12 月 30 日发布 Qwen-Audio-4 的 Live、TTS、ASR 三款 API 模型。厂商称 TTS 登 Artificial Analysis 语音合成与声音复刻榜首，ASR 可识别 153 种语言并实时分说话人。",
+   "why_doctors": "全双工就是能边听边说、中途改口。语音下指令写病历、查资料会更顺，但专业术语转写错误必须留复核环节。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "胃癌三期 FORTITUDE-101：早期优势随随访变弱",
+   "limits": "仅适用于 FGFR2b 高表达、HER2 阴性人群；眼部不良反应常见且是否可逆摘要未说明。",
+   "no": 7,
+   "org": "Amgen / bemarituzumab",
+   "region": "全球多中心",
+   "source_name": "iMedic（核对原始来源）",
+   "source_type": "论文",
+   "source_url": "https://imedic.health/en/health/news/bemarituzumab-stomach-cancer-phase-3-results",
+   "try_it": "暂不可用；该药未见获批报道，不要据此调整现有治疗。",
+   "what": "III 期 FORTITUDE-101 结果发表于《柳叶刀·肿瘤学》：FGFR2b 高表达晚期胃癌中，bemarituzumab 联合化疗的中位总生存早期为 17.9 对 12.5 个月。更长随访后变为 14.5 对 13.2 个月，优势明显减弱，3 级以上视力下降达 33%。",
+   "why_doctors": "这是读新药新闻的典型教材：主要分析好看，不等于长期获益稳固。作者明确说目前不足以改变临床实践。"
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "SPIC：给解离的单细胞找回组织坐标",
+   "limits": "预测坐标不是实测位置；参考集缺细胞型或组织区域时精度下降，不能替代实测空间组学。",
+   "no": 8,
+   "org": "SPIC",
+   "region": "开源",
+   "source_name": "Free News Press（转述论文）",
+   "source_type": "论文",
+   "source_url": "https://freenewspress.com/article/2026-12-30-science-spic-method-reconstructs-single-cell-tissue-locations-nn1226",
+   "try_it": "代码与数据已公开，可在自有单细胞数据上试跑，并预设参考集缺失细胞型时的失效判据。",
+   "what": "《PLOS 计算生物学》12 月 30 日发表 SPIC，把单细胞 RNA 测序与空间转录组参考对齐，预测每个细胞原本在组织中的位置。代码与数据公开，在脑与肿瘤等多个数据集上做了验证。",
+   "why_doctors": "单细胞测序知道细胞类型却丢了位置，空间组学有位置但分辨率受限。SPIC 是把两者拼起来的研究工具，适合做空间假说。"
+  },
+  {
+   "date": "2026-12-31",
+   "headline": "DMHGAST：动态图注意力划分空间转录组区域",
+   "limits": "文章为未编辑的早期在线版，可能含错误；优于现有方法为作者自报，未独立复现。",
+   "no": 9,
+   "org": "DMHGAST",
+   "region": "中国",
+   "source_name": "Computational Biomedicine",
+   "source_type": "论文",
+   "source_url": "https://sciexplor.com/cbm/articles/cbm.2026.0027",
+   "try_it": "暂不可用；做空间切片分析时可把该方法列入对照清单。",
+   "what": "《Computational Biomedicine》12 月 31 日在线发表 DMHGAST，用空间位置编码加自监督对比做空间域识别，即把组织切片自动划分成不同区域。作者称其在多个基准数据集上优于现有方法。",
+   "why_doctors": "空间区域划分是病理与组学结合的第一步。算法分区必须与组织学和标志物染色对照，不能只看分区图下结论。"
+  }
+ ],
+ "title": "新年首日：智能体提速",
+ "verdict": "今天的主线是速度与证据分开看：智能体和开源模型都在提速，但跑分多为厂商自述。临床侧一喜一忧，丁肝有了首个获批药，胃癌新药的早期生存优势在更长随访中变弱。本期生物医药、医疗 AI、开源条目齐全。"
+}
