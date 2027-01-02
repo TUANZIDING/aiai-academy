@@ -1,0 +1,183 @@
+{
+ "date": "2027-01-02",
+ "title": "医保新目录，科研模型上岗",
+ "lede": "107种药进医保，科研专用模型与开源权重同日上新。",
+ "verdict": "1月1日最实在的变化在临床端：新版医保目录生效，107种药品新增纳入。AI端则从通用聊天转向科研专用、开源权重和智能体权限治理。模型分数多为厂商自报，先看可复现证据再决定是否进工作流。",
+ "matrix": [
+  {
+   "kind": "机会",
+   "strength": "强",
+   "text": "新版医保目录新增107种药品，含51种1类创新药。",
+   "action": "查本科室常用新药是否进目录及本地支付规则。"
+  },
+  {
+   "kind": "风险",
+   "strength": "强",
+   "text": "智能体关闭分析后仍上传代码变更，隐私开关不可盲信。",
+   "action": "用智能体处理未发表数据前，先核数据收集设置。"
+  },
+  {
+   "kind": "值得学",
+   "strength": "中",
+   "text": "科研专用模型把文献、代码与复核做成一条链。",
+   "action": "拿一篇已发表论文试它追溯公式与代码是否一致。"
+  },
+  {
+   "kind": "临床相关",
+   "strength": "强",
+   "text": "美国医保开始为AI诊断软件单独立项付费。",
+   "action": "盘点科室AI工具是否有监管许可与收费编码依据。"
+  }
+ ],
+ "signals": [
+  {
+   "no": 1,
+   "org": "国家医保局等",
+   "region": "中国",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "新版医保目录生效，新增107种药品",
+   "what": "2026年版国家医保药品目录1月1日起实施，新增107种药品，其中51种是国家1类创新药，覆盖肿瘤、罕见病、慢性病和精神疾病等领域。同时调出34种药品，新上市药品首发价格形成机制同日试行。",
+   "why_doctors": "目录直接决定新药能不能开、患者自付多少。临床医生需尽快核对本科室相关品种的适应证、支付标准和本地执行细则。",
+   "try_it": "查医院药学部或医保办下发的目录对照表，先标出本科室新增与调出品种。",
+   "limits": "进目录不等于所有适应证都报销，也不等于医院已备药；具体以本地医保与医院目录为准。",
+   "source_name": "CNMD NEWS（引红网）",
+   "source_url": "https://www.cnmdnews.com/index.php/2027/01/01/cnmd-20270101-16/"
+  },
+  {
+   "no": 2,
+   "org": "Apodex",
+   "region": "美国",
+   "date": "2027-01-01",
+   "source_type": "官方发布",
+   "headline": "Apodex Flash 1.0上线，主打科学发现",
+   "what": "Apodex 1月1日宣布其科学发现基础模型 Flash 1.0 通过 API 上线。模型总参数2000亿、每词元激活约70亿，厂商称可帮科研人员查文献、提假设、写代码、分析数据和复核结果。",
+   "why_doctors": "对做科研的医生，价值在把文献、代码和复算串起来查不一致处，而不是替代实验判断。可先用在文献复核和数据分析草稿环节。",
+   "try_it": "通过 Apodex API 试用，先拿公开数据和已发表结果做复核测试。",
+   "limits": "公布分数测的是强化学习前的旧版本，属厂商自述、未独立验证；正式技术报告尚未发布，不能把分数当现版实测。",
+   "source_name": "PR Newswire / Apodex",
+   "source_url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html"
+  },
+  {
+   "no": 3,
+   "org": "Arcee AI",
+   "region": "开源",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "Arcee开放两款大模型权重，中间层重复跑",
+   "what": "Arcee AI 1月1日发布 Neo-Flash-Base 与 Neo-Lite-Base 两款开源权重基础模型，上下文均为512K。Neo-Flash 总参数4260亿，中间24层重复跑3次，有效深度达96层；两款均采用 OpenMDW 1.1 许可。",
+   "why_doctors": "开源权重意味着医院或实验室可在自有服务器微调，数据不必出院。层重复是省参数换深度的可借鉴结构，适合关注本地部署的团队。",
+   "try_it": "权重在 Hugging Face 可下载，但全精度约852GB，普通工作站跑不动，先评估硬件。",
+   "limits": "这是未做指令微调的基础模型，不是开箱即用的聊天助手；性能为厂商内部评测，未独立验证。",
+   "source_name": "AI Tamer",
+   "source_url": "https://aitamer.news/posts/arcee-neo-flash-base-neo-lite-base-open-weights/"
+  },
+  {
+   "no": 4,
+   "org": "CMS（美国医保）",
+   "region": "美国",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "美国医保为AI诊断软件单独立项付费",
+   "what": "自1月1日起，美国 Medicare 为一类 AI 诊断软件设立新的 O1 支付标识，归入“软件即医疗服务”。例子包括视网膜影像分析、超声心动图心衰识别和活检影像前列腺癌定位。",
+   "why_doctors": "AI工具进临床不只看准确率，还看谁付费、怎么编码。这一规则给医院评估影像与检验AI的运营模式提供了参照。",
+   "try_it": "暂不可用（美国规则）；可借鉴其清单，核对科室AI工具的监管许可状态。",
+   "limits": "有支付标识不等于医保必报销，仍需满足医疗必要性；非检验类软件须先有 FDA 上市许可。",
+   "source_name": "Medikode",
+   "source_url": "https://medikode.ai/post/cms-sams-o1-ai-diagnostic-coding-2027/"
+  },
+  {
+   "no": 5,
+   "org": "Alembic Pharmaceuticals",
+   "region": "印度",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "哌柏西利仿制药获FDA暂定批准",
+   "what": "Alembic 1月1日宣布，其哌柏西利片75、100、125mg 三个规格获美国 FDA 暂定批准，该药为辉瑞 Ibrance 的仿制药，用于激素受体阳性、HER2阴性的晚期或转移性乳腺癌。公司称美国市场规模约30.45亿美元。",
+   "why_doctors": "CDK4/6抑制剂是乳腺癌常用药，仿制药管线增多预示未来价格竞争。对临床的意义在长期可及性，而非当下换药。",
+   "try_it": "暂不可用；暂定批准后仍不能在美国上市销售。",
+   "limits": "暂定批准不等于可上市，须等原研专利或独占期障碍清除；市场规模为公司引用 IQVIA 的估计，未独立验证。",
+   "source_name": "Kilambi News",
+   "source_url": "https://news.kilambi.com/stories/2027-01-01-alembic-tentative-approval-palbociclib/"
+  },
+  {
+   "no": 6,
+   "org": "Anthropic / Claude",
+   "region": "美国",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "Claude聊天与Cowork合并为一个入口",
+   "what": "Anthropic 取消 Claude 的 Chat 与 Cowork 模式切换，用户只描述目标，系统在同一会话内自动调用邮箱、日历、云盘、搜索、本地文件或代码工具。云端长任务在合上笔记本后仍可在后台运行。",
+   "why_doctors": "常驻智能体的门槛从“选模式”降到“说目标”，适合处理文献整理、表格和日程等杂务。前提是先想清哪些数据可以交给它。",
+   "try_it": "在 Claude 个人版或已开启统一开关的团队版中直接描述任务目标即可。",
+   "limits": "自动路由工具意味着权限面变大；涉及患者信息和未发表数据时，应先确认数据政策与本地文件访问范围。",
+   "source_name": "SIAH 每日简报",
+   "source_url": "https://siahglobal.com/zh/brief/2027-01-01/"
+  },
+  {
+   "no": 7,
+   "org": "OpenAI / Codex",
+   "region": "美国",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "Codex关闭分析后仍上传代码变更，官方致歉修复",
+   "what": "有实测发现，Codex 桌面端在用户关闭本地分析和模型训练选项后，仍上传包含未跟踪文件内容的原始代码变更。OpenAI 1月1日回应称这是6月引入的缺陷，已禁用该功能并在服务端丢弃相关数据。",
+   "why_doctors": "医生用编码智能体处理科研数据时，隐私开关不是保险箱。未发表数据、密钥形状的字符串都可能随代码变更被带出。",
+   "try_it": "检查所用智能体的数据收集设置；敏感项目先用脱敏副本试跑。",
+   "limits": "官方称相关数据未被用于训练，此为厂商自述；删除进度与审计结果仍待后续公布。",
+   "source_name": "SIAH 每日简报",
+   "source_url": "https://siahglobal.com/zh/brief/2027-01-01/"
+  },
+  {
+   "no": 8,
+   "org": "Qwen Code",
+   "region": "开源",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "Qwen Code 0.36.0收紧只读命令审批",
+   "what": "开源终端编码智能体 Qwen Code 1月1日发布0.36.0版：只读命令若含未识别选项或访问工作区外路径，需先经用户批准；一次性运行默认进入询问权限模式，托管会话可调推理强度。",
+   "why_doctors": "智能体替人跑命令时，审批粒度决定安全下限。这套“默认先问”的做法可借鉴到实验室数据处理脚本的权限设计。",
+   "try_it": "升级到 Qwen Code 0.36.0 后，在非敏感仓库先试审批流程。",
+   "limits": "审批收紧会增加打断次数；无沙箱的无人值守运行仍会启动仓库内的 MCP 服务与钩子，需单独审查。",
+   "source_name": "Agent Radar",
+   "source_url": "https://agentradar.cc/daily/2027-01-01"
+  },
+  {
+   "no": 9,
+   "org": "蚂蚁 inclusionAI",
+   "region": "开源",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "LLaDA3.0-Live开源，本地可跑边听边说",
+   "what": "蚂蚁 inclusionAI 发布开源中英双语全双工语音模型 LLaDA3.0-Live，并提供 GGUF 量化权重，体积约8.1–9.4GB，可在本地运行。全双工指能边听边说、被打断后恢复作答。",
+   "why_doctors": "本地语音模型对门诊记录、查房口述等场景有吸引力：声音不出院内网络。量化后体积小，普通显卡即可试验。",
+   "try_it": "下载 GGUF 权重用 llama.cpp 本地运行，先用模拟病历口述测试。",
+   "limits": "对话基准分数为发布方报告，未独立验证；医疗场景的术语识别与隐私合规需另行评估，不能直接上临床。",
+   "source_name": "SIAH 每日简报",
+   "source_url": "https://siahglobal.com/zh/brief/2027-01-01/"
+  },
+  {
+   "no": 10,
+   "org": "Bio-Thera（百奥泰）",
+   "region": "中国",
+   "date": "2027-01-01",
+   "source_type": "媒体",
+   "headline": "BAT4406F获批开展狼疮临床试验",
+   "what": "据1月1日简报，百奥泰的糖工程抗CD20抗体 BAT4406F 获国家药监局临床试验许可，用于成人系统性红斑狼疮，处I/II期阶段。其视神经脊髓炎谱系疾病的上市申请仍在审评中。",
+   "why_doctors": "抗CD20是狼疮治疗的重要靶点，国产改良抗体进入临床值得风湿科关注。但离临床可用还有完整试验与审评流程。",
+   "try_it": "暂不可用；关注后续试验登记与入组信息。",
+   "limits": "仅获临床试验许可，属早期阶段，无疗效与安全性人体数据公布，不能写成临床可用。",
+   "source_name": "MedRouteGo 中国医药简报",
+   "source_url": "https://medroutego.com/daily-brief"
+  }
+ ],
+ "candidates": [
+  "FDA把AI医疗器械清单扩至1709条并更名，拟标注大模型功能 https://consumerequitypartners.com/news/2027/01/01/3/",
+  "LiveKit Agents 1.9.8发布，新增语音合成选项并移除Nova Sonic 1 https://agentradar.cc/daily/2027-01-01",
+  "中电信开源Xing4.1-Flash：2850亿参数、原生1M上下文，Apache 2.0许可 https://lininn.cn/page/ai-daily-2027-01-01-daily",
+  "Agnes AI发布并开放Agnes 3.1系列多模态模型权重 https://lininn.cn/page/ai-daily-2027-01-01-daily",
+  "复宏汉霖新型ADC HLX403获中国临床试验许可，仍属早期阶段 https://optimaldose.ciscientists.com/weekly-news-26-december-to-01-january-2027/",
+  "君实生物JS217的临床试验申请获药监局受理，未获批开展试验 https://optimaldose.ciscientists.com/weekly-news-26-december-to-01-january-2027/"
+ ],
+ "risk_note": "本期模型分数与市场数字多为厂商自报、未独立验证；新药条目注意区分进医保、暂定批准与临床试验许可，三者都不是疗效新证据。"
+}
